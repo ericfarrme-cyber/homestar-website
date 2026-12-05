@@ -1,53 +1,73 @@
 # Story queue: automated through Metricool
 
-**Set up 2026-12-05.** Stories are scheduled through Metricool. Claude has a connector to it and schedules each story for **both Instagram and Facebook** at once.
+**Superseded 2026-12-05 by the winter plan: https://claude.ai/artifact/QEs2XAjo2ESscsg3ibCa3n** (13-week calendar, formats, shoot list). Approved video formats are built by `build_story_cuts.py` (punch reveals K1-K17, footage cuts F1-F2; silent, 120 BPM grid, music muxed once Eric picks tracks). The slow-pan glides and wipe reveals in `build_story_videos.py` were rejected; its stills (P1-P16) are kept.
 
-Every story goes into Metricool's **review queue**, not straight out. Eric approves each week's batch from the Metricool app, and nothing posts until he does. Posting to social stays his click.
+**Set up 2026-12-05.** Stories go out through Metricool. Claude reaches it by connector and schedules every story to **Instagram (`thehomestarservice`) and the Facebook Page (HomeStar Services and Contracting)** in one post. Both accounts were connected on 2026-12-05.
+
+## Cadence: three a day (Eric, 2026-12-05)
+
+| Time (ET) | Slot | Format |
+|---|---|---|
+| 8:00am | Morning | **Reveal video.** The before (or the during, on build photos) is wiped away to show the after. 8s, with music. |
+| 12:30pm | Midday | **Photo still.** One strong photo, mostly from older projects, so no day is three views of one house. |
+| 7:00pm | Evening | **Glide video.** A slow camera move across a full-resolution photo, 7s, with music. Spare reveals fill this slot too. |
+
+**Rule: no house twice in one day.** The Carmel primary suite and the Carmel lounge are the same home and count as one house.
+
+## Voice
+
+The site's own register: "Major Projects. Master Craftsmanship."
+- **Eyebrow:** green tracked caps, "ROOM · TOWN".
+- **Headline:** two short Title Case beats.
+- **Sign-off:** "HomeStar Services & Contracting".
+
+No jokes. Every claim is either visible in the frame or stated on the project page. The older S1–S48 cards in `build_stories.py` are in the earlier quippy voice and are **retired from scheduling** until they're rewritten.
 
 ## How it runs
 
-1. **Cards.** `build_stories.py` renders 1080×1920 cards to `renders/stories/`. All text is baked into the image, because stickers (link, poll, question, countdown) can't be added through any API.
-2. **Hosting.** Metricool takes media by public URL. Cards are copied to `public/social/stories/Sxx.jpg`, so once deployed they're served at `https://www.thehomestarservice.com/social/stories/Sxx.jpg`.
-3. **Scheduling.** Claude calls Metricool `createScheduledPostForReview` with:
+1. **Build.** `build_story_videos.py` renders everything to `renders/story-videos/`:
+   - reveals R1–R21
+   - glides G1–G8
+   - stills P1–P16
+
+   Motion is rendered frame by frame with sub-pixel transforms, because ffmpeg zoompan judders on slow moves. Music is Eric's Mureka library (`Pending/music`), which is cleared for organic and paid use.
+2. **Host.** Files are copied to `public/social/stories/` and served from `https://www.thehomestarservice.com/social/stories/`. Metricool copies each one to its own storage when the post is created.
+   - Hosting debt: about 4MB per video in git. Move hosting to the mini PC or Drive once that's set up.
+3. **Schedule.** Claude calls `createScheduledPost` with:
    - providers instagram and facebook
    - `instagramData.type` and `facebookData.type` set to `"STORY"`
-   - no text, since stories carry no caption
-   - timezone `America/Indiana/Indianapolis`
-4. **Cadence.** Stories run Tue, Wed, Thu and Sat. Reels keep Mon and Fri, as in SCHEDULE-2026-09.md. Each story goes out at 10:00am.
+   - no text
+   - timezone `America/Indianapolis`
+4. **Approval.** Metricool's free plan has no review queue (the API returns 403). Everything is created as `draft:true`, and drafts never publish. When Eric okays a batch, Claude flips them to `draft:false`.
 
-**Status 2026-12-05:**
-- **Instagram (`thehomestarservice`) is connected.**
-- **All 11 December stories are in the Metricool planner as Instagram DRAFTS.** Drafts never publish.
-- Metricool's free plan has no review queue, because `createScheduledPostForReview` returns 403 on FREE. So drafts are the approval step: when Eric says go, flip each one to `draft:false` with `updateScheduledPost`.
-- **The Facebook Page is not connected yet.** Facebook only lets the connection go through if all six Pages Eric manages are left selected (CPR stores, concrete); narrowing to HomeStar is rejected with "pages_show_list required". The final Continue is Eric's click. After it, pick only HomeStar in Metricool, then add `facebook` with `facebookData.type "STORY"` to each draft.
+## Queue: Tue 8 Dec – Mon 21 Dec
 
-**Free-plan limit:** Metricool's API offers no approval flow on this plan.
-**Media:** Metricool copies each image to its own storage (static.metricool.com) when the post is created, so later redeploys of the site don't affect queued posts.
-
-## Queue: December 2026
-
-Same-project cards are spread out so no two days in a row show the same house. S43, S44 and S46 have the homeowners' Christmas decorations in frame, so **they run in December or not at all**.
-
-| Date | Card | Project | Headline |
+| Day | 8:00am reveal | 12:30pm still | 7:00pm glide or reveal |
 |---|---|---|---|
-| Tue 8 Dec | S47 | Geist glass half wall | One wall came down to knee height. The room opened up. |
-| Wed 9 Dec | S43 | Carmel primary suite | An empty wall pocket. Now it's the warmest wall in the house. |
-| Thu 10 Dec | S38 | Noblesville travertine | The tub and the shower share the window now. |
-| Sat 12 Dec | S44 | Carmel lounge | Every beam wrapped. Every board between them, too. |
-| Tue 15 Dec | S39 | Noblesville travertine | One tile, three ways. This is the third. |
-| Wed 16 Dec | S46 | Carmel coffee bar | The coffee bar got an arch. |
-| Thu 17 Dec | S48 | Geist glass half wall | Same window. A much better tub under it. |
-| Sat 19 Dec | S41 | Carmel primary suite | Porcelain, laid like flagstone. Floor to ceiling. |
-| Tue 22 Dec | S40 | Noblesville travertine | Wallpaper to the ceiling. In a bathroom. On purpose. |
-| Wed 23 Dec | S45 | Carmel lounge | X molding on all four walls. |
-| Sat 26 Dec | S42 | Carmel primary suite | Split-face travertine, wall to wall. |
+| Tue 8 | R1 Geist: One Wall Lowered | P1 Fishers: Every Detail, Decided | G1 Carmel lounge |
+| Wed 9 | R2 Noblesville tub bay | P2 Carmel green tile | G3 Carmel bedroom |
+| Thu 10 | R3 Carmel lounge ceiling | P3 Fishers oval mirrors | R16 Noblesville curbless |
+| Fri 11 | R4 Noblesville freestanding tub | P4 Zionsville quartzite | G4 Carmel bookcases |
+| Sat 12 | R5 Fishers corner whirlpool | P5 Geist blue tile | G5 Carmel flagstone |
+| Sun 13 | R6 Geist mirrors | P6 Noblesville lit wall | G6 Carmel theatre |
+| Mon 14 | R7 Carmel mantle | P7 Zionsville marble star | G2 Geist shower and tub |
+| Tue 15 | R8 Noblesville frameless glass | P8 Geist library ladder | G8 Carmel mantle |
+| Wed 16 | R9 Carmel waterproofing (DURING) | P9 Fishers tiled ceiling | R18 Fishers tub deck |
+| Thu 17 | R10 Noblesville vanity | P10 Zionsville arched alcove | R15 Carmel fireplace (DURING) |
+| Fri 18 | R11 Geist soaking tub | P11 Westfield fluted oak | R19 Carmel bar |
+| Sat 19 | R12 Fishers white oak vanity | P12 Zionsville built-ins | R20 Carmel travertine |
+| Sun 20 | R13 Carmel coffee arch | P13 Fishers pebble shower | G7 Geist vanity |
+| Mon 21 | R14 Noblesville wallpaper | P16 Carmel double shower | R17 Geist shower |
 
-Christmas Eve (Thu 24) is left empty on purpose.
+**Spares:** R21 Carmel theatre, P14 Carmel X molding, P15 Noblesville hex pan.
 
-## Reserve for January
+The Carmel befores are mid-build photos, labelled DURING rather than BEFORE. Several Carmel frames have the homeowners' Christmas decorations in them, so all of them run before Christmas.
 
-- **Never posted:** S34, S35 and S36 (Noblesville curbless). They were built in October.
-- **Hold S37** until Eric confirms the thermostat in it is the radiant floor control.
-- **Re-runs:** every card S1–S33 last ran in September or October. Stories expire after 24 hours, so a three-month-old card is new to almost everyone.
-  - Pair the re-runs with the reels and posts going out that week where possible.
-  - Avoid S2 next to S25, because they show the same shower.
+## Next batch (from Dec 22)
+
+**New material is the bottleneck.** Three a day uses about 21 assets a week, and the four newest projects are already stretched across this fortnight.
+
+What's next:
+- Rewrite the strongest S1–S37 cards into the new voice, as stills and glides.
+- Build reveals from the older before/after reels' source pairs (Geist three-bath, Zionsville jack and jill, Westfield).
+- Every new job shot with before photos from the same spot adds about five reveals.
