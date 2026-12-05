@@ -15,9 +15,14 @@ Every story goes into Metricool's **review queue**, not straight out. Eric appro
    - timezone `America/Indiana/Indianapolis`
 4. **Cadence.** Stories run Tue, Wed, Thu and Sat. Reels keep Mon and Fri, as in SCHEDULE-2026-09.md. Each story goes out at 10:00am.
 
-**Blocker as of 2026-12-05:** the Metricool brand (blogId 7158896) has no networks connected. Eric needs to:
-1. Accept Metricool's updated terms.
-2. Connect Instagram and the HomeStar Facebook Page at https://app.metricool.com/brands/connections?blogId=7158896
+**Status 2026-12-05:**
+- **Instagram (`thehomestarservice`) is connected.**
+- **All 11 December stories are in the Metricool planner as Instagram DRAFTS.** Drafts never publish.
+- Metricool's free plan has no review queue, because `createScheduledPostForReview` returns 403 on FREE. So drafts are the approval step: when Eric says go, flip each one to `draft:false` with `updateScheduledPost`.
+- **The Facebook Page is not connected yet.** Facebook only lets the connection go through if all six Pages Eric manages are left selected (CPR stores, concrete); narrowing to HomeStar is rejected with "pages_show_list required". The final Continue is Eric's click. After it, pick only HomeStar in Metricool, then add `facebook` with `facebookData.type "STORY"` to each draft.
+
+**Free-plan limit:** Metricool's API offers no approval flow on this plan.
+**Media:** Metricool copies each image to its own storage (static.metricool.com) when the post is created, so later redeploys of the site don't affect queued posts.
 
 ## Queue: December 2026
 
