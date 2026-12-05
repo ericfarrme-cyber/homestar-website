@@ -1,10 +1,11 @@
 """Build 9:16 story cards from project photos.
 
-Stories are the one format the API can never fully automate - polls, question
-boxes, link stickers and countdowns are phone-only, and nothing on either
-platform can be scheduled through the API. So the labour worth removing is not
-the posting, it is the making. This produces finished cards; Eric posts them
-from his phone and taps share to Instagram.
+Stories CAN be scheduled and auto-published (Instagram and Facebook) through
+Metricool, which Claude reaches by connector (instagramData/facebookData
+type "STORY"). What stays phone-only is the interactive layer: polls, question
+boxes, link stickers and countdowns cannot be added through any API. So every
+word a story needs is baked into the card here; a sticker, if wanted, is Eric's
+tap after it goes live.
 
 Design deliberately matches the reel plates: bottom navy scrim, short green
 rule, Plus Jakarta, generous left margin. A story that looks like the reels
@@ -56,6 +57,10 @@ CITY_BY_PREFIX = {
     "bathroom-green-tile": "Carmel",
     "carmel-basement-bath": "Carmel",
     "carmel-double-shower": "Carmel",
+    "couch-primary-bath": "Noblesville",
+    "glass-half-wall-primary-bath-geist": "Geist",
+    "lounge-living-room-theatre-carmel": "Carmel",
+    "primary-suite-remodel-carmel": "Carmel",
     "fishers-bath": "Fishers",
     "fishers-childrens-bath": "Fishers",
     "fishers-double-shower": "Fishers",
@@ -69,6 +74,7 @@ CITY_BY_PREFIX = {
     "noblesville-concrete": "Noblesville",
     "noblesville-floor-to-ceiling-tile": "Noblesville",
     "noblesville-laundry": "Noblesville",
+    "noblesville-primary-bath": "Noblesville",
     "two-geist-childrens-bathrooms": "Geist",
     "westfield-basement-masterpiece": "Westfield",
     "westfield-basement": "Westfield",
@@ -360,10 +366,129 @@ STORIES = [
          note="Fluted white oak double vanity, brass fixtures, arched mirrors. "
               "All in frame. The full bath with tiled shower is in the signed "
               "scope of work."),
+
+    dict(key="S34", src="noblesville-primary-bath-4.jpg",
+         head="The wall nobody\nexpects to be\ninteresting.",
+         sub="Noblesville primary bath",
+         note="Vertical fluted tile wainscot behind the tub, filling the "
+              "frame. No claim beyond the photo."),
+
+    dict(key="S35", src="noblesville-primary-bath-6.jpg",
+         head="152 square feet\nof tile. Another 165\nin the shower.",
+         sub="Noblesville primary bath",
+         note="Floor-mount filler against the fluted wainscot. Replaced "
+              "the octagon mosaic macro on 2026-10-08 - Eric: the shower "
+              "floor shot is not flattering. Both figures are measured "
+              "and come from the signed scope."),
+
+    dict(key="S36", src="noblesville-primary-bath-5.jpg",
+         head="No curb.\nNothing to\nstep over.",
+         sub="Noblesville primary bath",
+         note="The one frame in the shoot where the zero-entry threshold "
+              "actually reads - the shower floor runs out flat to the room "
+              "floor with no lip. Bench and frameless panel also in shot."),
+
+    dict(key="S37", src="noblesville-primary-bath-8.jpg",
+         mode="fit",
+         head="The best part of\nthis bathroom is the\npart you can\'t see.",
+         sub="Noblesville primary bath",
+         note="The thermostat on the bathroom wall, paying off the reel hook. "
+              "CONFIRM it is the radiant floor control and not the room HVAC "
+              "stat before this card goes out - the copy only works if it is "
+              "the floor."),
+    # ---- fourth set, 2026-12-05 ----------------------------------------
+    # The four projects published since S37. Every headline is either in
+    # the project page's own copy or plainly in frame. On the Carmel job,
+    # Dovetail and 5 Star installed the pebble mosaic, glass, mirror,
+    # fireplace unit and all cabinetry - so no card claims any of those.
+    # The fireplace and lounge cards are shot with the homeowners' Christmas
+    # decorations up; they suit December and should not run past January.
+
+    dict(key="S38", src="couch-primary-bath-2.jpg",
+         head="The tub and the shower\nshare the window now.",
+         sub="Noblesville travertine bath",
+         note="Site copy: 'so the tub and the shower share the window'. "
+              "Half wall, frameless glass and the drop-in tub all in frame."),
+
+    dict(key="S39", src="couch-primary-bath-7.jpg",
+         head="One tile, three ways.\nThis is the third.",
+         sub="Noblesville travertine bath",
+         bias=0.5,
+         note="Site copy: one travertine-look porcelain run 12x24 on the "
+              "floor and walls and again as a 3-inch hex mosaic in the pan."),
+
+    dict(key="S40", src="couch-primary-bath-1.jpg",
+         head="Wallpaper to the\nceiling. In a bathroom.\nOn purpose.",
+         sub="Noblesville travertine bath",
+         note="Site copy: 'wallpaper runs to the ceiling' behind the vanity."),
+
+    dict(key="S41", src="primary-suite-remodel-carmel-6.jpg",
+         hi="debruler-five-room-interior/gallery/164711_302.jpg",
+         head="Porcelain,\nlaid like flagstone.\nFloor to ceiling.",
+         sub="Carmel primary suite",
+         note="We set the flagstone-pattern porcelain shower walls (~95 SF). "
+              "Replaced the floating-bench card on review: in a 9:16 crop the "
+              "bench was a grey band and the light under it did not read."),
+
+    dict(key="S42", src="primary-suite-remodel-carmel-1.jpg",
+         hi="debruler-five-room-interior/gallery/164838_774.jpg",
+         head="Split-face travertine,\nwall to wall.",
+         sub="Carmel primary suite",
+         note="We set the travertine ledgestone. The vanity was kept and "
+              "refinished; the mirror is Dovetail's. Neither is claimed."),
+
+    dict(key="S43", src="primary-suite-remodel-carmel-9.jpg",
+         hi="debruler-five-room-interior/gallery/164901_878.jpg",
+         head="An empty wall pocket.\nNow it's the warmest\nwall in the house.",
+         sub="Carmel primary suite",
+         zoom=1.3, bias=1.0,
+         note="Zoomed to the lower frame so the herringbone sits above the "
+              "headline, not under it. Site copy: an empty wall pocket became the fireplace. We "
+              "framed it and set the herringbone surround; the unit itself "
+              "is Dovetail's, so the line is about the wall, not the fire. "
+              "Christmas decor in frame - December only."),
+
+    dict(key="S44", src="lounge-living-room-theatre-carmel-2.jpg",
+         hi="debruler-five-room-interior/gallery/164050_914.jpg",
+         head="Every beam wrapped.\nEvery board between\nthem, too.",
+         sub="Carmel lounge",
+         note="Site copy: beams wrapped in stain-grade wood, tongue-and-"
+              "groove across the whole ceiling between them."),
+
+    dict(key="S45", src="lounge-living-room-theatre-carmel-4.jpg",
+         hi="debruler-five-room-interior/gallery/164004_611.jpg",
+         head="X molding on\nall four walls.",
+         sub="Carmel lounge",
+         note="Site copy: stain-grade panel molding in an X pattern on all "
+              "four walls."),
+
+    dict(key="S46", src="lounge-living-room-theatre-carmel-8.jpg",
+         hi="debruler-five-room-interior/gallery/164616_413.jpg",
+         head="The coffee bar\ngot an arch.",
+         sub="Carmel coffee bar",
+         note="Site copy: the arch framed, trimmed out and papered inside. "
+              "Cabinetry below is 5 Star's - not claimed."),
+
+    dict(key="S47", src="glass-half-wall-primary-bath-geist-2.jpg",
+         hi="geist-primary-bath/after/054354_806.jpg",
+         head="One wall came down\nto knee height.\nThe room opened up.",
+         sub="Geist primary bath",
+         bias_x=0.42,
+         note="Site copy: the wall between tub and shower came down to knee "
+              "height and was capped in frameless glass."),
+
+    dict(key="S48", src="glass-half-wall-primary-bath-geist-3.jpg",
+         hi="geist-primary-bath/after/054343_415.jpg",
+         head="Same window.\nA much better tub\nunder it.",
+         sub="Geist primary bath",
+         note="Jetted tub in almond tile replaced with a drop-in soaker in a "
+              "tiled deck, same window bay. Site before/after pair 3. Tried "
+              "zoom 1.3 to lift the tub above the headline: it cut the window "
+              "off and left a white blob, so the plain crop stays."),
 ]
 
 
-def cover(path, bias=0.35, zoom=1.0, bias_x=0.5):
+def cover(path, bias=0.35, zoom=1.0, bias_x=0.5, rot=0):
     """Fill 1080x1920 without distorting - crop the overflow.
 
     bias is where the crop sits vertically: 0 is the top of the photo, 1 the
@@ -377,6 +502,17 @@ def cover(path, bias=0.35, zoom=1.0, bias_x=0.5):
     of centre in a wide shot is lost by a centred crop.
     """
     im = Image.open(path).convert("RGB")
+    if rot:
+        # Level a tilted frame, then trim the wedges the rotation exposes.
+        import math
+        w0, h0 = im.size
+        im = im.rotate(rot, resample=Image.BICUBIC, expand=False)
+        a = math.radians(abs(rot))
+        k = math.cos(a) - (max(w0, h0) / float(min(w0, h0))) * math.sin(a)
+        k = max(0.5, min(1.0, k))
+        cw, ch = w0 * k, h0 * k
+        im = im.crop((int((w0 - cw) / 2), int((h0 - ch) / 2),
+                      int((w0 + cw) / 2), int((h0 + ch) / 2)))
     target = (W * S) / float(H * S)
 
     box_w = min(im.width, im.height * target)
@@ -431,8 +567,26 @@ def letterbox(path):
     return canvas
 
 
+# Full-resolution originals live here (git-ignored). The site copies are
+# capped at 1600px, and a 9:16 crop of a 1200x1600 copy is only 900 wide, so
+# it gets upscaled onto the card. A card with a `hi` entry renders from the
+# original instead; if the original is not on this machine it falls back to
+# the site copy, so the build never breaks for want of it.
+SOURCES = os.path.join(HERE, "..", "..", "source-photos")
+
+
+def source_for(card):
+    hi = card.get("hi")
+    if hi:
+        path = os.path.join(SOURCES, hi)
+        if os.path.exists(path):
+            return path
+        print("       (no original for %s - using the site copy)" % card["key"])
+    return os.path.join(IMAGES, card["src"])
+
+
 def build(card):
-    src = os.path.join(IMAGES, card["src"])
+    src = source_for(card)
     if not os.path.exists(src):
         print("  MISSING PHOTO %s" % card["src"])
         return None
@@ -440,7 +594,7 @@ def build(card):
     fitted = card.get("mode") == "fit"
     canvas = (letterbox(src) if fitted else
               cover(src, card.get("bias", 0.35), card.get("zoom", 1.0),
-                    card.get("bias_x", 0.5)).convert("RGBA"))
+                    card.get("bias_x", 0.5), card.get("rot", 0)).convert("RGBA"))
 
     f_head = font("PlusJakartaSans-ExtraBold.ttf", 74)
     f_sub = font("PlusJakartaSans-Medium.ttf", 30)
