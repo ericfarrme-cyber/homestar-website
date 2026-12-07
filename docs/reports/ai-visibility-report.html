@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HomeStar in AI Search</title>
+<meta name="claude:search" content="A monthly report on how ChatGPT and Google present a Fishers, Indiana remodeling company. Shows a scoreboard of twelve logged-out ChatGPT answers by category and wording, a history of presence across seven sweeps, Google Search Console trends, and a ranked list of next actions. Reads like a newspaper graphics-desk briefing in navy, white and green.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* VOICE: a newspaper graphics-desk briefing — finding first, figures, then what to do.
+   IDEA: a scorecard pinned to the wall after each sweep; every answer is one marked circle.
+   PICTURE: the 12-answer scoreboard, October against December, row per category.
+   COLOUR and TYPE: navy ground strip, white page, earned green for wins, brick for misses; Archivo + Source Serif.
+   LAYOUT: one column to 980px, figures row, scoreboard, history bars, findings, actions. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#F6F7FA,#0F1216);--card:light-dark(#FFFFFF,#171B21);--soft:light-dark(#EEF1F6,#1E242C);
+  --ink:light-dark(#14181F,#E9ECF1);--mid:light-dark(#4C5663,#AEB8C4);--faint:light-dark(#6B7581,#8C97A3);
+  --rule:light-dark(#DDE3EC,#2A313A);--firm:light-dark(#C3CCD9,#3A424D);
+  --navy:light-dark(#1F3A66,#89ABDF);--navysoft:light-dark(#E3EAF5,#1C2635);
+  --win:light-dark(#2F6B4F,#6FB08A);--winsoft:light-dark(#E0EDE6,#182A22);
+  --miss:light-dark(#A8442A,#D9825F);--misssoft:light-dark(#F5E3DD,#2E1E17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.ui,th,.fig-n,.dot,.tag{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:980px;margin:0 auto}
+.mast{background:var(--navy);color:light-dark(#fff,#0F1216)}
+.mast .wrap{padding-block:12px 4px}
+.mast p.kick{font-family:Archivo,sans-serif;font-size:14px;font-weight:600;margin:0 0 14px;opacity:.85}
+h1{font-size:clamp(32px,5.4vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+.stand{font-size:19px;line-height:1.5;margin:0;max-width:62ch;opacity:.92}
+h2{font-size:clamp(24px,3.2vw,32px);line-height:1.15;font-weight:700;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:19px;font-weight:700;margin:0 0 8px;line-height:1.3}
+p{margin:0 0 16px;max-width:68ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fig-c{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:18px}
+.fig-n{font-size:clamp(30px,4vw,42px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.fig-l{font-family:Archivo,sans-serif;font-size:14px;font-weight:600;margin-top:8px}
+.fig-d{font-size:14px;color:var(--mid);margin-top:4px}
+.good{color:var(--win)}.bad{color:var(--miss)}
+.board{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:8px 20px 18px}
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;font-weight:600;color:var(--faint);text-align:left;padding:12px 12px 8px 0;border-bottom:1px solid var(--firm)}
+td{padding:14px 12px 14px 0;border-bottom:1px solid var(--rule);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.cat{font-family:Archivo,sans-serif;font-weight:700;font-size:17px}
+.cat small{display:block;font-weight:500;font-size:13px;color:var(--faint)}
+.runs{display:flex;gap:6px;flex-wrap:wrap}
+.dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;border:1.5px solid var(--firm);color:var(--mid)}
+.dot.pick{background:var(--win);border-color:var(--win);color:light-dark(#fff,#0F1216)}
+.dot.in{background:var(--navysoft);border-color:var(--navy);color:var(--navy)}
+.dot.out{border-style:dashed;color:var(--faint)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:4px;white-space:nowrap}
+.tag.up{background:var(--winsoft);color:var(--win)}.tag.flat{background:var(--soft);color:var(--mid)}.tag.down{background:var(--misssoft);color:var(--miss)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-family:Archivo,sans-serif;font-size:13px;color:var(--mid)}
+.legend span{display:flex;align-items:center;gap:7px}.legend .dot{width:16px;height:16px}
+.hist{display:grid;gap:9px;margin-top:6px}
+.hrow{display:grid;grid-template-columns:96px minmax(0,1fr) 52px;gap:12px;align-items:center;font-family:Archivo,sans-serif;font-size:14px}
+.track{height:22px;background:var(--soft);border-radius:3px;overflow:hidden}
+.bar{height:100%;background:var(--navy);border-radius:3px}
+.bar.now{background:var(--win)}
+.hrow .v{text-align:right;font-weight:700;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px 22px}
+.card.flag{border-color:var(--miss);background:var(--misssoft)}
+.card.win{border-left:4px solid var(--win)}
+blockquote{margin:0 0 14px;padding:0 0 0 14px;border-left:3px solid var(--navy);font-style:italic;color:var(--mid)}
+.gsc td.n,.gsc th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.acts{counter-reset:a;display:grid;gap:12px;padding:0;margin:0;list-style:none}
+.acts li{counter-increment:a;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px 16px 58px;position:relative}
+.acts li::before{content:counter(a);position:absolute;left:18px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:light-dark(#fff,#0F1216);display:grid;place-items:center;font:700 14px Archivo,sans-serif}
+.acts b{font-family:Archivo,sans-serif}
+.who{font-family:Archivo,sans-serif;font-size:13px;color:var(--faint);margin-left:6px}
+.foot{font-size:14px;color:var(--mid)}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.dot{width:28px;height:28px;font-size:12px}.hrow{grid-template-columns:78px minmax(0,1fr) 46px}
+  .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}
+  .stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font:600 13px Archivo,sans-serif;color:var(--faint)}}
+</style>
+</head>
+<body>
+<header class="mast band"><div class="wrap">
+  <p class="kick">HomeStar Services &amp; Contracting · AI search report · Run #8, 7 December 2026</p>
+  <h1>ChatGPT now names HomeStar first for bathrooms in Fishers, on every wording</h1>
+  <p class="stand">Twelve logged-out ChatGPT answers on the pinned questions: HomeStar appeared in all twelve and was the recommended call in six. Bathroom moved from 5th to 1st on the hardest wording. Kitchen is still the one category that never converts.</p>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap">
+  <div class="figs" id="figs"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Every answer, October against December</h2>
+  <p>Each circle is one ChatGPT answer. The number is HomeStar's position in the list. The three wordings are pinned so months compare: a category list, a "best company" question, and "who should I get quotes from".</p>
+  <div class="board scroll">
+    <table class="stack">
+      <thead><tr><th>Category</th><th>3 Oct (Run #7)</th><th>7 Dec (Run #8)</th><th>Recommended</th></tr></thead>
+      <tbody id="board"></tbody>
+    </table>
+    <div class="legend">
+      <span><i class="dot pick"></i>Named as the pick or first call</span>
+      <span><i class="dot in"></i>In the list, not the pick</span>
+      <span><i class="dot out"></i>Absent</span>
+    </div>
+    <p class="foot" style="margin:10px 0 0">October logged only the count of recommendations for basement and whole-home, not which answers, so those circles are not marked as picks.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Presence across seven sweeps</h2>
+  <p>Answers that mention HomeStar, out of 12. Before October the wordings were not pinned, so earlier swings are partly phrasing.</p>
+  <div class="hist" id="hist"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>What changed</h2>
+  <div class="two">
+    <div class="card win">
+      <h3>The breadth sentence is gone</h3>
+      <p>In October the category-list wording put HomeStar 5th and described it as a contractor offering "bathrooms as well as kitchens, flooring, tile, painting". Flooring, painting and decks were demoted on the site that day. In December no bathroom answer lists them, and HomeStar is "my pick for full renovations".</p>
+      <blockquote>Particularly worth considering for a higher-end primary bathroom.</blockquote>
+    </div>
+    <div class="card win">
+      <h3>The place card is ours, and it says "Bathroom remodeler"</h3>
+      <p>A HomeStar card rendered in all twelve answers, 5.0 stars, labelled Bathroom remodeler, with a real HomeStar bathroom photo and no street address. None of November's problems came back: no Texas HVAC truck, no star mascot, no "General Contractor". This is the first sweep since the Bing Places listing published.</p>
+    </div>
+    <div class="card flag">
+      <h3>Kitchen: 4th, three times, never the pick</h3>
+      <p>MJ Woodstone is the "first call"; Nicholas Design Build (Houzz 4.9 from 15) and Chateau Kitchens sit above. The October put-down ("without necessarily going with the most design-oriented firm") is gone, and ChatGPT now quotes HomeStar's own kitchen pricing. The position has not moved.</p>
+    </div>
+    <div class="card">
+      <h3>Whole-home: design-build, and Houzz said out loud</h3>
+      <p>Every whole-home answer now calls HomeStar a design-build company. Bender Homes, with five Best of Houzz awards, leads the category. One answer recommended interviewing Bender and HomeStar first; another cited HomeStar's "90 Google reviews in the business listing and 5 Houzz reviews".</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>On Google: clicks up, service pages slipping</h2>
+  <p>Search Console, read 7 December. The technical posts are carrying the site; the town and service pages lost ground in the last four weeks.</p>
+  <div class="board scroll">
+    <table class="gsc stack">
+      <thead><tr><th>Measure</th><th class="n">Earlier</th><th class="n">Now</th><th>Read</th></tr></thead>
+      <tbody id="gsc"></tbody>
+    </table>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>What to do next</h2>
+  <ol class="acts">
+    <li><b>Fix the Bing Places pin and connect reviews.</b><span class="who">Eric · Microsoft sign-in</span><br>The Bing card is what ChatGPT now shows, but it sits in Carmel with no stars, and HomeStar is not in Bing's top 10 for "bathroom remodeling Fishers IN".</li>
+    <li><b>Houzz: from 5 reviews towards 15.</b><span class="who">Eric · client asks</span><br>Unchanged since September and now quoted in an answer. Also move the Houzz category off "General Contractor".</li>
+    <li><b>Kitchen proof, not kitchen copy.</b><span class="who">Photos and reviews</span><br>Every firm above HomeStar in kitchen is design-led and Houzz-backed. More finished kitchen projects and kitchen reviews are the lever.</li>
+    <li><b>Two small site fixes.</b><span class="who">Claude · on approval</span><br>Update the review count from 85 to the current figure, and remove flooring, painting and decks from the terms page, which ChatGPT is reading.</li>
+    <li><b>Re-read on 12 December.</b><span class="who">Claude</span><br>Indexing, the slipping service pages and Core Web Vitals against the 14 November baseline, and ChatGPT Business Hub insights against 13 November.</li>
+  </ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <p class="foot">Method: 12 logged-out ChatGPT runs in a private automated browser, three pinned wordings for each of bathroom, kitchen and basement in Fishers and whole-home in Hamilton County. "Recommended" means HomeStar was the named pick or first call, or in the closing interview list; most December answers ended with a scope questionnaire rather than a shortlist. One run hung and was re-issued. Full log in the website repository under docs/ai-share-of-voice-log.md and docs/seo-report-2026-12.md.</p>
+</div></section>
+</main>
+
+<script>
+{
+const figs=[
+  ["12/12","Answers that mention HomeStar","October: 11/12","good"],
+  ["6/12","Answers that recommend HomeStar","October: 5/12","good"],
+  ["1 · 1 · 1","Bathroom positions","October: 5 · 1 · 2","good"],
+  ["0/3","Kitchen answers that recommend HomeStar","Unchanged since October","bad"]];
+document.getElementById("figs").innerHTML=figs.map(f=>`<div class="fig-c"><div class="fig-n ${f[3]}">${f[0]}</div><div class="fig-l">${f[1]}</div><div class="fig-d">${f[2]}</div></div>`).join("");
+
+const dot=r=>r==null?`<span class="dot out">–</span>`:`<span class="dot ${r[1]?"pick":"in"}">${r[0]}</span>`;
+const rows=[
+  ["Bathroom","Fishers",[[5,0],[1,1],[2,1]],[[1,1],[1,1],[1,1]],"2/3 → 3/3","up"],
+  ["Basement","Fishers",[[2,0],[1,0],[2,0]],[[1,1],[1,1],[2,0]],"2/3 → 2/3","flat"],
+  ["Whole-home","Hamilton County",[[3,0],[4,0],null],[[3,0],[4,0],[2,1]],"1/3 → 1/3","flat"],
+  ["Kitchen","Fishers",[[4,0],[2,0],[5,0]],[[4,0],[4,0],[4,0]],"0/3 → 0/3","down"]];
+document.getElementById("board").innerHTML=rows.map(r=>`<tr><td><div class="cat">${r[0]}<small>${r[1]}</small></div></td><td><div class="runs">${r[2].map(dot).join("")}</div></td><td><div class="runs">${r[3].map(dot).join("")}</div></td><td><span class="tag ${r[5]}">${r[4]}</span></td></tr>`).join("");
+
+const hist=[["5 Aug",6],["14 Aug",12],["26 Aug",9],["7 Sep",11],["19 Sep",8],["3 Oct",11],["7 Dec",12]];
+document.getElementById("hist").innerHTML=hist.map((h,i)=>`<div class="hrow"><span>${h[0]}</span><div class="track"><div class="bar${i==hist.length-1?" now":""}" style="width:${h[1]/12*100}%"></div></div><span class="v">${h[1]}/12</span></div>`).join("");
+
+const gsc=[
+  ["Clicks, last 28 days","147","197","Up 34%"],
+  ["Clicks, 90 days","498 (Oct)","559","Up 12%"],
+  ["Click-through rate, 28 days","0.7%","0.9%","Up"],
+  ["Kerdi-Board vs membrane post, clicks","0","17","New in November; 1,059 impressions"],
+  ["Fishers kitchen page, position","12.0","21.8","Slipped"],
+  ["Bathroom guide, position","11.4","18.0","Slipped"],
+  ["Homepage, position","9.8","13.2","Slipped"],
+  ["Pages in Google's index","141 (14 Nov)","128","Not yet re-judged; every refusal predates the 14 Nov fix"]];
+document.getElementById("gsc").innerHTML=gsc.map(g=>`<tr><td>${g[0]}</td><td class="n">${g[1]}</td><td class="n"><b>${g[2]}</b></td><td>${g[3]}</td></tr>`).join("");
+}
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+</script>
+</body>
+</html>

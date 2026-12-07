@@ -35,6 +35,67 @@ positions, never just the mean.
 
 ---
 
+# ✅ 2026-12-07 — RUN #8 FULL PROTOCOL (12 logged-out runs, playwright-incognito, pinned phrasings)
+
+First sweep on the pinned wordings, so the first one directly comparable phrasing-for-phrasing.
+All 12 ran logged out; W3 hung once and was re-issued on a fresh page. No CAPTCHA, no block.
+This is also the **first sweep since Bing Places published** — and it shows.
+
+| Query | Run #7 (10-03) | **Run #8 positions (P1, P2, P3)** | present | **shortlisted** |
+|---|---|---|---|---|
+| Bathroom, Fishers | 5, 1, 2 · 2/3 | **1, 1, 1** | 3/3 | **3/3** |
+| Kitchen, Fishers | 4, 2, 5 · 0/3 | 4, 4, 4 | 3/3 | 0/3 |
+| Basement, Fishers | 2, 1, 2 · 2/3 | 1, 1, 2 | 3/3 | 2/3 (M3 borderline, counted no) |
+| Whole-home, Hamilton Co. | 3, 4, absent · 1/3 | 3, 4, 2 | 3/3 | 1/3 |
+| **Total** | 11/12 · 5/12 | | **12/12** | **6/12** |
+
+**Format change:** most answers no longer end with a "my shortlist" paragraph — they end with a
+budget/scope questionnaire. "Shortlisted" now means named in the opener's set, tagged "My first
+call"/"My pick", or in a closing interview list.
+
+## 🟢 Bathroom: the phrasing-1 penalty is gone
+Run #7 put HomeStar 5th on the category-listing wording and blamed the breadth sentence
+(*"bathrooms as well as kitchens, flooring, tile, painting"*). That sentence is gone from all three
+answers, and HomeStar is **#1 on all three wordings**, tagged *"My pick for full renovations"* (B1)
+and *"My first call for a full remodel"* (B3), above Indy Renovation (42 reviews), MJ Woodstone (24)
+and Baths By Bee (103). Described as *"particularly worth considering for a higher-end primary
+bathroom"*. The 2026-10-03 demotion of flooring/painting/decks is the change that lines up with this.
+
+## 🟢 The place card is now ours, and it says "Bathroom remodeler"
+A HomeStar card rendered in **12 of 12** answers, 5.0, labelled **"Bathroom remodeler"** in 11
+(W3 showed no label). Opened in B1: a real HomeStar bathroom photo, address shown only as
+"Fishers, Indiana, USA". **None of the 2026-11-15 problems reproduced** — no Texas HVAC truck, no
+star mascot, no "General Contractor", no street address. Bing Places is the likely cause: Run #7
+was the pre-Bing baseline, and Bing now renders a HomeStar entity (see the Dec SEO report).
+
+The trade-off: the same "Bathroom remodeler" label sits on the kitchen, basement and whole-home cards.
+
+## 🔴 Kitchen: still 0/3, now a stable #4
+MJ Woodstone is "My first call" in K2 and K3; Nicholas ("for upscale projects", Houzz 4.9/15) and
+Chateau (4.9/321) also sit above. The Run #7 put-down (*"without necessarily going with the most
+design-oriented firm"*) is gone; HomeStar is now *"family-owned design-build"* with our own kitchen
+pricing quoted back (*"project minimums around $40,000, many full remodels $50,000–$100,000"*).
+Better described, same position. K2 still lists "flooring" among HomeStar's kitchen services.
+
+## 🟡 Whole-home: present 3/3, shortlisted once
+Design-build is now the description in every run. Bender Homes (Best of Houzz 2020–24) replaced
+Nicholas as category leader. W2 put HomeStar in "one more company I'd interview" and left it out
+of the final three; W3 named it second in *"I'd start by interviewing: Bender Homes, HomeStar…"*.
+W3 also said **"5 Houzz reviews"** out loud — the Houzz gap is now visible in the answer itself.
+"100+ projects" was not quoted in any run.
+
+## Citations
+HomeStar never got a citation link of its own — facts come from the place listing (5.0, **90**
+Google reviews) and "company profile"/website. Competitors were cited via HomeAdvisor,
+ContractorsRanked, Houzz and Angi. The one-year warranty is being read from
+`public/terms-and-conditions.html`, which still lists "flooring, painting, and deck construction".
+
+## Houzz
+Nicholas cited at 15 (Run #7 said 89 — a different profile or a recount), Bender with Best of Houzz
+awards, Everything Home 4.9/321 (card rendered as Chateau). HomeStar: **5, unchanged since September.**
+
+---
+
 # 🔍 2026-10-03 — SAME-PHRASING CONTROL TEST (bathroom, 3 runs, one wording)
 
 Eric asked why bathroom appeared to drop from 1.0 in September to 2.67 in Run #7. Ran the Run #7

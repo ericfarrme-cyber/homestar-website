@@ -81,3 +81,13 @@ DONE 2026-11-14 https://www.thehomestarservice.com/blog/kerdi-board-vs-kerdi-mem
 DONE 2026-11-14 https://www.thehomestarservice.com/blog/why-shower-niches-leak
 DONE 2026-11-14 https://www.thehomestarservice.com/blog/curbless-shower-what-it-takes
 DONE 2026-11-14 https://www.thehomestarservice.com/blog/linear-vs-centre-shower-drain
+# 2026-12-07 - the two Carmel Dovetail project pages (added 2026-12-01, never
+# submitted). IndexNow 200. URL Inspection: both already indexed, no request needed.
+DONE 2026-12-07 https://www.thehomestarservice.com/projects/primary-suite-remodel-carmel
+DONE 2026-12-07 https://www.thehomestarservice.com/projects/lounge-living-room-theatre-carmel
+# 2026-12-07 - GSC Request Indexing: /bathroom-remodeling-fishers-in. Its only crawl
+# (2026-07-06) recorded user-declared canonical = HOMEPAGE, the root-overwrite bug fixed
+# 2026-11-14, so the page has changed since Google judged it. Accepted into priority queue.
+DONE 2026-12-07 https://www.thehomestarservice.com/bathroom-remodeling-fishers-in
+# NOT requested: /basement-finishing-fishers-in. Its 2026-07-09 crawl already carried its
+# own canonical and was still refused - a quality judgement on an unchanged page.
