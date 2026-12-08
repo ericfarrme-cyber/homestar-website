@@ -45,7 +45,7 @@ SOURCES = ST.SOURCES
 OUT = os.path.join(HERE, "renders", "story-videos")
 MUSIC = os.path.join(HERE, "..", "..", "Pending", "music")   # repo root, gitignored
 
-W, H, FPS = 1080, 1920, 30
+W, H, FPS = ST.W, ST.H, 30   # 1080x1920, or the STORY_SIZE override (see build_stories)
 
 ST.CITY_BY_PREFIX.setdefault("adams-primary-bath", "Noblesville")
 
@@ -212,6 +212,38 @@ STILLS = [
          eyebrow="PRIMARY SHOWER · NOBLESVILLE", head="One Tile, Three Ways.\nHex in the Pan."),
     dict(key="P16", src="carmel-double-shower-2.jpg",
          eyebrow="DOUBLE SHOWER BATH · CARMEL", head="Dark Cabinetry\nUnder Backlit Glass."),
+    # week of Dec 21: older jobs, words from what the frame shows or the page says
+    dict(key="P22", src="modern-farmhouse-1.jpg",
+         eyebrow="FARMHOUSE BATH · FISHERS", head="Patterned Tile.\nA Wood-Tone Vanity."),
+    dict(key="P23", src="fishers-double-shower-3.jpg",
+         eyebrow="PRIMARY BATH · FISHERS", head="Black-Framed Mirrors.\nWarm Wood Below."),
+    dict(key="P24", src="marble-master-bathroom-fishers-2.jpg",
+         eyebrow="MARBLE BATH · FISHERS", head="Carrara Marble,\nUnder a Rain Head."),
+    dict(key="P25", src="carmel-basement-bath-6.jpg",
+         eyebrow="BASEMENT BATH · CARMEL", head="A Full Bath,\nDownstairs."),
+    dict(key="P26", src="noblesville-floor-to-ceiling-tile-3.jpg",
+         eyebrow="PRIMARY BATH · NOBLESVILLE", head="Freestanding Tub,\nTile Floor to Ceiling."),
+    dict(key="P27", src="noblesville-floor-to-ceiling-tile-4.jpg",
+         eyebrow="PRIMARY BATH · NOBLESVILLE", head="One Long Vanity.\nOne Lit Mirror."),
+    dict(key="P28", src="geist-upper-level-10.jpg",
+         eyebrow="PRIMARY SUITE · GEIST", head="Stained Wood Overhead.\nSoft Light Around It."),
+    # week of Dec 7: frames from the finished footage (assets/frames) and site photos
+    dict(key="X1", src=os.path.join(HERE, "assets", "frames", "XWM.jpg"),
+         eyebrow="BASEMENT · WESTFIELD", head="A Sauna,\nRight Downstairs."),
+    dict(key="X2", src=os.path.join(HERE, "assets", "frames", "XBO.jpg"),
+         eyebrow="PRIMARY BATH · CARMEL", head="A Freestanding Tub\nAgainst Green Tile."),
+    dict(key="X3", src=os.path.join(HERE, "assets", "frames", "XG3.jpg"),
+         eyebrow="PRIMARY BATH · GEIST", head="Brass Against\nNavy Tile."),
+    dict(key="X4", src=os.path.join(HERE, "assets", "frames", "XCO.jpg"),
+         eyebrow="PRIMARY BATH · NOBLESVILLE", head="Black Stainless Faucets.\nA Dark Feature Wall."),   # Eric 2026-12-06: not bronze
+    dict(key="P29", src="noblesville-floor-to-ceiling-tile-2.jpg", bias=0.0,
+         eyebrow="PRIMARY BATH · NOBLESVILLE", head="A Gold Chandelier\nOver the Tub."),
+    dict(key="P33", src="white-oak-primary-bath-fishers-6.jpg",
+         eyebrow="PRIMARY BATH · FISHERS", head="Two Sinks.\nOne White Oak Vanity."),
+    dict(key="P34", src="geist-upper-level-9.jpg",
+         eyebrow="UPPER LEVEL · GEIST", head="Panel Molding\nUp the Stairs."),
+    dict(key="P31", src="fishers-full-gut-walk-in-3.jpg",
+         eyebrow="WALK-IN SHOWER · FISHERS", head="A Half Wall\nKeeps the Glass Short."),
 ]
 
 # Music rotation: track, start second (from MUSIC.md best-window table).
@@ -546,7 +578,7 @@ def still(card):
     frame = big.resize((W, H), Image.LANCZOS).convert("RGBA")
     frame.alpha_composite(top_whisper())
     frame.alpha_composite(text_layer(card["head"], card["eyebrow"]))
-    out = os.path.join(OUT, "%s-%s.jpg" % (card["key"], os.path.splitext(card["src"])[0]))
+    out = os.path.join(OUT, "%s-%s.jpg" % (card["key"], os.path.splitext(os.path.basename(card["src"]))[0]))
     frame.convert("RGB").save(out, quality=93)
     return out
 

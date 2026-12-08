@@ -33,11 +33,17 @@ OUT = os.path.join(HERE, "renders", "stories")
 FONTS = os.path.join(HERE, "fonts")
 
 W, H = 1080, 1920
+# STORY_SIZE=1080x1350 renders the 4:5 Feed cut of the same story (ads).
+# Feed has no story UI to dodge, so the safe margins shrink with it.
+if os.environ.get("STORY_SIZE"):
+    W, H = (int(v) for v in os.environ["STORY_SIZE"].lower().split("x"))
 S = 2  # supersample, then downsample - keeps the type crisp
 
 # Story-safe area. Anything outside this is under platform chrome.
 SAFE_TOP = 260
 SAFE_BOTTOM = 340
+if H < 1600:
+    SAFE_TOP, SAFE_BOTTOM = 90, 110
 
 LEFT = 72
 

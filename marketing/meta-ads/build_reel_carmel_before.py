@@ -54,7 +54,7 @@ OUT_MUSIC = os.path.join(OUT_DIR, "FF-carmel-whole-home-before--reels-upload.mp4
 W, H, FPS = 1080, 1920, 30
 XFADE = 0.6
 
-MUSIC = os.path.join(os.path.expanduser("~"), "Downloads", "Coming Up.mp3")
+MUSIC = os.path.join(os.path.expanduser("~"), "Downloads", "Million Bucks.mp3")
 MUSIC_LUFS = -20
 FADE_IN, FADE_OUT = 1.2, 2.2
 
@@ -66,26 +66,32 @@ FADE_IN, FADE_OUT = 1.2, 2.2
 # The music starts at the track's first clean downbeat (1.927s) so that video
 # time 0 IS a downbeat - otherwise the whole grid sits at an offset and nothing
 # lines up.
-BEATMAP = os.path.join(HERE, "_beatmaps", "Coming Up.json")
-MUSIC_START = 1.927
+BEATMAP = os.path.join(HERE, "_beatmaps", "Million Bucks.json")
+MUSIC_START = 42.562
 
 # Bars per shot. 2 is the base hold; the kitchen gets 3 because it is the room
 # the reel is really about, and a longer hold still lands on the grid.
-# The kitchen cannot take three bars: its only Robb-free window is 132.0s to the
-# end of a 137.75s clip, and a three-bar hold plus the crossfade needs 6.31s.
-# Asking for more than the clip holds does not error - ffmpeg quietly returns a
-# short segment, the xfade offsets downstream stop matching the material, and
-# whole shots vanish from the finished reel. `check_source_bounds` now refuses
-# that instead of letting it through. The three-bar hero hold moves to the
-# primary bath, which has 55 seconds to give.
-SHOT_BARS = [2, 2, 2, 2, 2, 3, 2]
+# Million Bucks is 92.3 BPM, so a bar is 2.60s - nearly a full second longer
+# than the tracks this reel was cut to before. Seven shots at two bars each
+# would run 36s, so the opening is deliberately quick (one bar each) and the
+# reel settles into two-bar holds once it is inside the house.
+#
+# The music starts at 42.563s, a downbeat, which puts the chorus - "do I see a
+# better version looking back at me" - across the top of the reel and the
+# track's section change at about 5s in.
+#
+# The kitchen only gets one bar. Its sole Robb-free window is 132.0s to the end
+# of a 137.75s clip, and two bars plus the crossfade needs 5.80s of a 5.75s
+# window. check_source_bounds refuses anything longer rather than letting
+# ffmpeg return a short segment and silently drop later shots.
+SHOT_BARS = [1, 1, 2, 2, 1, 2, 2]
 
 # (source, start, note) - the hold is no longer chosen here, the music sets it.
 SHOTS = [
     (V1,   1.00, "truck at the kerb, walking up"),
     (V2,  19.80, "front door, the hello mat, stepping in"),
     (V2,  30.40, "entry, oak stair, carpet runner"),
-    (V2, 132.00, "kitchen, under-cabinet lights on - three bars, the hero shot"),
+    (V2, 132.00, "kitchen, under-cabinet lights on - the hero shot"),
     # The walk-in is 23-27s: through the doorway, the room opening up, window
     # and washer coming into view. Past 28s the camera has settled on the
     # counter and it is just a close-up of cabinet doors.
@@ -95,6 +101,16 @@ SHOTS = [
 ]
 
 
+def source_duration(path, _cache={}):
+    if path not in _cache:
+        err = subprocess.run([FF, "-hide_banner", "-i", path],
+                             capture_output=True, text=True).stderr
+        m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+        _cache[path] = (int(m.group(1)) * 3600 + int(m.group(2)) * 60
+                        + float(m.group(3))) if m else None
+    return _cache[path]
+
+
 def beat_locked_segments():
     """Turn the bar counts into cut times taken from the measured downbeats.
 
@@ -102,21 +118,54 @@ def beat_locked_segments():
     builder's arithmetic is  cumulative = sum(durations) - n*XFADE.  So each
     duration is its musical hold plus one XFADE, which puts every boundary
     exactly on a downbeat.
+
+    MUSIC_START has to be a downbeat the beat map actually measured, not a
+    rounded copy of one: the filter below is `>=`, so a start 1ms later than the
+    real downbeat drops it and hands every shot an extra bar.
+
+    Where a shot cannot physically hold for its bars - the kitchen has 5.75s of
+    Robb-free footage and two bars plus a crossfade needs 5.80s - it is trimmed
+    to what exists and the missing fraction is given to the next shot, so only
+    that one cut drifts early and every later cut stays on the music.
     """
     m = json.load(open(BEATMAP, encoding="utf-8"))
     downs = [d for d in m["downbeats"] if d >= MUSIC_START - 1e-6]
     if len(downs) < sum(SHOT_BARS) + 1:
         sys.exit("beat map does not reach far enough for %d bars" % sum(SHOT_BARS))
 
-    cuts, idx = [0.0], 0
+    idx, holds = 0, []
+    at = downs[0]
     for bars in SHOT_BARS:
         idx += bars
-        cuts.append(round(downs[idx] - MUSIC_START, 3))
+        holds.append(downs[idx] - at)
+        at = downs[idx]
+
+    borrowed = []
+    for i, (src, ss, _note) in enumerate(SHOTS):
+        total = source_duration(src)
+        if total is None:
+            continue
+        room = total - ss - 0.05 - XFADE      # what the clip can actually hold
+        if holds[i] > room:
+            spill = holds[i] - room
+            if i + 1 >= len(holds):
+                sys.exit("last shot is %.2fs short of its bars" % spill)
+            holds[i] = room
+            holds[i + 1] += spill
+            borrowed.append((i, spill))
+
+    cuts, t = [0.0], 0.0
+    for h in holds:
+        t += h
+        cuts.append(round(t, 3))
 
     segs = []
     for i, (src, ss, note) in enumerate(SHOTS):
-        hold = cuts[i + 1] - cuts[i]
-        segs.append((src, ss, round(hold + XFADE, 3), note, round(cuts[i], 3), round(hold, 3)))
+        segs.append((src, ss, round(holds[i] + XFADE, 3), note,
+                     round(cuts[i], 3), round(holds[i], 3)))
+    for i, spill in borrowed:
+        print("  note: shot %d trimmed %.2fs to fit its clip; given to shot %d"
+              % (i + 1, spill, i + 2))
     return segs, cuts, m
 
 
@@ -157,6 +206,8 @@ AD = {
     "end_sub":  "Every surface. Follow to see what it becomes.",
     "cta":      "GET A FREE ESTIMATE",
     "badge_r":  "5.0 \u2605 GOOGLE",
+    "partner_label": "EXCITED TO PARTNER WITH",
+    "partner_name":  "Pink Elephant Home on design",
 }
 
 # ── the scope, on screen ─────────────────────────────────────────────────────
@@ -187,7 +238,7 @@ BEAT_IN = CUTS[3] + 0.45
 BEAT_OUT = CUTS[4] - 0.75
 HOOK_FADE_IN, HOOK_FADE_OUT = 0.80, 0.75
 BEAT_FADE_IN, BEAT_FADE_OUT = 0.75, 0.85
-END_DUR = 3.4
+END_DUR = 4.2
 
 LOGO_PNG = os.path.join(HERE, "_carmel_chrome.png")
 HOOK_PNG = os.path.join(HERE, "_carmel_hook.png")
@@ -239,10 +290,81 @@ def spec_plates():
     return out
 
 
+# ── End card ─────────────────────────────────────────────────────────────────
+PARTNER_BADGE = os.path.join(HERE, "assets", "pink-elephant-home-badge.png")
+
+
+def plate_endcard_partner(ad, path):
+    """The shared end card plus the design partner's mark.
+
+    Written here rather than in build_video_ads because every other ad's end
+    card should stay as it is. The badge is a white disc, so it sits on the
+    navy without a container; it keeps its own black rim as the edge.
+    """
+    from PIL import ImageDraw
+    S = V.S
+    W, H = V.W * S, V.H * S
+    img = Image.new("RGBA", (W, H), BRAND.NAVY + (255,))
+    d = ImageDraw.Draw(img)
+    pad = int(76 * S)
+    inner = W - pad * 2
+
+    f, lines, tr = BRAND.fit_lines(d, ad["end_head"], "ExtraBold", inner,
+                                   max_px=int(86 * S), min_px=int(46 * S),
+                                   max_lines=4)
+    lh = int(f.size * 1.05)
+    f_s = BRAND.font("Medium", int(33 * S))
+    sub = BRAND.wrap(d, ad["end_sub"], f_s, inner)
+    sub_lh = int(f_s.size * 1.36)
+
+    badge_px = int(190 * S)
+    f_pl = BRAND.font("ExtraBold", int(21 * S))
+    f_pn = BRAND.font("Medium", int(34 * S))
+    partner_h = badge_px
+
+    block = (lh * len(lines) + int(24 * S) + sub_lh * len(sub)
+             + int(54 * S) + partner_h)
+    y = (H - block) // 2 - int(60 * S)
+
+    d.rectangle([pad, y - int(46 * S), pad + int(84 * S), y - int(38 * S)],
+                fill=BRAND.GREEN + (255,))
+    for ln in lines:
+        BRAND.draw_tracked(d, (pad, y), ln, f, BRAND.WHITE, tr)
+        y += lh
+    y += int(20 * S)
+    for ln in sub:
+        d.text((pad, y), ln, font=f_s, fill=BRAND.GREEN_LT)
+        y += sub_lh
+
+    y += int(54 * S)
+    badge = Image.open(PARTNER_BADGE).convert("RGBA").resize(
+        (badge_px, badge_px), Image.LANCZOS)
+    img.alpha_composite(badge, (pad, y))
+    # Centre the two-line lockup against the badge rather than hanging it from
+    # the top, or the taller badge leaves the words floating.
+    tx = pad + badge_px + int(30 * S)
+    gap = int(14 * S)
+    th = f_pl.size + gap + int(f_pn.size * 1.2)
+    ty = y + (badge_px - th) // 2
+    BRAND.draw_tracked(d, (tx, ty), ad["partner_label"], f_pl,
+                       BRAND.GREEN_LT, 2.2 * S)
+    d.text((tx, ty + f_pl.size + gap), ad["partner_name"], font=f_pn,
+           fill=BRAND.WHITE)
+    y += partner_h
+
+    f_c = BRAND.font("ExtraBold", int(27 * S))
+    BRAND.pill(d, pad, y + int(58 * S), ad["cta"], f_c, BRAND.GREEN + (255,),
+               BRAND.WHITE, tracking=1.0 * S, pad_x=int(32 * S),
+               pad_y=int(18 * S))
+
+    BRAND.wordmark(d, pad, (V.H - V.SAFE_BOTTOM - 120) * S, S, on_dark=True)
+    return V._down(img, path)
+
+
 def build():
     make_logo_plate()
     V.plate_hook(AD, HOOK_PNG)
-    V.plate_endcard(AD, END_PNG)
+    plate_endcard_partner(AD, END_PNG)
     specs = spec_plates()
 
     cmd = [FF, "-y", "-hide_banner", "-loglevel", "error"]
@@ -348,4 +470,4 @@ for i, (src, ss, dur_, note, cut, hold) in enumerate(SEG_FULL, 1):
     print(f"  {i}. {os.path.basename(src)[-10:-4]}  src {ss:6.1f}s  "
           f"cut@{cut:6.3f}s  hold {hold:.3f}s ({bars} bars)  {note}")
 add_music(secs)
-print(f"wrote {os.path.basename(OUT_MUSIC)} with Coming Up @ {MUSIC_START:.1f}s")
+print(f"wrote {os.path.basename(OUT_MUSIC)} with {os.path.splitext(os.path.basename(MUSIC))[0]} @ {MUSIC_START:.1f}s")

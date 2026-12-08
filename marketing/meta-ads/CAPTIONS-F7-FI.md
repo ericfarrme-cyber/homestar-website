@@ -625,3 +625,31 @@ only as good as the sheet it came from, and the frames get re-checked rather tha
 2. **F6's homeowner** - its before footage shows toiletries and medication bottles, and that family
    also appears in the testimonial video.
 3. **Westfield square footage** - above.
+
+## FQ — `curbless-primary-bath-noblesville` (walkthrough)
+
+Codes FG and FH were already spoken for — FG by the Geist upper level and FH
+by the Fishers double shower — and the Adams renders had claimed both. The
+publisher pairs a render with a caption by code, so the Noblesville bathroom
+was one `--confirm` away from going out with a Geist bedroom caption about a
+planked ceiling. Moved to FQ and FR, which were free.
+
+> The best part of this bathroom is the part you can't see.
+>
+> Under 152 square feet of floor tile there's electric radiant heat. Behind the shower wall, Schluter-Kerdi waterproofing with an integrated drain flange and a 25-year warranty. Neither one photographs. Both are why this room will still be right in fifteen years.
+>
+> What you can see: a curbless shower with no lip to step over, 165 square feet of stacked tile, a bench and a framed niche, a frameless glass panel, an oak double vanity under stone, two arched mirrors, and botanical wallpaper.
+>
+> Taken to the studs. Every surface new.
+>
+> Noblesville, Indiana. Free in-home estimates: (317) 279-4798
+
+## FR — `curbless-primary-bath-noblesville` (before and after)
+
+> Green granite. A gold-framed shower. A tub in a curtained alcove.
+>
+> Same room, same window, three angles, and everything between the studs and the paint is new. A curbless shower with nothing to step over, heated floors, 152 square feet of floor tile and another 165 in the shower.
+>
+> Schluter-Kerdi waterproofing behind the tile, 25-year warranty.
+>
+> Noblesville, Indiana. Free in-home estimates: (317) 279-4798
