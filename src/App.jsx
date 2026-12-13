@@ -4327,7 +4327,7 @@ function ServicePage({data,slug}){
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started</div>
-              <h2 className="ttl ttl-w">Ready to Remodel Your Bathroom?</h2>
+              <h2 className="ttl ttl-w">{({"bathroom-remodeling":"Ready to Remodel Your Bathroom?","basement-finishing":"Ready to Finish Your Basement?","kitchen-remodeling":"Ready to Remodel Your Kitchen?","whole-home-renovation":"Ready to Plan Your Renovation?"})[slug]||"Ready to Start Your Project?"}</h2>
               <p style={{color:"rgba(255,255,255,.5)",fontSize:15,lineHeight:1.8,marginBottom:28}}>Request a free, no-obligation estimate. We'll visit your home, discuss your vision, and provide a detailed quote with transparent pricing.</p>
               <div style={{display:"flex",flexDirection:"column",gap:18}}>
                 <div style={{display:"flex",gap:14,alignItems:"center"}}><div style={{color:C.green}}>{I.phone}</div><div style={{color:"#fff",fontWeight:700,fontSize:14}}>(317) 279-4798</div></div>
