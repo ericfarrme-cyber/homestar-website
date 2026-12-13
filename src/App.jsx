@@ -1670,18 +1670,18 @@ function BeforeAfterSlider({t}){
     </div>
   );
 }
-function Transformations(){
+function Transformations({items=TRANSFORMS,heading="Drag the Line. See the Difference.",intro="Real HomeStar jobs, photographed from the same spot before we started and after we finished. Drag the line across the photo to compare."}={}){
   const[cur,setCur]=useState(0);
-  const t=TRANSFORMS[cur];
+  const t=items[cur];
   return(
     <section id="transformations" className="sec" style={{background:`linear-gradient(160deg,${C.navyDark} 0%,${C.navy} 100%)`,position:"relative",overflow:"hidden"}}>
       <div className="sec-in" style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,380px),1fr))",gap:"40px 64px",alignItems:"center"}}>
         <div>
           <div className="lab" style={{color:C.green}}>Before &amp; After</div>
-          <h2 className="ttl ttl-w" style={{textAlign:"left",marginBottom:18}}>Drag the Line. See the Difference.</h2>
-          <p style={{color:"rgba(255,255,255,.72)",fontSize:17,lineHeight:1.75,marginBottom:30,maxWidth:480}}>Real HomeStar jobs, photographed from the same spot before we started and after we finished. Drag the line across the photo to compare.</p>
+          <h2 className="ttl ttl-w" style={{textAlign:"left",marginBottom:18}}>{heading}</h2>
+          <p style={{color:"rgba(255,255,255,.72)",fontSize:17,lineHeight:1.75,marginBottom:30,maxWidth:480}}>{intro}</p>
           <div role="tablist" aria-label="Before and after projects" style={{display:"flex",flexDirection:"column",gap:10,maxWidth:480}}>
-            {TRANSFORMS.map((x,i)=>
+            {items.map((x,i)=>
               <button key={x.slug} role="tab" aria-selected={i===cur} onClick={()=>setCur(i)} style={{textAlign:"left",cursor:"pointer",borderRadius:12,padding:"14px 18px",border:`1px solid ${i===cur?C.green:"rgba(255,255,255,.14)"}`,background:i===cur?"rgba(92,184,50,.12)":"rgba(255,255,255,.03)",color:"#fff",fontFamily:"inherit",transition:"all .25s"}}>
                 <span style={{display:"block",fontSize:11,fontWeight:700,letterSpacing:".12em",textTransform:"uppercase",color:i===cur?"#9ED463":"rgba(255,255,255,.5)",marginBottom:4}}>{x.where}</span>
                 <span style={{display:"block",fontWeight:700,fontSize:16}}>{x.job}</span>
@@ -3579,7 +3579,7 @@ const SERVICE_PAGES = {
     ],
     projectCats: ["Bathroom","Children's Bathroom"],
     faq: [
-      {q:"How long does a bathroom remodel take?",a:"Most bathroom remodels take 2 to 4 weeks. A basic vanity refresh can be done in about a week, while a full gut renovation with custom tile work typically takes 3 to 4 weeks. We provide a detailed project timeline before work begins."},
+      {q:"How long does a bathroom remodel take?",a:"Most full bathroom remodels take 4 to 7 weeks on site. Our travertine primary bath in Noblesville, a full gut with the footprint unchanged, took five weeks. A basic vanity refresh can be done in about a week. We provide a detailed project timeline before work begins."},
       {q:"Do I need a permit for a bathroom remodel?",a:"If the project involves plumbing or electrical changes, a permit is typically required. We handle the entire permitting process for all Hamilton County municipalities — Fishers, Carmel, Noblesville, Westfield, and Zionsville."},
       {q:"What is the Schluter waterproofing system?",a:"The Schluter system is a complete waterproofing solution for tile installations. It includes Ditra uncoupling membrane for floors, Kerdi waterproof membrane for walls, and Schluter shower pans. Unlike standard cement board, which absorbs moisture over time, Schluter creates a 100% waterproof barrier that prevents mold, rot, and tile failure."},
       {q:"Why does waterproofing matter for a bathroom remodel?",a:"Most tile failures aren't caused by bad tile — they're caused by moisture getting behind the tile and damaging the substrate. Standard cement board absorbs water. The Schluter system is 100% waterproof and also absorbs structural movement, preventing cracked grout and loose tiles."},
@@ -3587,6 +3587,65 @@ const SERVICE_PAGES = {
       {q:"Can you work with my existing bathroom layout?",a:"Absolutely. Many of our projects keep the existing layout and focus on upgrading finishes, fixtures, and waterproofing. If you want to change the layout — like converting a tub to a walk-in shower — we handle the plumbing relocation as well."},
     ],
     cities: ["Fishers","Carmel","Noblesville","Westfield","Zionsville","Fortville","McCordsville","Geist","Pendleton"],
+    rich: {
+      heroTitle: "Bathroom Remodeling in Hamilton County, Indiana",
+      hero: {
+        eyebrow: "Hamilton County Bathrooms · Schluter Pro Certified",
+        sub: "More than half of every project we take on is a bathroom. These are some of them, from a curbless primary bath in Noblesville to a wet room in Fishers.",
+        cta: "See Our Bathrooms",
+        estimate: "#service-estimate",
+        stats: [{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+        slides: [
+          {src:"/images/adams-primary-bath-hero.jpg",pos:"center 55%",slug:"curbless-primary-bath-noblesville",where:"Noblesville",label:"A Curbless Shower and a Heated Floor",alt:"Primary bathroom with stained oak double vanity, gold arched mirrors and a freestanding tub in Noblesville Indiana"},
+          {src:"/images/geist-three-bath-1.jpg",pos:"center 60%",slug:"three-bathroom-remodel-geist",where:"Geist",label:"Three Bathrooms in One Geist Home",alt:"Primary bathroom with navy picket tile shower and freestanding tub near Geist in Fishers Indiana"},
+          {src:"/images/bathroom-green-tile-3.jpg",pos:"center 58%",slug:"green-tile-bathroom-carmel",where:"Carmel",label:"A Full Gut in Bold Green Tile",alt:"Green tile bathroom with glass shower, freestanding tub and wood vanity in Carmel Indiana"},
+          {src:"/images/fishers-wetroom-1.jpg",pos:"center 55%",slug:"wet-room-bathroom-fishers",where:"Fishers",label:"A Tub Out, a Wet Room In",alt:"Wet room shower with floor-to-ceiling stacked tile, frameless glass and a penny mosaic floor in Fishers Indiana"},
+          {src:"/images/primary-suite-remodel-carmel-3.jpg",pos:"center 45%",slug:"primary-suite-remodel-carmel",where:"Carmel",label:"A Designer Primary Suite, the Bench Lit From Beneath",alt:"Floating shower bench lit from beneath above a pebble mosaic floor in Carmel Indiana"},
+        ],
+      },
+      transforms: [
+        { slug:"curbless-primary-bath-noblesville", where:"Noblesville", job:"Curbless primary bath", before:"/images/adams-primary-bath-before-3.jpg", after:"/images/adams-primary-bath-after-3.jpg", alt:"Primary bathroom shower in Noblesville IN", label:"The shower corner. A one-piece surround behind brass-framed obscure glass, raised on a curb, replaced with a curbless shower, a tiled bench and clear frameless glass." },
+        { slug:"glass-half-wall-primary-bath-geist", where:"Geist", job:"Glass half wall primary bath", before:"/images/glass-half-wall-primary-bath-geist-before-2.jpg", after:"/images/glass-half-wall-primary-bath-geist-after-2.jpg", alt:"Primary bathroom shower in Geist IN", label:"Behind the door. A framed frosted-glass stall shared a closed room with the toilet; the shower now opens to the tub and the window." },
+        { slug:"travertine-primary-bath-noblesville", where:"Noblesville", job:"Travertine primary bath", before:"/images/couch-primary-bath-before-3.jpg", after:"/images/couch-primary-bath-after-3.jpg", alt:"Primary bathroom shower in Noblesville IN", label:"The shower. A one-piece surround behind framed sliding glass, replaced with frameless glass, travertine-look porcelain and a hex mosaic pan." },
+        { slug:"basement-bathroom-carmel", where:"Carmel", job:"Basement bathroom", before:"/images/carmel-basement-bath-2.jpg", after:"/images/carmel-basement-bath-6.jpg", alt:"Basement bathroom vanity wall in Carmel IN", label:"The vanity wall. The 20-year-old vanity and tile floor, replaced with a dark vanity under a quartz top and a round mirror." },
+      ],
+      jobs: [
+        {slug:"curbless-primary-bath-noblesville",where:"Noblesville",h:"Curbless Shower, Heated Floor",p:"A shower you walk into instead of step up into, with a penny-round pan finished flush with a floor that runs on Schluter DITRA-HEAT."},
+        {slug:"three-bathroom-remodel-geist",where:"Geist",h:"Three Bathrooms, One Project",p:"The master and both children's baths at once. The entry door moved and the linen closet was reworked to fit a large shower in navy picket tile."},
+        {slug:"primary-suite-remodel-carmel",where:"Carmel",h:"A Dovetail-Designed Primary Suite",p:"Taken back to the framing and rebuilt around a flagstone-pattern shower, a floating bench lit from beneath and a refinished original vanity."},
+        {slug:"wet-room-bathroom-fishers",where:"Fishers",img:{src:"/images/fishers-wetroom-1.jpg",alt:"Wet room shower with stacked tile and frameless glass in Fishers Indiana"},h:"A Tub Out, a Wet Room In",p:"The vanity stayed and the budget went into the shower: stacked tile floor to ceiling, frameless glass and a dual showerhead system."},
+        {slug:"travertine-primary-bath-noblesville",where:"Noblesville",h:"One Tile, Three Ways",p:"Travertine-look porcelain on the floor, up the shower walls and as a hex mosaic pan, around a half wall that lets the tub and shower share the window."},
+        {slug:"green-tile-bathroom-carmel",where:"Carmel",h:"A Full Gut in Bold Green Tile",p:"Standard white tile and a worn vanity came out; the complete Schluter system went in under a green tile that became the signature of the room."},
+        {slug:"glass-half-wall-primary-bath-geist",where:"Geist",h:"A Glass-Capped Half Wall",p:"The wall closing the shower off from the tub came down to knee height and was topped with glass, so shower, tub and window read as one room."},
+        {slug:"jack-and-jill-zionsville",where:"Zionsville",h:"A Jack & Jill, Re-planned",p:"Plumbing relocated, the closet moved and a new doorway added, then marble mosaic tile and an arched tub with a built-in niche."},
+        {slug:"white-oak-primary-bath-fishers",where:"Fishers",h:"The Builder's Original, Same Footprint",p:"The corner whirlpool became a freestanding soaker, framed glass became frameless with a full-width bench, and the dark vanity became white oak and quartz."},
+      ],
+      towns: [
+        {name:"Fishers",href:"/bathroom-remodeling-fishers-in",img:"/images/fishers-full-gut-walk-in-1.jpg",line:"Ten bathroom projects, where we are based"},
+        {name:"Carmel",href:"/bathroom-remodeling-carmel-in",img:"/images/primary-suite-remodel-carmel-1.jpg",line:"A designer suite, green tile, a basement bath"},
+        {name:"Noblesville",href:"/bathroom-remodeling-noblesville-in",img:"/images/couch-primary-bath-2.jpg",line:"Curbless, travertine and floor-to-ceiling tile"},
+        {name:"Westfield",href:"/bathroom-remodeling-westfield-in",img:"/images/westfield-basement-wet-bar-13.jpg",line:"Full baths built into lower levels"},
+        {name:"Zionsville",href:"/bathroom-remodeling-zionsville-in",img:"/images/zionsville-jack-and-jill-1.jpg",line:"A Jack & Jill and a tiled guest bath"},
+      ],
+      moreTowns: [{name:"Geist",href:"/bathroom-remodeling-geist-in"},{name:"Fortville",href:"/bathroom-remodeling-fortville-in"},{name:"McCordsville",href:"/bathroom-remodeling-mccordsville-in"},{name:"Pendleton",href:"/bathroom-remodeling-pendleton-in"}],
+      reviews: [
+        {name:"Beth C.",slug:"travertine-primary-bath-noblesville",job:"Travertine primary bath, Noblesville",text:"My husband and I are loving our new primary bathroom. We had never gone through a complete renovation such as this and decided that HomeStar was right for our project after meeting with owners Eric and Robb. Corresponding with them and other staff members during the process was great; Courteous, responsive, and professional."},
+        {name:"Katelyn M.",slug:"fishers-full-gut-walk-in",job:"Full gut walk-in shower bath, Fishers",text:"Homestar redid our primary bathroom and we are so happy with the outcome. They collaborated with me on different layouts and showed them in renderings which was so helpful. They finished the project quickly and the tile work is so well done! We will be using them again for other projects."},
+        {name:"Wendy S.",slug:"white-oak-primary-bath-fishers",job:"White oak primary bath, Fishers",text:"Homestar hit a home run with my bathroom remodel! I love how it turned out! The experience was wonderful. The team was professional and skilled. My project was delivered on time and on budget. Every detail was taken care of to my satisfaction. Highly recommend Homestar!"},
+        {name:"Sheila P.",job:"Basement bathroom, Westfield",text:"The basement bathroom deserves a review of its own. We honestly joke that our new basement bathroom turned out nicer than the master bathroom upstairs! The tile work and attention to detail are beautiful."},
+      ],
+      video: {id:"2gHi1dCsuUk",title:"Three-Bathroom Remodel in Geist, Fishers IN | Master Bath + Two Kids' Baths Tour",desc:"Tour a complete whole-home bathroom remodel near Geist in Fishers, Indiana — master bathroom with navy crackle-glaze picket tile, freestanding soaker tub, and reconfigured layout, plus two children's bathroom remodels with coordinated finishes. By HomeStar Services & Contracting.",date:"2026-06-28",heading:"Walk Through Three Bathrooms in One Home",note:"The navy-tiled master bath and both children's bathrooms from our Geist project, start to finish."},
+      process: {
+        heading: "What Goes Behind the Tile",
+        intro: "The waterproofing is the part of a bathroom you never see again once the tile is set, so here it is: two Noblesville showers photographed in the few days between the board going up and the tile covering it.",
+        items: [
+          {src:"/images/kerdi-board-shower-assembly.jpg",slug:"travertine-primary-bath-noblesville",alt:"Schluter Kerdi-Board shower walls with a framed niche and a sloped pan before tiling Noblesville Indiana",cap:"Kerdi-Board on every wall, a niche framed straight into it, and a sloped pan with a bonding flange drain at the centre."},
+          {src:"/images/curbless-niche-kerdi-board.jpg",slug:"curbless-primary-bath-noblesville",alt:"Shower niche formed in Schluter Kerdi-Board with sealed seams and fasteners Noblesville Indiana",cap:"A niche formed in the board itself, its seams, corners and fasteners sealed before the stacked tile goes up beside it."},
+          {src:"/images/kerdi-board-niche-and-pan.jpg",slug:"travertine-primary-bath-noblesville",alt:"Kerdi-Board shower with the hex mosaic pan laid Noblesville IN",cap:"The mosaic pan down and the back wall tiled, with the niche wall still bare board: the last day the waterproofing shows."},
+        ],
+        links:[{href:"/blog/schluter-vs-cement-board-waterproofing",t:"Schluter vs cement board"},{href:"/blog/kerdi-board-vs-kerdi-membrane",t:"Kerdi-Board vs Kerdi membrane"},{href:"/blog/curbless-shower-what-it-takes",t:"What a curbless shower takes"}],
+      },
+    },
   },
   "basement-finishing": {
     service: "Basement Finishing",
@@ -4041,6 +4100,8 @@ function ServicePage({data,slug}){
   },[data]);
 
   useJobberForm();
+  const rich=data.rich;
+  const richJobs=rich&&rich.jobs?rich.jobs.map(j=>({...j,project:PROJECTS.find(p=>p.slug===j.slug)})).filter(j=>j.project):[];
 
   return(
     <div style={{overflowX:"hidden"}}>
@@ -4052,6 +4113,7 @@ function ServicePage({data,slug}){
       <Nav isCity/>
 
       {/* Hero */}
+      {rich&&rich.hero?<CityPhotoHero hero={rich.hero} title={rich.heroTitle||data.heroHeading} city="Hamilton County"/>:(
       <section style={{position:"relative",padding:"160px 24px 80px",background:`linear-gradient(145deg,${C.navyDark} 0%,${C.navy} 45%,${C.navyLight} 100%)`,overflow:"hidden"}}>
         <div style={{position:"absolute",inset:0,opacity:.025,backgroundImage:"linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px)",backgroundSize:"64px 64px"}}/>
         <div style={{maxWidth:800,margin:"0 auto",position:"relative",zIndex:2,textAlign:"center"}}>
@@ -4072,6 +4134,7 @@ function ServicePage({data,slug}){
           </div>
         </div>
       </section>
+      )}
 
       {/* AI Quick Answer block (GEO — front-loaded extractable answer) */}
       {data.quickAnswer&&(
@@ -4083,6 +4146,56 @@ function ServicePage({data,slug}){
             </div>
           </div>
         </section>
+      )}
+
+      {rich&&rich.transforms&&<Transformations items={rich.transforms} heading="Same Rooms. Different Bathrooms." intro="Photographed from the same spot before we started and after we finished, in bathrooms across Hamilton County. Drag the line across the photo to compare."/>}
+
+      {richJobs.length>0&&(
+      <section id="local-projects" className="sec" style={{background:"#fff",scrollMarginTop:80}}>
+        <div className="sec-in">
+          <div style={{textAlign:"center",marginBottom:44}}>
+            <div className="lab">Our Work</div>
+            <h2 className="ttl">Bathrooms We Have Built Across Hamilton County</h2>
+          </div>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:22}}>
+            {richJobs.map(j=>{const img=j.img||j.project.images[0]; return(
+              <a key={j.slug} href={`/projects/${j.slug}`} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",display:"flex",flexDirection:"column",textDecoration:"none",transition:"transform .3s, box-shadow .3s"}}
+                onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-4px)";e.currentTarget.style.boxShadow="0 16px 44px rgba(17,29,53,.1)"}}
+                onMouseLeave={e=>{e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="none"}}>
+                <span style={{position:"relative",display:"block",aspectRatio:"4/3",overflow:"hidden",background:C.navyDark}}>
+                  <img src={img.src} alt={img.alt} loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",display:"block"}}/>
+                  <span style={{position:"absolute",left:12,top:12,background:"rgba(17,29,53,.82)",color:"#fff",fontSize:10.5,fontWeight:700,letterSpacing:".1em",textTransform:"uppercase",padding:"5px 10px",borderRadius:50}}>{j.where}</span>
+                </span>
+                <span style={{padding:"18px 20px 20px",display:"flex",flexDirection:"column",gap:8,flex:1}}>
+                  <span className="display" style={{color:C.navy,fontSize:17,fontWeight:700,lineHeight:1.3}}>{j.h}</span>
+                  <span style={{color:C.gray,fontSize:14,lineHeight:1.65,flex:1}}>{j.p}</span>
+                  <span style={{color:C.green,fontWeight:700,fontSize:13.5,display:"inline-flex",alignItems:"center",gap:6}}>See the project {I.arrow}</span>
+                </span>
+              </a>);})}
+          </div>
+        </div>
+      </section>
+      )}
+
+      {rich&&rich.reviews&&(
+      <section className="sec" style={{background:C.cream}}>
+        <div className="sec-in">
+          <div style={{textAlign:"center",marginBottom:40}}>
+            <div className="lab">In Their Words</div>
+            <h2 className="ttl">What Our Bathroom Clients Say</h2>
+          </div>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,420px),1fr))",gap:20,maxWidth:980,margin:"0 auto"}}>
+            {rich.reviews.map(r=>
+              <figure key={r.name} style={{margin:0,background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,padding:"24px 24px 22px",display:"flex",flexDirection:"column",gap:12}}>
+                <div aria-label="5 out of 5 stars" style={{color:"#F5B301",fontSize:16,letterSpacing:2}}>★★★★★</div>
+                <blockquote style={{margin:0,color:C.navy,fontSize:15,lineHeight:1.75,flex:1}}>“{r.text}”</blockquote>
+                <figcaption style={{fontSize:13.5,color:C.gray}}><strong style={{color:C.navy}}>{r.name}</strong> · Google review<br/>{r.slug?<a href={`/projects/${r.slug}`} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{r.job}</a>:<span>{r.job}</span>}</figcaption>
+              </figure>
+            )}
+          </div>
+          <p style={{textAlign:"center",color:C.gray,fontSize:13.5,marginTop:20}}>5.0 from 90+ Google reviews across all our projects.</p>
+        </div>
+      </section>
       )}
 
       {/* Intro */}
@@ -4130,6 +4243,68 @@ function ServicePage({data,slug}){
           </div>
         </div>
       </section>
+
+      {rich&&rich.process&&(
+      <section className="sec" style={{background:C.cream}}>
+        <div className="sec-in">
+          <div style={{textAlign:"center",marginBottom:36}}>
+            <div className="lab">Behind the Tile</div>
+            <h2 className="ttl">{rich.process.heading}</h2>
+            <p style={{color:C.gray,fontSize:16,lineHeight:1.8,maxWidth:660,margin:"12px auto 0"}}>{rich.process.intro}</p>
+          </div>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:24}}>
+            {rich.process.items.map(x=>
+              <figure key={x.src} style={{margin:0,background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,overflow:"hidden",display:"flex",flexDirection:"column"}}>
+                <a href={`/projects/${x.slug}`} style={{display:"block",background:C.navyDark}}><img src={x.src} alt={x.alt} loading="lazy" style={{width:"100%",aspectRatio:"3/4",objectFit:"cover",display:"block"}}/></a>
+                <figcaption style={{padding:"18px 20px 20px",color:C.gray,fontSize:14.5,lineHeight:1.7}}>{x.cap}</figcaption>
+              </figure>
+            )}
+          </div>
+          {rich.process.links&&<p style={{textAlign:"center",color:C.gray,fontSize:15,lineHeight:1.8,marginTop:28}}>More on how these were built:{" "}{rich.process.links.map((l,i)=><span key={l.href}><a href={l.href} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{l.t}</a>{i<rich.process.links.length-1?" · ":""}</span>)}</p>}
+        </div>
+      </section>
+      )}
+
+      {rich&&rich.video&&(
+      <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"VideoObject",name:rich.video.title,description:rich.video.desc,thumbnailUrl:`https://img.youtube.com/vi/${rich.video.id}/hqdefault.jpg`,uploadDate:rich.video.date,contentUrl:`https://www.youtube.com/watch?v=${rich.video.id}`,embedUrl:`https://www.youtube.com/embed/${rich.video.id}`,publisher:{"@type":"Organization",name:"HomeStar Services & Contracting",url:"https://www.thehomestarservice.com"}})}}/>
+        <div className="sec-in" style={{maxWidth:900}}>
+          <div style={{textAlign:"center",marginBottom:32}}>
+            <div className="lab" style={{color:C.green}}>Video Tour</div>
+            <h2 className="ttl ttl-w">{rich.video.heading}</h2>
+            <p style={{color:"rgba(255,255,255,.6)",fontSize:15,margin:"10px auto 0",maxWidth:560}}>{rich.video.note}</p>
+          </div>
+          <div style={{maxWidth:rich.video.vertical?340:760,margin:"0 auto",borderRadius:16,overflow:"hidden",border:"1px solid rgba(255,255,255,.1)"}}>
+            <YouTubeFacade id={rich.video.id} title={rich.video.title} vertical={!!rich.video.vertical}/>
+          </div>
+        </div>
+      </section>
+      )}
+
+      {rich&&rich.towns&&(
+      <section className="sec" style={{background:"#fff"}}>
+        <div className="sec-in">
+          <div style={{textAlign:"center",marginBottom:40}}>
+            <div className="lab">By Town</div>
+            <h2 className="ttl">Bathroom Remodeling Near You</h2>
+            <p className="sub" style={{margin:"0 auto"}}>Each town page shows the bathrooms we have built there, with photos, write-ups and reviews from those clients.</p>
+          </div>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,200px),1fr))",gap:16}}>
+            {rich.towns.map(t=>
+              <a key={t.href} href={t.href} style={{position:"relative",display:"block",borderRadius:14,overflow:"hidden",aspectRatio:"3/4",background:C.navyDark,textDecoration:"none"}}>
+                <img src={t.img} alt={`Bathroom remodeling in ${t.name}, Indiana`} loading="lazy" style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover"}}/>
+                <span style={{position:"absolute",inset:0,background:"linear-gradient(180deg,rgba(8,14,30,0) 40%,rgba(8,14,30,.88) 100%)"}}/>
+                <span style={{position:"absolute",left:16,right:16,bottom:16,color:"#fff"}}>
+                  <span className="display" style={{display:"block",fontSize:20,fontWeight:800}}>{t.name}</span>
+                  <span style={{display:"block",fontSize:13,color:"rgba(255,255,255,.8)",lineHeight:1.45,marginTop:4}}>{t.line}</span>
+                </span>
+              </a>
+            )}
+          </div>
+          {rich.moreTowns&&<p style={{textAlign:"center",color:C.gray,fontSize:15,marginTop:24}}>Also serving{" "}{rich.moreTowns.map((t,i)=><span key={t.href}><a href={t.href} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{t.name}</a>{i<rich.moreTowns.length-1?", ":"."}</span>)}</p>}
+        </div>
+      </section>
+      )}
 
       {/* Cost Guide */}
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
@@ -4213,6 +4388,7 @@ function ServicePage({data,slug}){
         <PortalDemo service={slug==="basement-finishing"?"basement":"renovation"}/>
       )}
 
+      {!rich&&(<>
       {/* Projects */}
       <section id="service-projects" className="sec" style={{background:"#fff"}}>
         <div className="sec-in">
@@ -4298,6 +4474,8 @@ function ServicePage({data,slug}){
           </div>
         </div>
       </section>
+
+      </>)}
 
       {/* FAQ */}
       <section className="sec" style={{background:"#fff"}}>
@@ -4772,7 +4950,7 @@ function CityPhotoHero({hero,title,city}){
           <h1 className="display cph-h1">{title}</h1>
           <p style={{color:"rgba(255,255,255,.82)",fontSize:"clamp(16px,1.6vw,19px)",lineHeight:1.65,maxWidth:560,margin:"0 0 32px"}}>{hero.sub}</p>
           <div style={{display:"flex",flexWrap:"wrap",gap:14}}>
-            <a href="#svc-city-estimate" className="btn-g" style={{fontSize:15,padding:"16px 32px"}}>Get a Free Estimate in {city} {I.arrow}</a>
+            <a href={hero.estimate||"#svc-city-estimate"} className="btn-g" style={{fontSize:15,padding:"16px 32px"}}>{hero.estimate?"Get a Free Estimate":`Get a Free Estimate in ${city}`} {I.arrow}</a>
             <a href="#local-projects" className="btn-o">{hero.cta||`See Our ${city} Bathrooms`}</a>
           </div>
           <div className="cph-stats">
@@ -4789,7 +4967,7 @@ function CityPhotoHero({hero,title,city}){
           </div>:<span/>}
           <a href={`/projects/${s.slug}`} className="cph-card" style={{display:"flex",alignItems:"center",gap:14,background:"rgba(255,255,255,.1)",backdropFilter:"blur(10px)",WebkitBackdropFilter:"blur(10px)",border:"1px solid rgba(255,255,255,.18)",borderRadius:12,padding:"14px 18px",textDecoration:"none",maxWidth:420}}>
             <span className="cph-cap" key={cur}>
-              <span style={{display:"block",color:C.green,fontSize:11,fontWeight:700,letterSpacing:".14em",textTransform:"uppercase",marginBottom:3}}>{n>1?`${city} project ${cur+1} of ${n}`:`${city} project`}</span>
+              <span style={{display:"block",color:C.green,fontSize:11,fontWeight:700,letterSpacing:".14em",textTransform:"uppercase",marginBottom:3}}>{s.where?`${s.where} · Project ${cur+1} of ${n}`:n>1?`${city} project ${cur+1} of ${n}`:`${city} project`}</span>
               <span style={{display:"block",color:"#fff",fontWeight:700,fontSize:15}}>{s.label}</span>
             </span>
             <span style={{color:"#fff",flexShrink:0}}>{I.arrow}</span>
