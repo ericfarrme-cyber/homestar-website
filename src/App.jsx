@@ -1414,7 +1414,7 @@ const BLOG = [
 const VIDEOS = [
   { title: "Luxury Basement Finishing / Remodel in Westfield, Indiana | Full Tour (Custom Bar, Theater & Gym)", id: "-_IHCWRv8jI", desc: "Full tour of a $150K luxury basement finishing project in Westfield, Indiana — featuring a custom bar with kegerator, home theater, gym, 14-foot red oak mantle, and tongue-and-groove ceilings. Designed with Dovetail Group." },
   { title: "Floor-to-Ceiling Bathroom Remodel in Noblesville, IN", id: "7ww8YOK33B8", desc: "Complete bathroom transformation from floor to ceiling in a Noblesville home." },
-  { title: "Full Upper Level Home Remodel in Geist, IN", id: "coWQF-AMLsw", desc: "Watch the full upper level renovation of this beautiful Geist residence." },
+  { title: "Upper Level Renovation in Fishers, IN | Custom Built-Ins, Staircase, Moldings | HomeStar Services", id: "coWQF-AMLsw", desc: "Watch the full upper level renovation of this beautiful Geist residence." },
   { title: "Luxury Double Shower Bathroom Remodel in Carmel, IN", id: "EM4UCRyGCYs", desc: "A luxurious double shower installation in this stunning Carmel bathroom remodel." },
   { title: "Custom Green Tile Bathroom Remodel in Carmel, IN", id: "OauuZVYCbYY", desc: "Bold green tile brings this Carmel bathroom to life with a one-of-a-kind design." },
   { title: "Jack & Jill Bathroom Remodel in Zionsville, IN", id: "QiuKLitzftY", desc: "A shared Jack & Jill bathroom gets a complete makeover in Zionsville." },
@@ -3933,7 +3933,7 @@ const SERVICE_PAGES = {
   "whole-home-renovation": {
     service: "Whole-Home & Multi-Room Renovation",
     title: "Whole-Home & Multi-Room Renovation in Hamilton County, IN",
-    metaDesc: "Whole-home renovation in Fishers, Carmel, Westfield & Hamilton County, Indiana. $100,000–$750,000+, multi-room from $50,000. Design-build in-house, bring your own designer or architect, or use a design firm we already partner with — your choice. Free estimates. (317) 279-4798",
+    metaDesc: "Whole-home renovation in Hamilton County, IN: one contractor, one schedule, one warranty. See the five-room, whole-floor and phased projects we have built.",
     heroHeading: "One Contractor for the Whole Project",
     heroSub: "Three ways to design it — our in-house design-build team, your own designer or architect, or an introduction to a firm we already work with. Most design-build companies give you one option: theirs. Every route runs on one schedule with licensed trades and one warranty. Whole-home $100,000 to $750,000+, multi-room from $50,000.",
     quickAnswer: "A whole-home renovation in Hamilton County, Indiana runs $100,000 to $750,000 and up with HomeStar, and multi-room work starts at $50,000 for two connected rooms. A full main level or upper level runs $100,000 to $250,000; a true whole-home renovation with every room in scope runs $250,000 to $750,000+, including structural changes, additions and high-end finish packages. You choose how the design happens: our in-house design-build team with 3D renderings under one contract, your own interior designer or architect whose drawings we build faithfully, or an introduction to a design firm we already work with — we have completed four projects with Dovetail Group. Most design-build companies offer one path, their own designer; we offer all three, and construction runs the same either way. For a multi-room or whole-home renovation, hiring one general contractor is almost always better than hiring separate specialists per room. A multi-room project shares demolition, permitting, inspections, plumbing and electrical rough-in, and finish trades across rooms — so when one company owns all of it, the work sequences correctly and nobody is waiting on another contractor's subcontractor. HomeStar is a licensed general contractor based in Fishers with licensed plumbers AND licensed electricians on staff rather than subcontracted, which is what makes single-contractor sequencing actually possible. We handle design and 3D renderings, structural changes, all licensed trades, permits, inspections and finishes, backed by a 1-year workmanship warranty. Serving Fishers, Carmel, Westfield, Noblesville, Zionsville and surrounding communities.",
@@ -3989,6 +3989,51 @@ const SERVICE_PAGES = {
       {q:"What makes HomeStar different for a whole-project renovation?",a:"We are a licensed general contractor with licensed plumbers and licensed electricians as employees rather than subcontractors. On a single-room job that is a nice-to-have. On a multi-room renovation it is the whole difference, because the schedule is the project — and we control our trades' calendars instead of competing for them. You also work directly with owners Eric and Robb throughout, get 3D renderings before demolition, and one 1-year workmanship warranty covering the entire scope."},
     ],
     cities: ["Fishers","Carmel","Noblesville","Westfield","Zionsville","Fortville","McCordsville","Geist","Pendleton"],
+    rich: {
+      heroTitle: "Whole-Home Renovation in Hamilton County, Indiana",
+      hero: {
+        eyebrow: "Whole-Home & Multi-Room · One Contractor, One Schedule",
+        sub: "A five-room Carmel project built to Dovetail Group's design, a whole Geist upper level, and a Zionsville home renovated one floor at a time. These are some of them.",
+        cta: "See Our Whole-Home Work",
+        estimate: "#service-estimate",
+        stats: [{n:"5.0★",l:"Google Rating"},{n:"1",l:"Contract, Schedule & Warranty"},{n:"3",l:"Ways to Design It"}],
+        slides: [
+          {src:"/images/carmel-lounge-hero.jpg",pos:"center 50%",slug:"lounge-living-room-theatre-carmel",where:"Carmel",label:"Four Rooms, One Dovetail Design",alt:"Lounge with a wood-wrapped coffered ceiling, stone bar wall and leather chairs in Carmel Indiana"},
+          {src:"/images/geist-upper-level-1.jpg",pos:"center 50%",slug:"geist-upper-level-remodel",where:"Geist",label:"A Whole Upper Level, Reimagined",alt:"Upper level loft with built-in shelving and a rolling library ladder in Geist Indiana"},
+          {src:"/images/zionsville-kitchen-main-level-1.jpeg",pos:"center 50%",slug:"zionsville-kitchen-main-level",where:"Zionsville",label:"Phase Two: The Main Floor",alt:"Kitchen with a white stone island and lantern pendants in a Zionsville main-level renovation"},
+          {src:"/images/geist-three-bath-1.jpg",pos:"center 60%",slug:"three-bathroom-remodel-geist",where:"Geist",label:"Three Bathrooms on One Schedule",alt:"Primary bathroom with navy picket tile shower and freestanding tub near Geist in Fishers Indiana"},
+        ],
+      },
+      transformsHeading: "One House. Every Room.",
+      transformsIntro: "From the five-room Carmel project built to Dovetail Group's design, photographed partway through or before we started, and after we finished. Drag the line across the photo to compare.",
+      transforms: [
+        { slug:"lounge-living-room-theatre-carmel", where:"Carmel", job:"The lounge ceiling", before:"/images/lounge-living-room-theatre-carmel-before-2.jpg", after:"/images/lounge-living-room-theatre-carmel-after-2.jpg", alt:"Lounge ceiling in Carmel IN", label:"The lounge ceiling before, painted white. After: every coffered beam wrapped in stain-grade wood, with stain-grade tongue-and-groove across the whole ceiling." },
+        { slug:"lounge-living-room-theatre-carmel", where:"Carmel", job:"The living room", before:"/images/lounge-living-room-theatre-carmel-before-3.jpg", after:"/images/lounge-living-room-theatre-carmel-after-3.jpg", alt:"Two-story living room in Carmel IN", label:"The living room before: the old mantle, the bookcases' original upper shelving and the TV on a stand. After: a new stain-grade mantle to the original profile, a picture light and sconces, and lit bookcases." },
+        { slug:"lounge-living-room-theatre-carmel", where:"Carmel", job:"The coffee bar", before:"/images/lounge-living-room-theatre-carmel-before-4.jpg", after:"/images/lounge-living-room-theatre-carmel-after-4.jpg", alt:"Arched coffee bar in Carmel IN", label:"The coffee bar mid-build, its new arch framed in drywall. After: the arch trimmed out, papered inside, with sconces either side and new cabinetry below." },
+        { slug:"primary-suite-remodel-carmel", where:"Carmel", job:"The primary shower", before:"/images/primary-suite-remodel-carmel-before-2.jpg", after:"/images/primary-suite-remodel-carmel-after-2.jpg", alt:"Primary bathroom shower in Carmel IN", label:"Under the tile: the shower framed with its threshold, two niches and the bench supports, wrapped in Schluter waterproofing. After: flagstone-pattern porcelain walls and the floating bench lit from beneath." },
+      ],
+      jobsTitle: "Whole-Home and Multi-Room Projects",
+      jobs: [
+        {slug:"lounge-living-room-theatre-carmel",where:"Carmel",h:"Four Rooms, One Dovetail Design",p:"A lounge under a wood-wrapped coffered ceiling, a two-story living room with a new mantle and lit bookcases, an arched coffee bar and a basement theatre."},
+        {slug:"primary-suite-remodel-carmel",where:"Carmel",h:"The Primary Suite in the Same House",p:"The largest part of the same five-room project: the bath taken back to the framing and the bedroom given a fireplace in a herringbone surround."},
+        {slug:"geist-upper-level-remodel",where:"Geist",img:{src:"/images/geist-upper-level-3.jpg",alt:"Built-in library shelving with a rolling ladder on a Geist upper level"},h:"A Whole Upper Level",p:"Every room on the floor reimagined: a refinished staircase opening into the loft, dark oak hardwood throughout, picture-frame molding and built-ins with a rolling library ladder."},
+        {slug:"three-bathroom-remodel-geist",where:"Geist",h:"Three Bathrooms on One Schedule",p:"The master and both children's bathrooms run as one project, with the Schluter waterproofing system across all three."},
+        {slug:"zionsville-basement-bar-wine-room",where:"Zionsville",img:{src:"/images/zionsville-basement-2.jpg",alt:"Basement wet bar with a black stone slab backsplash in Zionsville Indiana"},h:"Phase One: The Lower Level",p:"A walkout basement finished as a bar, a wine room under the stairs and a media lounge, built to the drawings of the family's designer in Denver."},
+        {slug:"zionsville-kitchen-main-level",where:"Zionsville",h:"Phase Two: The Main Floor",p:"The same family, designer and crews upstairs: a reworked kitchen, a butler's bar, a dining room under a botanical mural and a study lined with built-ins."},
+      ],
+      reviewsTitle: "What Our Whole-Home Clients Say",
+      reviews: [
+        {name:"K. P.",job:"Two bathrooms that grew into built-ins, a mudroom and tile floors",text:"Looking back, it’s kind of funny that this all started with two bathrooms. By the time everything was finished, we had added custom built-ins, a mudroom, new tile floors, and at one point I think we were ready to just have them tile the whole house! … We’re so happy with everything they’ve done and little do they know, we’re already planning to have them back to repaint the entire house."},
+        {name:"Debbie M.",job:"Several rooms across one home",text:"HomeStar is definitely 5 Star contractor services!! We had a kitchen countertop and backsplash totally redone, primary bathroom vanities, tub surround and shower fully redone, a guest bath vanity replaced, a bedroom and music room created in a huge basement, new recessed lighting throughout the entire home as well as a gorgeous stamped concrete patio installed. Everything turned out beautiful."},
+        {name:"Sean W.",slug:"westfield-basement-masterpiece",job:"Dovetail-designed lower level, Westfield",text:"It was a big project but they always kept us informed about what to expect week to week. We worked with a designer for this project and between the two of them working behind the scenes handled any concerns or challenges that came up."},
+        {name:"Beth C.",slug:"travertine-primary-bath-noblesville",job:"Travertine primary bath, Noblesville",text:"We had never gone through a complete renovation such as this and decided that HomeStar was right for our project after meeting with owners Eric and Robb. Corresponding with them and other staff members during the process was great; Courteous, responsive, and professional."},
+      ],
+      townsTitle: "Home Remodeling by Town",
+      townsSub: "Each town page covers the remodeling we do there, from single rooms to whole floors.",
+      towns: [],
+      moreTowns: [{name:"Fishers",href:"/home-remodeling-fishers-in"},{name:"Carmel",href:"/home-remodeling-carmel-in"},{name:"Noblesville",href:"/home-remodeling-noblesville-in"},{name:"Westfield",href:"/home-remodeling-westfield-in"},{name:"Zionsville",href:"/home-remodeling-zionsville-in"},{name:"Geist",href:"/home-remodeling-geist-in"},{name:"Fortville",href:"/home-remodeling-fortville-in"},{name:"McCordsville",href:"/home-remodeling-mccordsville-in"},{name:"Pendleton",href:"/home-remodeling-pendleton-in"}],
+      video: {id:"coWQF-AMLsw",vertical:true,title:"Upper Level Renovation in Fishers, IN | Custom Built-Ins, Staircase, Moldings | HomeStar Services",desc:"A whole upper level transformation in the Geist area of Fishers, Indiana: the staircase refinished with dark-stained oak treads and a new banister, dark oak hardwood across the floor, picture-frame molding, and built-ins with a rolling library ladder. By HomeStar Services & Contracting.",date:"2026-03-08",heading:"Walk a Whole Upper Level",note:"A minute through the Geist upper level, from the staircase and loft to the built-ins."},
+    },
   },
   "insurance-restoration": {
     service: "Insurance Restoration",
@@ -4354,7 +4399,7 @@ function ServicePage({data,slug}){
               </a>
             )}
           </div>
-          {rich.moreTowns&&<p style={{textAlign:"center",color:C.gray,fontSize:15,marginTop:24}}>Also serving{" "}{rich.moreTowns.map((t,i)=><span key={t.href}><a href={t.href} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{t.name}</a>{i<rich.moreTowns.length-1?", ":"."}</span>)}</p>}
+          {rich.moreTowns&&<p style={{textAlign:"center",color:C.gray,fontSize:15,marginTop:rich.towns.length?24:0}}>{rich.towns.length?"Also serving":"Town pages:"}{" "}{rich.moreTowns.map((t,i)=><span key={t.href}><a href={t.href} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{t.name}</a>{i<rich.moreTowns.length-1?", ":"."}</span>)}</p>}
         </div>
       </section>
       )}
