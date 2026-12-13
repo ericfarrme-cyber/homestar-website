@@ -3705,6 +3705,53 @@ const SERVICE_PAGES = {
       {q:"What's included in a HomeStar basement finishing project?",a:"Everything, under one contract: design and 3D renderings, framing, insulation, drywall, licensed electrical, licensed plumbing, HVAC, flooring, lighting, permits and inspections, and all final finishes. You get one contractor and one point of contact for the entire project. Some trades are our own crews and others are specialists we have worked with for years — each chosen for the quality of their craft, never for being the lowest bid. Every finish is backed by our 1-year workmanship warranty."},
     ],
     cities: ["Fishers","Carmel","Noblesville","Westfield","Zionsville","Fortville","McCordsville","Geist","Pendleton"],
+    rich: {
+      heroTitle: "Basement Finishing in Hamilton County, Indiana",
+      hero: {
+        eyebrow: "Hamilton County Basements · Design Through Final Walkthrough",
+        sub: "From a Dovetail-designed lower level in Westfield to a wine room under the stairs in Zionsville. These are some of the basements we have finished.",
+        cta: "See Our Basements",
+        estimate: "#service-estimate",
+        stats: [{n:"5.0★",l:"Google Rating"},{n:"4–16",l:"Weeks, Typical Timeline"},{n:"1-Year",l:"Workmanship Warranty"}],
+        slides: [
+          {src:"/images/westfield-basement-masterpiece-1.jpg",pos:"center 50%",slug:"westfield-basement-masterpiece",where:"Westfield",label:"A Dovetail-Designed Lower Level",alt:"Basement bar under a tongue-and-groove wood ceiling with red oak beam wraps in Westfield Indiana"},
+          {src:"/images/zionsville-basement-6.jpg",pos:"center 50%",slug:"zionsville-basement-bar-wine-room",where:"Zionsville",label:"A Wine Room Under the Stairs",alt:"Walk-in wine room under the basement stairs with black metal racking and cognac walls in Zionsville Indiana"},
+          {src:"/images/westfield-basement-wet-bar-1.jpg",pos:"center 55%",slug:"westfield-basement-wet-bar",where:"Westfield",label:"1,754 Sq Ft Built Around a Wet Bar",alt:"Basement wet bar with a quartz island, stacked gloss tile and floating shelves in Westfield Indiana"},
+          {src:"/images/lounge-living-room-theatre-carmel-9.jpg",pos:"center 60%",slug:"lounge-living-room-theatre-carmel",where:"Carmel",label:"A Basement Theatre, Beam-Wrapped",alt:"Basement theatre with a beam-wrapped entertainment wall and lounge seating in Carmel Indiana"},
+        ],
+      },
+      transformsHeading: "Same Basements. Finished.",
+      transformsIntro: "Photographed from the same spot partway through and after we finished. Drag the line across the photo to compare.",
+      transforms: [
+        { slug:"lounge-living-room-theatre-carmel", where:"Carmel", job:"Basement theatre wall", before:"/images/lounge-living-room-theatre-carmel-before-5.jpg", after:"/images/lounge-living-room-theatre-carmel-after-5.jpg", alt:"Basement theatre wall in Carmel IN", label:"The theatre wall mid-build, the beam wrap framed out around the entertainment wall. After: the wrap finished in stained wood around the screen and cabinetry." },
+        { slug:"basement-bathroom-carmel", where:"Carmel", job:"Basement bathroom", before:"/images/carmel-basement-bath-4.jpg", after:"/images/carmel-basement-bath-5.jpg", alt:"Basement bathroom in Carmel IN", label:"From the door. The original tub and shower curtain, replaced with a glass shower with brushed gold accents and a marble-look porcelain floor." },
+        { slug:"basement-bathroom-carmel", where:"Carmel", job:"Basement bathroom vanity", before:"/images/carmel-basement-bath-2.jpg", after:"/images/carmel-basement-bath-6.jpg", alt:"Basement bathroom vanity wall in Carmel IN", label:"The vanity wall. The 20-year-old vanity and tile floor, replaced with a dark vanity under a quartz top and a round mirror." },
+      ],
+      jobsTitle: "Basements We Have Finished Across Hamilton County",
+      jobs: [
+        {slug:"westfield-basement-masterpiece",where:"Westfield",h:"A Dovetail-Designed Lower Level",p:"About $150,000. A tongue-and-groove wood ceiling with red oak beam wraps, a 14-foot red oak mantle, a bar with a kegerator, and zones for a gym, games and a theater area."},
+        {slug:"westfield-basement-wet-bar",where:"Westfield",h:"1,754 Sq Ft Around a Wet Bar",p:"The bar's drain was trenched through the slab to an ejector pump, then the floor became seven spaces, from a guest bedroom to a full bath."},
+        {slug:"zionsville-basement-bar-wine-room",where:"Zionsville",img:{src:"/images/zionsville-basement-2.jpg",alt:"Basement wet bar with a full-height black stone slab in Zionsville Indiana"},h:"A Walkout Lower Level",p:"A black stone slab behind the bar, a wine room under the stairs and a media lounge, built to the drawings of a designer in Denver."},
+        {slug:"lounge-living-room-theatre-carmel",where:"Carmel",img:{src:"/images/lounge-living-room-theatre-carmel-10.jpg",alt:"Beam-wrapped basement entertainment wall in Carmel Indiana"},h:"A Basement Theatre",p:"Part of a four-room project built to Dovetail Group's design: a basement theatre with a beam-wrapped entertainment wall."},
+        {slug:"basement-bathroom-carmel",where:"Carmel",h:"A 20-Year-Old Basement Bath, Rebuilt",p:"The tub and shower curtain came out; a glass shower, a marble-look porcelain floor and Schluter waterproofing throughout went in."},
+        {slug:"basement-finish-fishers",where:"Fishers",h:"A Quick Fishers Basement Finish",p:"A fast, efficient finish that added usable living space without breaking the budget."},
+      ],
+      reviewsTitle: "What Our Basement Clients Say",
+      reviews: [
+        {name:"Sean W.",slug:"westfield-basement-masterpiece",job:"Dovetail-designed lower level, Westfield",text:"HomeStar was great to work with from start to finish. It was a big project but they always kept us informed about what to expect week to week. We worked with a designer for this project and between the two of them working behind the scenes handled any concerns or challenges that came up. We couldn’t be happier with the finished result and even came in under budget."},
+        {name:"Paige",slug:"westfield-basement-wet-bar",job:"1,754 sq ft basement with a wet bar, Westfield",text:"They just completed our 1,800 sq. ft. basement, and we are so happy with the entire process—from the communication and pricing to the craftsmanship and, most importantly, the people who worked inside our home for 12 weeks."},
+        {name:"Sheila P.",job:"Full basement finish, Westfield",text:"They transformed what was once an unfinished “storage”space into a beautiful, functional extension of our home. Every detail from the flooring, drywall, paint, lighting, and finishes to the custom details throughout came together perfectly."},
+        {name:"Kristi A.",job:"Basement TV room",text:"Homestar finished our basement into a TV room. They added lights, shelves, and fixed the walls to stop leaks. It’s warm now. Done on time, no extra costs. We use it a lot."},
+      ],
+      video: {id:"-_IHCWRv8jI",vertical:true,title:"Luxury Basement Finishing / Remodel in Westfield, Indiana | Full Tour (Custom Bar, Theater & Gym)",desc:"Full tour of a $150K luxury basement finishing project in Westfield, Indiana — custom bar with kegerator, home theater, gym, 14-foot red oak mantle, and tongue-and-groove ceilings. Designed with Dovetail Group.",date:"2026-06-30",heading:"Tour a Dovetail-Designed Lower Level",note:"The bar, the gym, the theater area and the 14-foot red oak mantle in our Westfield basement."},
+      townsTitle: "Basement Finishing Near You",
+      townsSub: "Each town page shows the basements we have finished there, with photos, write-ups and reviews from those clients.",
+      towns: [
+        {name:"Westfield",href:"/basement-finishing-westfield-in",img:"/images/westfield-basement-wet-bar-8.jpg",line:"A Dovetail lower level and a 1,754 sq ft finish"},
+        {name:"Zionsville",href:"/basement-finishing-zionsville-in",img:"/images/zionsville-basement-1.jpg",line:"A walkout bar, wine room and lounge"},
+      ],
+      moreTowns: [{name:"Fishers",href:"/basement-finishing-fishers-in"},{name:"Carmel",href:"/basement-finishing-carmel-in"},{name:"Noblesville",href:"/basement-finishing-noblesville-in"},{name:"Geist",href:"/basement-finishing-geist-in"},{name:"Fortville",href:"/basement-finishing-fortville-in"},{name:"McCordsville",href:"/basement-finishing-mccordsville-in"},{name:"Pendleton",href:"/basement-finishing-pendleton-in"}],
+    },
   },
   "kitchen-remodeling": {
     service: "Kitchen Remodeling",
@@ -4154,14 +4201,14 @@ function ServicePage({data,slug}){
         </section>
       )}
 
-      {rich&&rich.transforms&&<Transformations items={rich.transforms} heading="Same Rooms. Different Bathrooms." intro="Photographed from the same spot before we started and after we finished, in bathrooms across Hamilton County. Drag the line across the photo to compare."/>}
+      {rich&&rich.transforms&&<Transformations items={rich.transforms} heading={rich.transformsHeading||"Same Rooms. Different Bathrooms."} intro={rich.transformsIntro||"Photographed from the same spot before we started and after we finished, in bathrooms across Hamilton County. Drag the line across the photo to compare."}/>}
 
       {richJobs.length>0&&(
       <section id="local-projects" className="sec" style={{background:"#fff",scrollMarginTop:80}}>
         <div className="sec-in">
           <div style={{textAlign:"center",marginBottom:44}}>
             <div className="lab">Our Work</div>
-            <h2 className="ttl">Bathrooms We Have Built Across Hamilton County</h2>
+            <h2 className="ttl">{rich.jobsTitle||"Bathrooms We Have Built Across Hamilton County"}</h2>
           </div>
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:22}}>
             {richJobs.map(j=>{const img=j.img||j.project.images[0]; return(
@@ -4188,7 +4235,7 @@ function ServicePage({data,slug}){
         <div className="sec-in">
           <div style={{textAlign:"center",marginBottom:40}}>
             <div className="lab">In Their Words</div>
-            <h2 className="ttl">What Our Bathroom Clients Say</h2>
+            <h2 className="ttl">{rich.reviewsTitle||"What Our Bathroom Clients Say"}</h2>
           </div>
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,420px),1fr))",gap:20,maxWidth:980,margin:"0 auto"}}>
             {rich.reviews.map(r=>
@@ -4292,13 +4339,13 @@ function ServicePage({data,slug}){
         <div className="sec-in">
           <div style={{textAlign:"center",marginBottom:40}}>
             <div className="lab">By Town</div>
-            <h2 className="ttl">Bathroom Remodeling Near You</h2>
-            <p className="sub" style={{margin:"0 auto"}}>Each town page shows the bathrooms we have built there, with photos, write-ups and reviews from those clients.</p>
+            <h2 className="ttl">{rich.townsTitle||"Bathroom Remodeling Near You"}</h2>
+            <p className="sub" style={{margin:"0 auto"}}>{rich.townsSub||"Each town page shows the bathrooms we have built there, with photos, write-ups and reviews from those clients."}</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,200px),1fr))",gap:16}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,200px),1fr))",gap:16,maxWidth:rich.towns.length<3?560:"none",margin:"0 auto"}}>
             {rich.towns.map(t=>
               <a key={t.href} href={t.href} style={{position:"relative",display:"block",borderRadius:14,overflow:"hidden",aspectRatio:"3/4",background:C.navyDark,textDecoration:"none"}}>
-                <img src={t.img} alt={`Bathroom remodeling in ${t.name}, Indiana`} loading="lazy" style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover"}}/>
+                <img src={t.img} alt={`${data.service} in ${t.name}, Indiana`} loading="lazy" style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover"}}/>
                 <span style={{position:"absolute",inset:0,background:"linear-gradient(180deg,rgba(8,14,30,0) 40%,rgba(8,14,30,.88) 100%)"}}/>
                 <span style={{position:"absolute",left:16,right:16,bottom:16,color:"#fff"}}>
                   <span className="display" style={{display:"block",fontSize:20,fontWeight:800}}>{t.name}</span>
