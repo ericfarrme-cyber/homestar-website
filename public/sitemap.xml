@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
-  <url><loc>https://www.thehomestarservice.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.thehomestarservice.com/</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
 
   <!-- City Pages (9) -->
   <url><loc>https://www.thehomestarservice.com/home-remodeling-fishers-in</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -15,9 +15,9 @@
   <url><loc>https://www.thehomestarservice.com/home-remodeling-pendleton-in</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 
   <!-- Service Pages (10) -->
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.thehomestarservice.com/basement-finishing</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.thehomestarservice.com/kitchen-remodeling</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.thehomestarservice.com/basement-finishing</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.thehomestarservice.com/kitchen-remodeling</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/flooring-services</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/painting-services</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/decks-outdoor-living</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -26,11 +26,11 @@
        absent on purpose: they 301 to their parent service page under rules in
        vercel.json, following the 2026-10-03 demotion. Only deck cities with a
        real project behind them (Fishers, Noblesville, Fortville) stay listed. -->
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-fishers-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-carmel-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-noblesville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-westfield-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-zionsville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-fishers-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-carmel-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-noblesville-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-westfield-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-zionsville-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-fortville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-mccordsville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/bathroom-remodeling-geist-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -38,8 +38,8 @@
   <url><loc>https://www.thehomestarservice.com/basement-finishing-fishers-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/basement-finishing-carmel-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/basement-finishing-noblesville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/basement-finishing-westfield-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.thehomestarservice.com/basement-finishing-zionsville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/basement-finishing-westfield-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.thehomestarservice.com/basement-finishing-zionsville-in</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/basement-finishing-fortville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/basement-finishing-mccordsville-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.thehomestarservice.com/basement-finishing-geist-in</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -61,7 +61,7 @@
   <url><loc>https://www.thehomestarservice.com/blog/curbless-shower-what-it-takes</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/blog/linear-vs-centre-shower-drain</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/blog/why-shower-niches-leak</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/blog/kerdi-board-vs-kerdi-membrane</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/blog/kerdi-board-vs-kerdi-membrane</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/blog/bathroom-tile-failure-prevention</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/blog/signs-bathroom-needs-remodel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/blog/kitchen-remodel-roi-indiana</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -104,11 +104,11 @@
   <url><loc>https://www.thehomestarservice.com/projects/fishers-full-gut-walk-in</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/glass-half-wall-primary-bath-geist</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/white-oak-primary-bath-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/projects/westfield-basement-masterpiece</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/projects/westfield-basement-wet-bar</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/projects/wet-room-bathroom-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/projects/westfield-basement-masterpiece</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/projects/westfield-basement-wet-bar</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/projects/wet-room-bathroom-fishers</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/three-bathroom-remodel-geist</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/projects/basement-bathroom-carmel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/projects/basement-bathroom-carmel</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/green-tile-bathroom-carmel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/double-shower-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/spa-retreat-bathroom-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -129,7 +129,7 @@
   <url><loc>https://www.thehomestarservice.com/projects/double-shower-carmel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/pavilion-patio-fortville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/stamped-concrete-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.thehomestarservice.com/projects/stamped-concrete-noblesville</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.thehomestarservice.com/projects/stamped-concrete-noblesville</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.thehomestarservice.com/projects/composite-deck-fishers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- Author Pages (2) -->
@@ -153,7 +153,7 @@
   <!-- Neighborhood-Service Combos (45) -->
 
   <!-- Insurance Restoration (10 + 1 guide + 3 blog = 14) -->
-  <url><loc>https://www.thehomestarservice.com/whole-home-renovation</loc><lastmod>2026-08-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.thehomestarservice.com/whole-home-renovation</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/design-build-fishers-in</loc><lastmod>2026-09-07</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/working-with-your-designer</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.thehomestarservice.com/client-portal</loc><lastmod>2026-08-08</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
