@@ -1547,13 +1547,12 @@ function Nav({isCity}){
 /* ─── Hero ─────────────────────────────────────────── */
 /* ─── Hero Photo Showcase ──────────────────────────── */
 const HERO_PHOTOS = [
-  { src: "/images/westfield-basement-masterpiece-1.jpg", alt: "Luxury custom basement remodel in Westfield Indiana" },
-  { src: "/images/geist-three-bath-1.jpg", alt: "Three-bathroom remodel near Geist Fishers Indiana" },
-  { src: "/images/geist-upper-level-1.jpg", alt: "Upper level home remodel in Geist Indiana" },
-  { src: "/images/fishers-wetroom-2.jpg", alt: "Wet room master bathroom remodel in Fishers Indiana" },
-  { src: "/images/bathroom-green-tile-1.jpg", alt: "Custom green tile bathroom in Carmel Indiana" },
-  { src: "/images/zionsville-jack-and-jill-1.jpg", alt: "Jack and Jill bathroom remodel Zionsville Indiana" },
-  { src: "/images/geist-three-bath-6.jpg", alt: "Three-bathroom remodel near Geist Fishers Indiana" },
+  { src: "/images/adams-primary-bath-hero.jpg", slug: "curbless-primary-bath-noblesville", label: "A Curbless Primary Bath", where: "Noblesville", pos: "center 55%", alt: "Primary bathroom with stained oak double vanity, gold arched mirrors and a freestanding tub under a chandelier in Noblesville Indiana" },
+  { src: "/images/westfield-basement-masterpiece-1.jpg", slug: "westfield-basement-masterpiece", label: "A Dovetail-Designed Lower Level", where: "Westfield", pos: "center 50%", alt: "Basement bar under a tongue-and-groove wood ceiling in a Dovetail-designed lower level in Westfield Indiana" },
+  { src: "/images/geist-three-bath-1.jpg", slug: "three-bathroom-remodel-geist", label: "Three Bathrooms in One Home", where: "Geist", pos: "center 55%", alt: "Primary bathroom with navy picket tile shower and freestanding tub near Geist in Fishers Indiana" },
+  { src: "/images/carmel-lounge-hero.jpg", slug: "lounge-living-room-theatre-carmel", label: "A Lounge Under a Wood-Wrapped Coffered Ceiling", where: "Carmel", pos: "center 50%", alt: "Lounge with a wood-wrapped coffered ceiling, stone bar wall and leather chairs in Carmel Indiana" },
+  { src: "/images/geist-upper-level-1.jpg", slug: "geist-upper-level-remodel", label: "A Whole Upper Level, Reimagined", where: "Geist", pos: "center 50%", alt: "Upper level loft with built-in library shelving and a rolling ladder in Geist Indiana" },
+  { src: "/images/zionsville-basement-2.jpg", slug: "zionsville-basement-bar-wine-room", label: "A Bar, a Wine Room and a Lounge", where: "Zionsville", pos: "center 45%", alt: "Basement wet bar with a full-height black stone slab backsplash in Zionsville Indiana" },
 ];
 
 function Hero(){
@@ -1561,15 +1560,15 @@ function Hero(){
   useEffect(()=>{
     /* Preload first 2 images immediately */
     HERO_PHOTOS.slice(0,2).forEach(p=>{const img=new Image();img.src=p.src;});
-    const timer=setInterval(()=>setIdx(i=>(i+1)%HERO_PHOTOS.length),6000);
+    const timer=setInterval(()=>setIdx(i=>(i+1)%HERO_PHOTOS.length),6500);
     return()=>clearInterval(timer);
-  },[]);
+  },[idx]);
   return(
     <section id="hero" style={{position:"relative",minHeight:"100vh",display:"flex",alignItems:"center",background:C.navyDark,overflow:"hidden"}}>
       {/* Full-bleed background image carousel */}
       {HERO_PHOTOS.map((p,i)=>(
-        <img key={p.src} src={p.src} alt={p.alt} loading={i<2?"eager":"lazy"} fetchpriority={i===0?"high":undefined} className="hero-bg-img"
-          style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",objectFit:"cover",opacity:idx===i?1:0,transition:"opacity 1.4s ease-in-out",zIndex:0}}/>
+        <img key={p.src} src={p.src} alt={p.alt} loading={i<2?"eager":"lazy"} fetchpriority={i===0?"high":undefined} className={"hero-bg-img"+(idx===i?" hero-kb":"")}
+          style={{position:"absolute",top:0,left:0,width:"100%",height:"100%",objectFit:"cover",objectPosition:p.pos||"center",opacity:idx===i?1:0,transition:"opacity 1.4s ease-in-out",zIndex:0}}/>
       ))}
       {/* Dark gradient overlay for text legibility */}
       <div className="hero-overlay" style={{position:"absolute",top:0,left:0,right:0,height:"100%",zIndex:1,background:`linear-gradient(100deg,${C.navyDark}f2 0%,${C.navyDark}e0 32%,${C.navyDark}80 60%,${C.navyDark}30 100%)`}}/>
@@ -1619,15 +1618,126 @@ function Hero(){
         </div>
       </div>
 
-      {/* Carousel position indicators */}
-      <div style={{position:"absolute",bottom:90,right:24,zIndex:3,display:"flex",gap:6}} className="hero-dots">
-        {HERO_PHOTOS.map((_,i)=>(
-          <div key={i} style={{width:idx===i?20:6,height:6,borderRadius:3,background:idx===i?"#fff":"rgba(255,255,255,.4)",transition:"all .4s ease"}}/>
-        ))}
+      {/* Which job you are looking at, and a strip to move between them */}
+      <style dangerouslySetInnerHTML={{__html:`
+        @keyframes heroKb{from{transform:scale(1)}to{transform:scale(1.07)}}
+        @keyframes heroBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+        .hero-kb{animation:heroKb 8s ease-out forwards}
+        .hero-bars button{flex:1;height:3px;border:none;padding:0;background:rgba(255,255,255,.28);cursor:pointer;position:relative;overflow:hidden;border-radius:2px}
+        .hero-bars button i{position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(0)}
+        .hero-bars button.done i{transform:scaleX(1)}
+        .hero-bars button.on i{animation:heroBar 6.5s linear forwards}
+        @media(max-width:760px){.hero-cap{display:none!important}}
+        @media(prefers-reduced-motion:reduce){.hero-kb{animation:none}.hero-bars button.on i{animation:none;transform:scaleX(1)}}
+      `}}/>
+      <div className="hero-cap" style={{position:"absolute",bottom:96,right:24,zIndex:3,width:"min(380px,calc(100% - 48px))",display:"flex",flexDirection:"column",gap:12}}>
+        <a href={`/projects/${HERO_PHOTOS[idx].slug}`} style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:14,background:"rgba(255,255,255,.1)",backdropFilter:"blur(10px)",WebkitBackdropFilter:"blur(10px)",border:"1px solid rgba(255,255,255,.18)",borderRadius:12,padding:"13px 16px",textDecoration:"none"}}>
+          <span key={idx}>
+            <span style={{display:"block",color:"#9ED463",fontSize:11,fontWeight:700,letterSpacing:".14em",textTransform:"uppercase",marginBottom:3}}>{HERO_PHOTOS[idx].where} · Project {idx+1} of {HERO_PHOTOS.length}</span>
+            <span style={{display:"block",color:"#fff",fontWeight:700,fontSize:15}}>{HERO_PHOTOS[idx].label}</span>
+          </span>
+          <span style={{color:"#fff",flexShrink:0}}>{I.arrow}</span>
+        </a>
+        <div className="hero-bars" role="tablist" aria-label="Featured projects" style={{display:"flex",gap:8}}>
+          {HERO_PHOTOS.map((p,i)=><button key={p.src} role="tab" aria-selected={i===idx} aria-label={`${p.label}, ${p.where}`} onClick={()=>setIdx(i)} className={i===idx?"on":i<idx?"done":""}><i key={i===idx?idx:"x"}/></button>)}
+        </div>
       </div>
     </section>
   );
 }
+
+/* ─── Before / after ─────────────────────────────── */
+const TRANSFORMS = [
+  { slug:"curbless-primary-bath-noblesville", where:"Noblesville", job:"Curbless primary bath", before:"/images/adams-primary-bath-before-1.jpg", after:"/images/adams-primary-bath-after-1.jpg", alt:"Primary bathroom tub wall in Noblesville IN", label:"The drop-in jetted tub and its tiled deck under the window, replaced with a freestanding soaking tub on a floor-mounted filler." },
+  { slug:"travertine-primary-bath-noblesville", where:"Noblesville", job:"Travertine primary bath", before:"/images/couch-primary-bath-before-1.jpg", after:"/images/couch-primary-bath-after-1.jpg", alt:"Primary bathroom tub bay in Noblesville IN", label:"The jetted tub in its tiled deck under the window, replaced with a drop-in soaker, a wall-mounted filler and a tiled half wall that carries the shower glass." },
+  { slug:"basement-bathroom-carmel", where:"Carmel", job:"Basement bathroom", before:"/images/carmel-basement-bath-4.jpg", after:"/images/carmel-basement-bath-5.jpg", alt:"Basement bathroom in Carmel IN", label:"From the door. The original tub and shower curtain, replaced with a glass shower with brushed gold accents and a marble-look porcelain floor." },
+];
+function BeforeAfterSlider({t}){
+  const[pos,setPos]=useState(50);
+  return(
+    <div style={{position:"relative",width:"100%",aspectRatio:"3/4",borderRadius:16,overflow:"hidden",background:C.navyDark,boxShadow:"0 30px 80px rgba(8,14,30,.45)",userSelect:"none",touchAction:"pan-y"}}>
+      <img src={t.after} alt={`${t.alt}, after`} loading="lazy" style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover"}}/>
+      <img src={t.before} alt={`${t.alt}, before`} loading="lazy" style={{position:"absolute",inset:0,width:"100%",height:"100%",objectFit:"cover",clipPath:`inset(0 ${100-pos}% 0 0)`}}/>
+      <span style={{position:"absolute",top:14,left:14,background:"rgba(17,29,53,.85)",color:"#fff",fontSize:11,fontWeight:700,letterSpacing:".1em",padding:"5px 11px",borderRadius:50,opacity:pos>14?1:0,transition:"opacity .2s"}}>BEFORE</span>
+      <span style={{position:"absolute",top:14,right:14,background:C.green,color:"#fff",fontSize:11,fontWeight:700,letterSpacing:".1em",padding:"5px 11px",borderRadius:50,opacity:pos<86?1:0,transition:"opacity .2s"}}>AFTER</span>
+      <div aria-hidden="true" style={{position:"absolute",top:0,bottom:0,left:`${pos}%`,width:3,marginLeft:-1.5,background:"#fff",boxShadow:"0 0 18px rgba(0,0,0,.35)",pointerEvents:"none"}}>
+        <div style={{position:"absolute",top:"50%",left:"50%",width:52,height:52,marginLeft:-26,marginTop:-26,borderRadius:"50%",background:"#fff",boxShadow:"0 6px 24px rgba(0,0,0,.35)",display:"flex",alignItems:"center",justifyContent:"center",gap:4,color:C.navy,fontWeight:800,fontSize:18}}>‹ ›</div>
+      </div>
+      <input type="range" min="0" max="100" value={pos} onChange={e=>setPos(+e.target.value)} aria-label={`Drag to compare before and after: ${t.job}, ${t.where}`}
+        style={{position:"absolute",inset:0,width:"100%",height:"100%",opacity:0,cursor:"ew-resize",margin:0,touchAction:"pan-y"}}/>
+    </div>
+  );
+}
+function Transformations(){
+  const[cur,setCur]=useState(0);
+  const t=TRANSFORMS[cur];
+  return(
+    <section id="transformations" className="sec" style={{background:`linear-gradient(160deg,${C.navyDark} 0%,${C.navy} 100%)`,position:"relative",overflow:"hidden"}}>
+      <div className="sec-in" style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,380px),1fr))",gap:"40px 64px",alignItems:"center"}}>
+        <div>
+          <div className="lab" style={{color:C.green}}>Before &amp; After</div>
+          <h2 className="ttl ttl-w" style={{textAlign:"left",marginBottom:18}}>Drag the Line. See the Difference.</h2>
+          <p style={{color:"rgba(255,255,255,.72)",fontSize:17,lineHeight:1.75,marginBottom:30,maxWidth:480}}>Real HomeStar jobs, photographed from the same spot before we started and after we finished. Drag the line across the photo to compare.</p>
+          <div role="tablist" aria-label="Before and after projects" style={{display:"flex",flexDirection:"column",gap:10,maxWidth:480}}>
+            {TRANSFORMS.map((x,i)=>
+              <button key={x.slug} role="tab" aria-selected={i===cur} onClick={()=>setCur(i)} style={{textAlign:"left",cursor:"pointer",borderRadius:12,padding:"14px 18px",border:`1px solid ${i===cur?C.green:"rgba(255,255,255,.14)"}`,background:i===cur?"rgba(92,184,50,.12)":"rgba(255,255,255,.03)",color:"#fff",fontFamily:"inherit",transition:"all .25s"}}>
+                <span style={{display:"block",fontSize:11,fontWeight:700,letterSpacing:".12em",textTransform:"uppercase",color:i===cur?"#9ED463":"rgba(255,255,255,.5)",marginBottom:4}}>{x.where}</span>
+                <span style={{display:"block",fontWeight:700,fontSize:16}}>{x.job}</span>
+              </button>
+            )}
+          </div>
+        </div>
+        <div style={{maxWidth:480,width:"100%",justifySelf:"center"}}>
+          <BeforeAfterSlider key={t.slug} t={t}/>
+          <p style={{color:"rgba(255,255,255,.7)",fontSize:14.5,lineHeight:1.7,margin:"18px 0 10px"}}>{t.label}</p>
+          <a href={`/projects/${t.slug}`} style={{color:C.green,fontWeight:700,fontSize:14,textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6}}>See the full project {I.arrow}</a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── Reviews, verbatim, each tied to its job ─────── */
+const HOME_REVIEWS = [
+  { name:"Beth C.", slug:"travertine-primary-bath-noblesville", job:"Travertine primary bath, Noblesville", text:"My husband and I are loving our new primary bathroom. We had never gone through a complete renovation such as this and decided that HomeStar was right for our project after meeting with owners Eric and Robb." },
+  { name:"Katelyn M.", slug:"fishers-full-gut-walk-in", job:"Full gut walk-in shower bath, Fishers", text:"Homestar redid our primary bathroom and we are so happy with the outcome. They collaborated with me on different layouts and showed them in renderings which was so helpful. They finished the project quickly and the tile work is so well done!" },
+  { name:"Sean W.", slug:"westfield-basement-masterpiece", job:"Dovetail-designed lower level, Westfield", text:"It was a big project but they always kept us informed about what to expect week to week. We worked with a designer for this project and between the two of them working behind the scenes handled any concerns or challenges that came up." },
+  { name:"Paige", slug:"westfield-basement-wet-bar", job:"1,754 sq ft basement, Westfield", text:"After 12 weeks of having people in our home, we can honestly say we would do it all over again with HomeStar." },
+  { name:"Wendy S.", slug:"white-oak-primary-bath-fishers", job:"White oak primary bath, Fishers", text:"Homestar hit a home run with my bathroom remodel! I love how it turned out! The experience was wonderful. The team was professional and skilled. My project was delivered on time and on budget." },
+  { name:"Sheila P.", job:"Full basement finish, Westfield", text:"The basement bathroom deserves a review of its own. We honestly joke that our new basement bathroom turned out nicer than the master bathroom upstairs!" },
+];
+function ReviewWall(){
+  return(
+    <section id="reviews-wall" className="sec" style={{background:C.cream}}>
+      <div className="sec-in">
+        <div style={{textAlign:"center",marginBottom:44}}>
+          <div className="lab">In Their Words</div>
+          <h2 className="ttl">5.0 Stars from 90+ Google Reviews</h2>
+          <p className="sub" style={{margin:"0 auto"}}>A few of them, word for word, with the project each one is about.</p>
+        </div>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,320px),1fr))",gap:20}}>
+          {HOME_REVIEWS.map(r=>
+            <figure key={r.name} style={{margin:0,background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,padding:"24px 24px 22px",display:"flex",flexDirection:"column",gap:12}}>
+              <div aria-label="5 out of 5 stars" style={{color:"#F5B301",fontSize:16,letterSpacing:2}}>★★★★★</div>
+              <blockquote style={{margin:0,color:C.navy,fontSize:15.5,lineHeight:1.75,flex:1}}>“{r.text}”</blockquote>
+              <figcaption style={{fontSize:13.5,color:C.gray}}>
+                <strong style={{color:C.navy}}>{r.name}</strong> · Google review<br/>
+                {r.slug?<a href={`/projects/${r.slug}`} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{r.job}</a>:<span>{r.job}</span>}
+              </figcaption>
+            </figure>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const SVC_PHOTOS = {
+  "/whole-home-renovation":{src:"/images/lounge-living-room-theatre-carmel-9.jpg",alt:"Basement theater room with a lit media wall and sectional seating in a Carmel whole-home remodel",pos:"center 55%"},
+  "/bathroom-remodeling":{src:"/images/bathroom-green-tile-3.jpg",alt:"Green tile bathroom with glass shower and freestanding tub in Carmel Indiana",pos:"center 55%"},
+  "/basement-finishing":{src:"/images/zionsville-basement-6.jpg",alt:"Walk-in wine room under the basement stairs in Zionsville Indiana",pos:"center 50%"},
+  "/kitchen-remodeling":{src:"/images/zionsville-kitchen-main-level-1.jpeg",alt:"Kitchen with a white stone island and lantern pendants in Zionsville Indiana",pos:"center 50%"},
+};
 
 /* ─── Services ─────────────────────────────────────── */
 function Services(){
@@ -1640,22 +1750,24 @@ function Services(){
           <h2 className="ttl">Comprehensive Remodeling Services</h2>
           <p className="sub" style={{margin:"0 auto"}}>From kitchens and bathrooms to basements and outdoor spaces — our licensed team handles every phase of your project with precision and care.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:22}}>
-          {SVC.map((s,i)=>
-            <div key={s.title} className={vis?`fu d${i%6+1}`:""} style={{padding:"32px 28px",borderRadius:14,border:`1px solid ${C.sand}`,background:"#fff",transition:"all .3s",cursor:"pointer",position:"relative",overflow:"hidden"}}
-              onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-4px)";e.currentTarget.style.boxShadow="0 14px 40px rgba(92,184,50,.1)"}}
-              onMouseLeave={e=>{e.currentTarget.style.borderColor=C.sand;e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="none"}}>
-              <div style={{position:"absolute",top:0,left:0,right:0,height:4,background:`linear-gradient(90deg,${s.color},${s.color}88)`,borderRadius:"14px 14px 0 0"}}/>
-              <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:14,marginTop:4}}>
-                <div style={{width:10,height:10,borderRadius:3,background:s.color,flexShrink:0}}/>
-                <span style={{fontSize:11,fontWeight:700,letterSpacing:".07em",color:C.gray,textTransform:"uppercase"}}>{s.tag}</span>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,250px),1fr))",gap:22}}>
+          {SVC.map((s,i)=>{const ph=SVC_PHOTOS[s.href]; return(
+            <div key={s.title} className={vis?`fu d${i%6+1}`:""} style={{borderRadius:16,overflow:"hidden",background:"#fff",border:`1px solid ${C.sand}`,display:"flex",flexDirection:"column",transition:"transform .3s, box-shadow .3s"}}
+              onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-4px)";e.currentTarget.style.boxShadow="0 18px 50px rgba(17,29,53,.12)"}}
+              onMouseLeave={e=>{e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="none"}}>
+              {ph&&<a href={s.href} style={{position:"relative",display:"block",aspectRatio:"4/3",overflow:"hidden",background:C.navyDark}}>
+                <img src={ph.src} alt={ph.alt} loading="lazy" style={{width:"100%",height:"100%",objectFit:"cover",objectPosition:ph.pos,display:"block",transition:"transform .8s ease"}}
+                  onMouseEnter={e=>e.currentTarget.style.transform="scale(1.05)"} onMouseLeave={e=>e.currentTarget.style.transform="scale(1)"}/>
+                <span style={{position:"absolute",left:14,bottom:12,background:"rgba(17,29,53,.82)",color:"#fff",fontSize:10.5,fontWeight:700,letterSpacing:".08em",textTransform:"uppercase",padding:"5px 10px",borderRadius:50}}>{s.tag}</span>
+              </a>}
+              <div style={{padding:"22px 22px 24px",display:"flex",flexDirection:"column",flex:1}}>
+                <h3 className="display" style={{fontSize:20,fontWeight:700,color:C.navy,marginBottom:10}}>{s.title}</h3>
+                <p style={{color:C.gray,lineHeight:1.7,fontSize:14,flex:1}}>{s.desc}</p>
+                <a href={s.href} style={{marginTop:16,color:C.green,fontWeight:700,fontSize:13,display:"flex",alignItems:"center",gap:6,textDecoration:"none"}}>{s.href.startsWith("/")?"Learn More":"View Our Work"} {I.arrow}</a>
+                {s.href==="/bathroom-remodeling"&&<a href="/bathroom-remodeling-fishers-in" style={{marginTop:8,color:C.gray,fontWeight:600,fontSize:12.5,display:"inline-block",textDecoration:"none"}}>Bathroom remodeling in Fishers, where we are based →</a>}
               </div>
-              <h3 className="display" style={{fontSize:19,fontWeight:700,color:C.navy,marginBottom:10}}>{s.title}</h3>
-              <p style={{color:C.gray,lineHeight:1.7,fontSize:14}}>{s.desc}</p>
-              <a href={s.href} style={{marginTop:16,color:C.green,fontWeight:700,fontSize:13,display:"flex",alignItems:"center",gap:6,textDecoration:"none"}}>{s.href.startsWith("/")?"Learn More":"View Our Work"} {I.arrow}</a>
-              {s.href==="/bathroom-remodeling"&&<a href="/bathroom-remodeling-fishers-in" style={{marginTop:8,color:C.gray,fontWeight:600,fontSize:12.5,display:"inline-block",textDecoration:"none"}}>Bathroom remodeling in Fishers, where we are based →</a>}
             </div>
-          )}
+          );})}
         </div>
       </div>
     </section>
@@ -1925,6 +2037,7 @@ const sortForCat=(list,cat)=>list.slice().sort((a,b)=>catRank(a,cat)-catRank(b,c
 function Projects(){
   const[ref,vis]=useVis();
   const[filter,setFilter]=useState("All");
+  const[showAll,setShowAll]=useState(false);
   /* Projects carry one primary `cat` plus an optional `cats` array of secondary categories, so a
      project can be filed as e.g. Basement AND surface under Whole Home without being re-filed.
      Both the filter buttons and the filter itself must honour `cats` — matching on `cat` alone
@@ -1944,14 +2057,14 @@ function Projects(){
         </div>
         <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,340px),1fr))",gap:22}}>
           {filtered.map((p,i)=>
-            <div key={p.title} className={vis?`fu d${i%6+1}`:""} style={{borderRadius:14,overflow:"hidden",background:"#fff",boxShadow:"0 2px 10px rgba(0,0,0,.05)",transition:"all .3s"}}
+            <div key={p.title} className={vis?`fu d${i%6+1}`:""} style={{display:showAll||i<6?"block":"none",borderRadius:14,overflow:"hidden",background:"#fff",boxShadow:"0 2px 10px rgba(0,0,0,.05)",transition:"all .3s"}}
               onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-5px)";e.currentTarget.style.boxShadow="0 14px 44px rgba(0,0,0,.1)"}}
               onMouseLeave={e=>{e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="0 2px 10px rgba(0,0,0,.05)"}}>
               <Carousel images={p.images} color={p.color} title={p.title} />
               <div style={{padding:"20px 24px 24px"}}>
                 <span style={{fontSize:10,fontWeight:700,letterSpacing:".08em",color:C.green,textTransform:"uppercase"}}>{p.cat}</span>
                 <h3 className="display" style={{fontSize:17,color:C.navy,marginTop:6}}>{p.title}</h3>
-                {p.desc && <p style={{color:C.gray,fontSize:13,lineHeight:1.6,marginTop:8}}>{p.desc}</p>}
+                {p.desc && <p style={{color:C.gray,fontSize:13,lineHeight:1.6,marginTop:8,display:"-webkit-box",WebkitLineClamp:3,WebkitBoxOrient:"vertical",overflow:"hidden"}}>{p.desc}</p>}
                 {p.slug&&<a href={`/projects/${p.slug}`} style={{display:"inline-flex",alignItems:"center",gap:5,color:C.green,fontWeight:700,fontSize:12,textDecoration:"none",marginTop:10}}>View Case Study {I.arrow}</a>}
                 {!p.slug&&p.images && p.images.length > 1 && <div style={{marginTop:10,color:C.gray,fontSize:11,fontWeight:600}}>{p.images.length} photos</div>}
               </div>
@@ -1959,7 +2072,9 @@ function Projects(){
           )}
         </div>
         <div style={{textAlign:"center",marginTop:44}}>
-          <a href="#contact" className="btn-n">View Full Portfolio {I.arrow}</a>
+          {filtered.length>6&&!showAll
+            ?<button onClick={()=>setShowAll(true)} className="btn-n" style={{border:"none",cursor:"pointer",fontFamily:"inherit"}}>See All {filtered.length} Projects {I.arrow}</button>
+            :<a href="#contact" className="btn-n">Start Your Project {I.arrow}</a>}
         </div>
       </div>
     </section>
@@ -2032,8 +2147,11 @@ function Videos(){
 }
 
 /* ─── Blog ─────────────────────────────────────────── */
+const BLOG_FEATURED=["curbless-shower-what-it-takes","kerdi-board-vs-kerdi-membrane","bathroom-remodel-cost-hamilton-county"];
 function Blog(){
   const[ref,vis]=useVis();
+  const[showAll,setShowAll]=useState(false);
+  const posts=[...BLOG].reverse().sort((a,b)=>{const fa=BLOG_FEATURED.indexOf(a.slug),fb=BLOG_FEATURED.indexOf(b.slug);const ins=x=>x.cat==="Insurance"?1:0;return (fa<0?99:fa)-(fb<0?99:fb)||ins(a)-ins(b);});
 
   return(
     <section id="blog" className="sec" style={{background:"#fff"}} ref={ref}>
@@ -2044,8 +2162,8 @@ function Blog(){
           <p className="sub" style={{margin:"0 auto"}}>Helpful guides, project inspiration, and homeowner tips from our team.</p>
         </div>
         <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:22}}>
-          {[...BLOG].reverse().map((b,i)=>
-            <a key={b.slug} href={`/blog/${b.slug}`} className={vis?`fu d${i+1}`:""} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,transition:"all .3s",cursor:"pointer",textDecoration:"none",display:"block"}}
+          {posts.map((b,i)=>
+            <a key={b.slug} href={`/blog/${b.slug}`} className={vis?`fu d${i+1}`:""} style={{display:showAll||i<3?"block":"none",borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,transition:"all .3s",cursor:"pointer",textDecoration:"none"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.07)"}}
               onMouseLeave={e=>{e.currentTarget.style.borderColor=C.sand;e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="none"}}>
               <div style={{height:5,background:`linear-gradient(90deg,${C.navy},${C.green})`}}/>
@@ -2064,6 +2182,7 @@ function Blog(){
             </a>
           )}
         </div>
+        {!showAll&&posts.length>3&&<div style={{textAlign:"center",marginTop:36}}><button onClick={()=>setShowAll(true)} className="btn-n" style={{border:"none",cursor:"pointer",fontFamily:"inherit"}}>See All {posts.length} Articles {I.arrow}</button></div>}
       </div>
     </section>
   );
@@ -7589,11 +7708,13 @@ export default function HomestarSite({ssrPath}){
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"HomeAndConstructionBusiness",name:"HomeStar Services & Contracting",description:"Schluter Pro Certified design-build remodeler based in Fishers, serving Hamilton County, Indiana. Four specialties, each run to the same depth: bathroom remodeling - more than half of every project we take - plus basement finishing, kitchen remodeling and whole-home renovation. Licensed plumbers and electricians in-house, 3D renderings before demolition, and a client portal on every project with unused allowance credited back.",url:"https://www.thehomestarservice.com",telephone:"+1-317-279-4798",address:{"@type":"PostalAddress",addressLocality:"Fishers",addressRegion:"IN",addressCountry:"US"},geo:{"@type":"GeoCoordinates",latitude:39.9568,longitude:-86.0131},areaServed:[{name:"Fishers"},{name:"Carmel"},{name:"Geist"},{name:"Westfield"},{name:"Noblesville"},{name:"Zionsville"},{name:"Brownsburg"},{name:"Pendleton"},{name:"McCordsville"},{name:"Fortville"}].map(c=>({"@type":"City",...c})),serviceArea:{"@type":"GeoCircle",geoMidpoint:{"@type":"GeoCoordinates",latitude:39.9568,longitude:-86.0131},geoRadius:"40000"},aggregateRating:{"@type":"AggregateRating",ratingValue:"5.0",reviewCount:"90"},openingHours:["Mo-Fr 08:00-17:00"],priceRange:"$$",sameAs:["https://www.facebook.com/people/HomeStar-Services-and-Contracting/61568970834535/","https://www.instagram.com/thehomestarservice/","https://www.bbb.org/us/in/fishers/profile/general-contractor/homestar-services-and-contracting-inc-0382-90065629","https://www.angi.com/companylist/us/in/carmel/homestar-services-and-contracting-construction-contracting-thehomestarservicecom-reviews-149521817.htm","https://directory.bagi.com/directory/Details/homestar-services-and-contracting-4883083","https://www.houzz.com/professionals/general-contractors/homestar-services-and-contracting-inc-pfvwus-pf~634607625"],founder:[{"@type":"Person",name:"Robb Rice"},{"@type":"Person",name:"Eric Farr"}],memberOf:{"@type":"Organization",name:"Builders Association of Greater Indianapolis (BAGI)",url:"https://bagi.com"},hasOfferCatalog:{"@type":"OfferCatalog",name:"Home Remodeling Services",itemListElement:SVC.map((s,i)=>({"@type":"Offer",itemOffered:{"@type":"Service",name:s.title,description:s.desc}}))}})}}/>
       <Nav/>
       <Hero/>
+      <Transformations/>
       <Services/>
       <Difference/>
       <OurProcess/>
       <DesignSection/>
       <Projects/>
+      <ReviewWall/>
       <Videos/>
       <Blog/>
       <GuidesAndTools/>
