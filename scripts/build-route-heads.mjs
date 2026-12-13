@@ -267,7 +267,7 @@ function sentences(t) {
 function metaFor(clean) {
   if (LITERAL_META[clean]) return LITERAL_META[clean];
   if (!SEO) return null;
-  const { PROJECTS, BLOG, GUIDES, CITIES, SERVICE_PAGES, AUTHORS, NEIGHBORHOODS, SERVICE_SLUG_MAP, SVC_CITY_TPL, SERVICE_CITY_ALIASES, HOOD_SVCS } = SEO;
+  const { PROJECTS, BLOG, GUIDES, CITIES, SERVICE_PAGES, AUTHORS, NEIGHBORHOODS, SERVICE_SLUG_MAP, SVC_CITY_TPL, SERVICE_CITY_ALIASES, HOOD_SVCS, CITY_SVC_CONTENT } = SEO;
   const seg = clean.split('/');
 
   // /projects/<slug>  — App.jsx ProjectPage
@@ -337,6 +337,10 @@ function metaFor(clean) {
       const tpl = (SVC_CITY_TPL || {})[svcKey] || (SVC_CITY_TPL || {})['bathroom-remodeling'];
       if (svcData && cityData && tpl && svcData.highlights && svcData.highlights[0]) {
         const pageTitle = `${svcData.service} in ${cityData.city}, IN`;
+        // A town page with its own written meta (App.jsx CITY_SVC_CONTENT[...].meta) uses it,
+        // matching what ServiceCityPage sets at runtime.
+        const local = (CITY_SVC_CONTENT || {})[`${svcKey}-${cityData.city}`];
+        if (local && local.meta) return { title: pageTitle + SUFFIX, description: local.meta };
         // Take the first highlight sentence that actually fits rather than always
         // the first one - several services open with a long clause-list sentence
         // that ate the whole budget and left the description cut mid-list.
