@@ -908,7 +908,7 @@ function ServiceCityLinks({currentService,currentCity}){
             <div className="lab">Services in {currentCity}</div>
             <h2 className="ttl">All Services Available in {currentCity}, IN</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:12}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:12}}>
             {services.map(s=>
               <a key={s.name} href={`/${s.slug}-${currentCity.toLowerCase().replace(/ /g,"-")}-in`} style={{padding:"16px 20px",borderRadius:12,background:"#fff",border:`1px solid ${C.sand}`,color:C.navy,fontWeight:600,fontSize:14,textDecoration:"none",transition:"all .3s",display:"flex",alignItems:"center",gap:10}}
                 onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-2px)"}}
@@ -1640,7 +1640,7 @@ function Services(){
           <h2 className="ttl">Comprehensive Remodeling Services</h2>
           <p className="sub" style={{margin:"0 auto"}}>From kitchens and bathrooms to basements and outdoor spaces — our licensed team handles every phase of your project with precision and care.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:22}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:22}}>
           {SVC.map((s,i)=>
             <div key={s.title} className={vis?`fu d${i%6+1}`:""} style={{padding:"32px 28px",borderRadius:14,border:`1px solid ${C.sand}`,background:"#fff",transition:"all .3s",cursor:"pointer",position:"relative",overflow:"hidden"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-4px)";e.currentTarget.style.boxShadow="0 14px 40px rgba(92,184,50,.1)"}}
@@ -1734,7 +1734,7 @@ function Difference(){
         </div>
 
         {/* Cards grid */}
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))",gap:20}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,320px),1fr))",gap:20}}>
           {items.map((item,i)=>
             <div key={item.title} className={vis?`fu d${i%6+1}`:""} style={{padding:"28px 26px",borderRadius:14,background:"rgba(255,255,255,.03)",border:"1px solid rgba(255,255,255,.07)",transition:"all .3s"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor="rgba(92,184,50,.3)";e.currentTarget.style.transform="translateY(-3px)"}}
@@ -1773,7 +1773,7 @@ function OurProcess(){
         </div>
         <div style={{display:"flex",flexDirection:"column",gap:32}}>
           {PROCESS.map((p,i)=>
-            <div key={p.step} className={vis?`fu d${i+1}`:""} style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:40,alignItems:"center",background:"#fff",borderRadius:16,padding:"40px 36px",boxShadow:"0 2px 16px rgba(0,0,0,.04)",border:`1px solid ${C.sand}`}}>
+            <div key={p.step} className={vis?`fu d${i+1}`:""} style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:40,alignItems:"center",background:"#fff",borderRadius:16,padding:"40px 36px",boxShadow:"0 2px 16px rgba(0,0,0,.04)",border:`1px solid ${C.sand}`}}>
               <div>
                 <div style={{display:"flex",alignItems:"center",gap:14,marginBottom:16}}>
                   <div style={{width:48,height:48,borderRadius:12,background:C.greenMuted,display:"flex",alignItems:"center",justifyContent:"center"}}>{p.icon}</div>
@@ -1888,7 +1888,7 @@ function DesignSection(){
           <h2 className="ttl">Design Your Way, Built By One Team</h2>
           <p className="sub" style={{margin:"0 auto"}}>We are a design-build remodeler — design, permits, licensed trades and construction under one contract. What we don't do is force you to use our designer to get our builders.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:22}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:22}}>
           {paths.map((x,i)=>
             <div key={x.t} className={vis?`fu d${i+1}`:""} style={{background:"#fff",borderRadius:16,padding:"30px 28px",boxShadow:"0 2px 16px rgba(0,0,0,.04)",border:`1px solid ${C.sand}`,display:"flex",flexDirection:"column"}}>
               <div style={{display:"inline-flex",alignSelf:"flex-start",background:C.greenMuted,color:C.green,borderRadius:50,padding:"5px 12px",fontSize:11,fontWeight:700,letterSpacing:".05em",textTransform:"uppercase",marginBottom:14}}>{x.tag}</div>
@@ -1898,7 +1898,7 @@ function DesignSection(){
           )}
         </div>
         <div style={{marginTop:30,background:`linear-gradient(135deg,${C.navyDark},${C.navy})`,borderRadius:16,padding:"30px 34px"}}>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:26,alignItems:"center"}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:26,alignItems:"center"}}>
             <div>
               <div className="lab" style={{color:C.green}}>Design Partners</div>
               <h3 className="display" style={{color:"#fff",fontSize:20,margin:"6px 0 10px"}}>Designers We've Built For</h3>
@@ -1942,7 +1942,7 @@ function Projects(){
         <div style={{display:"flex",justifyContent:"center",flexWrap:"wrap",gap:8,marginBottom:36}}>
           {cats.map(c=><button key={c} onClick={()=>setFilter(c)} style={{padding:"9px 20px",borderRadius:50,border:"none",cursor:"pointer",fontWeight:700,fontSize:12,letterSpacing:".02em",fontFamily:"'Plus Jakarta Sans',sans-serif",background:filter===c?C.navy:"#fff",color:filter===c?"#fff":C.grayDark,transition:"all .2s",boxShadow:filter===c?"0 4px 14px rgba(27,42,74,.2)":"0 1px 4px rgba(0,0,0,.06)"}}>{c}</button>)}
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(340px,1fr))",gap:22}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(min(100%,340px),1fr))",gap:22}}>
           {filtered.map((p,i)=>
             <div key={p.title} className={vis?`fu d${i%6+1}`:""} style={{borderRadius:14,overflow:"hidden",background:"#fff",boxShadow:"0 2px 10px rgba(0,0,0,.05)",transition:"all .3s"}}
               onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-5px)";e.currentTarget.style.boxShadow="0 14px 44px rgba(0,0,0,.1)"}}
@@ -2043,7 +2043,7 @@ function Blog(){
           <h2 className="ttl">From the HomeStar Blog</h2>
           <p className="sub" style={{margin:"0 auto"}}>Helpful guides, project inspiration, and homeowner tips from our team.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:22}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:22}}>
           {[...BLOG].reverse().map((b,i)=>
             <a key={b.slug} href={`/blog/${b.slug}`} className={vis?`fu d${i+1}`:""} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,transition:"all .3s",cursor:"pointer",textDecoration:"none",display:"block"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.07)"}}
@@ -2243,7 +2243,7 @@ function BlogPostPage({post}){
           {related.length>0&&(
             <div style={{marginTop:48}}>
               <h3 style={{color:C.navy,fontWeight:700,fontSize:17,marginBottom:20}}>Related Articles</h3>
-              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(240px,1fr))",gap:16}}>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,240px),1fr))",gap:16}}>
                 {related.map(r=>
                   <a key={r.slug} href={`/blog/${r.slug}`} style={{padding:"20px",borderRadius:12,border:`1px solid ${C.sand}`,textDecoration:"none",transition:"all .3s"}}
                     onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-2px)"}}
@@ -2334,7 +2334,7 @@ function GuidesAndTools(){
           <h2 className="ttl">Homeowner Resources</h2>
           <p className="sub" style={{margin:"0 auto"}}>Free guides and tools to help you plan your remodeling project with confidence.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:16,marginBottom:24}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,220px),1fr))",gap:16,marginBottom:24}}>
           {guides.map((g,i)=>
             <a key={g.slug} href={`/guide/${g.slug}`} className={vis?`fu d${i+1}`:""} style={{padding:"24px 22px",borderRadius:14,background:"#fff",border:`1px solid ${C.sand}`,textDecoration:"none",transition:"all .3s",display:"block"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.06)"}}
@@ -2380,7 +2380,7 @@ function ServiceAreas(){
           <h2 className="ttl ttl-w">Serving Hamilton County & Beyond</h2>
           <p className="sub" style={{margin:"0 auto",color:"rgba(255,255,255,.45)"}}>Bathroom remodeling, kitchen renovation, and basement finishing across central Indiana's top communities.</p>
         </div>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(200px,1fr))",gap:16}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,200px),1fr))",gap:16}}>
           {cities.map((c,i)=>
             <a key={c.name} href={`/${c.slug}`} className={vis?`fu d${i+1}`:""} style={{padding:"28px 22px",borderRadius:14,background:"rgba(255,255,255,.04)",border:"1px solid rgba(255,255,255,.08)",textDecoration:"none",transition:"all .3s",display:"block"}}
               onMouseEnter={e=>{e.currentTarget.style.borderColor="rgba(92,184,50,.35)";e.currentTarget.style.transform="translateY(-4px)";e.currentTarget.style.background="rgba(255,255,255,.06)"}}
@@ -2408,7 +2408,7 @@ function About(){
   return(
     <section id="about" className="sec" style={{background:"#fff"}} ref={ref}>
       <div className="sec-in">
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(360px,1fr))",gap:56,alignItems:"center"}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,360px),1fr))",gap:56,alignItems:"center"}}>
           <div className={vis?"fu d1":""}>
             <div className="lab">Who We Are</div>
             <h2 className="ttl">Built on Friendship,<br/>Backed by Experience</h2>
@@ -2472,7 +2472,7 @@ function Contact(){
       <div style={{position:"absolute",top:0,left:0,right:0,height:70,background:C.cream,clipPath:"polygon(0 0,100% 0,100% 100%)"}}/>
       <div style={{position:"absolute",top:-80,right:-80,width:380,height:380,borderRadius:"50%",background:"radial-gradient(circle,rgba(92,184,50,.08) 0%,transparent 70%)"}}/>
       <div className="sec-in" style={{position:"relative",zIndex:2}}>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(360px,1fr))",gap:56}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,360px),1fr))",gap:56}}>
           <div className={vis?"fu d1":""}>
             <div className="lab">Get Started</div>
             <h2 className="ttl ttl-w">Let's Talk About<br/>Your Project</h2>
@@ -2530,7 +2530,7 @@ function Footer({isCity}){
   return(
     <footer style={{background:C.navyDark,padding:"56px 24px 28px"}}>
       <div style={{maxWidth:1160,margin:"0 auto"}}>
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))",gap:36,marginBottom:44}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,180px),1fr))",gap:36,marginBottom:44}}>
           <div>
             <div style={{display:"flex",alignItems:"center",gap:9,marginBottom:16}}>
               <img src="/images/logo-mascot.png" alt="HomeStar Services mascot" style={{width:36,height:36,objectFit:"contain"}} />
@@ -3041,7 +3041,7 @@ function NeighborhoodPage({hood}){
             <p className="sub" style={{margin:"0 auto"}}>{hood.popular}</p>
           </div>
           {/* Differentiators */}
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:18,marginTop:32}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,220px),1fr))",gap:18,marginTop:32}}>
             {[
               {icon:I.shield||I.check,title:"25-Year Waterproofing",desc:"Every bathroom built on the complete Schluter system — 100% waterproof, backed by the manufacturer."},
               {icon:I.check,title:"Licensed Tradespeople",desc:"All plumbing by licensed plumbers. All electrical by licensed electricians. No exceptions."},
@@ -3066,7 +3066,7 @@ function NeighborhoodPage({hood}){
             <h2 className="ttl">Remodeling Services in {hood.name}, {hood.city}</h2>
             <p className="sub" style={{margin:"0 auto"}}>Every service backed by licensed professionals, certified craftsmanship, and transparent pricing.</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:18}}>
             {services.map(s=>{
               const hoodComboUrl=s.hasHoodCombo&&isLuxuryHood?`/${s.slug}-${hoodKey}-${citySlugShort}-in`:null;
               const cityComboUrl=`/${s.slug==="deck-builder"?"deck-builder":s.slug}-${citySlugShort}-in`;
@@ -3257,7 +3257,7 @@ function CityPage({data}){
             <div className="lab">The HomeStar Difference</div>
             <h2 className="ttl">What Sets Us Apart in {data.city}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,220px),1fr))",gap:18}}>
             {[
               {icon:I.shield||I.check,title:"25-Year Waterproofing",desc:"Every bathroom built on the complete Schluter system — Ditra for floors, Kerdi for walls — 100% waterproof, backed by the manufacturer."},
               {icon:I.check,title:"Licensed Tradespeople",desc:"All plumbing by licensed plumbers. All electrical by licensed electricians. Not general laborers — licensed professionals on every job."},
@@ -3284,7 +3284,7 @@ function CityPage({data}){
             <h2 className="ttl">Remodeling Services in {data.city}, Indiana</h2>
             <p className="sub" style={{margin:"0 auto"}}>Every service backed by licensed professionals, certified craftsmanship, and transparent pricing.</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:18}}>
             {[
               {name:"Bathroom Remodeling",slug:"bathroom-remodeling",desc:"Custom tile, walk-in showers, frameless glass, Schluter waterproofing with 25-year warranty."},
               {name:"Kitchen Remodeling",slug:"kitchen-remodeling",desc:"Custom cabinetry, quartz countertops, modern lighting, and layouts designed for how you live."},
@@ -3317,7 +3317,7 @@ function CityPage({data}){
                 <div className="lab">Our Work in {data.city}</div>
                 <h2 className="ttl">Recent Projects in {data.city}</h2>
               </div>
-              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:20}}>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:20}}>
                 {cityProjects.slice(0,3).map((p,i)=>
                   <div key={i} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",transition:"all .3s"}}
                     onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.06)"}}
@@ -3349,7 +3349,7 @@ function CityPage({data}){
                 <h2 className="ttl">Neighborhoods We Serve in {data.city}</h2>
               </div>
               {cityHoods.length>0?(
-                <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(240px,1fr))",gap:12}}>
+                <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,240px),1fr))",gap:12}}>
                   {cityHoods.map(([k,v])=>
                     <a key={k} href={`/remodeling-${k}-${v.city.toLowerCase().replace(/ /g,"-")}-in`} style={{padding:"18px 22px",borderRadius:12,background:C.cream,border:`1px solid ${C.sand}`,textDecoration:"none",transition:"all .3s"}}
                       onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-2px)"}}
@@ -3396,7 +3396,7 @@ function CityPage({data}){
       {/* CTA + Lead Form */}
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
         <div className="sec-in">
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:48}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started in {data.city}</div>
               <h2 className="ttl ttl-w">Ready to Start Your {data.city} Remodel?</h2>
@@ -3853,7 +3853,7 @@ function PortalDemo({service}){
           </p>
         </div>
 
-        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:20,maxWidth:980,margin:"0 auto"}}>
+        <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:20,maxWidth:980,margin:"0 auto"}}>
           {/* Schedule */}
           <div style={{background:"#fff",borderRadius:16,padding:"26px 24px"}}>
             <div style={{fontSize:12,fontWeight:700,letterSpacing:".06em",color:C.gray,marginBottom:18}}>SCHEDULE</div>
@@ -3979,7 +3979,7 @@ function ServicePage({data,slug}){
             <div className="lab">What Sets Us Apart</div>
             <h2 className="ttl">The HomeStar Difference</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:20}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:20}}>
             {data.highlights.map(h=>
               <div key={h.title} style={{padding:"28px 24px",borderRadius:14,background:"#fff",border:`1px solid ${C.sand}`,transition:"all .3s"}}
                 onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)"}}
@@ -4000,7 +4000,7 @@ function ServicePage({data,slug}){
             <h2 className="ttl">What We Do</h2>
             <p style={{color:C.gray,fontSize:15,lineHeight:1.8,marginTop:16}}>{data.whatWeDoIntro}</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:14}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:14}}>
             {data.whatWeDo.map(item=>
               <div key={item} style={{display:"flex",alignItems:"flex-start",gap:10,padding:"14px 18px",borderRadius:10,background:C.cream}}>
                 {I.check}<span style={{color:C.navy,fontSize:14,fontWeight:600,lineHeight:1.5}}>{item}</span>
@@ -4018,7 +4018,7 @@ function ServicePage({data,slug}){
             <h2 className="ttl ttl-w">How Much Does It Cost?</h2>
             <p style={{color:"rgba(255,255,255,.45)",fontSize:15,lineHeight:1.8,maxWidth:600,margin:"12px auto 0"}}>{data.costIntro}</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:20}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:20}}>
             {data.costs.map(c=>
               <div key={c.level} style={{padding:"32px 28px",borderRadius:14,background:"rgba(255,255,255,.04)",border:"1px solid rgba(255,255,255,.08)"}}>
                 <div style={{color:C.green,fontWeight:700,fontSize:13,marginBottom:8,letterSpacing:".04em"}}>{c.level.toUpperCase()}</div>
@@ -4032,9 +4032,9 @@ function ServicePage({data,slug}){
               {data.addOnsIntro&&<p style={{color:"rgba(255,255,255,.55)",fontSize:15,lineHeight:1.7,textAlign:"center",marginBottom:24}}>{data.addOnsIntro}</p>}
               <div style={{borderRadius:14,overflow:"hidden",border:"1px solid rgba(255,255,255,.1)"}}>
                 {data.addOns.map((a,i)=>
-                  <div key={a.name} style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:16,padding:"16px 24px",background:i%2===0?"rgba(255,255,255,.03)":"transparent",borderBottom:i<data.addOns.length-1?"1px solid rgba(255,255,255,.07)":"none"}}>
+                  <div key={a.name} style={{display:"flex",flexWrap:"wrap",justifyContent:"space-between",alignItems:"center",gap:"6px 16px",padding:"16px 24px",background:i%2===0?"rgba(255,255,255,.03)":"transparent",borderBottom:i<data.addOns.length-1?"1px solid rgba(255,255,255,.07)":"none"}}>
                     <span style={{color:"rgba(255,255,255,.8)",fontSize:15,fontWeight:500}}>{a.name}</span>
-                    <span className="display" style={{color:C.green,fontSize:17,fontWeight:700,whiteSpace:"nowrap"}}>{a.range}</span>
+                    <span className="display" style={{color:C.green,fontSize:17,fontWeight:700,whiteSpace:a.range.length>18?"normal":"nowrap",marginLeft:"auto",textAlign:"right"}}>{a.range}</span>
                   </div>
                 )}
               </div>
@@ -4043,7 +4043,7 @@ function ServicePage({data,slug}){
           {slug==="whole-home-renovation"&&(
             <div style={{marginTop:40}}>
               <div style={{textAlign:"center",marginBottom:26}}><div className="lab">Your Design, Your Choice</div><h3 className="display" style={{color:C.navy,fontSize:24,margin:"6px 0 0"}}>Three Ways to Design Your Renovation</h3></div>
-              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(250px,1fr))",gap:16}}>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,250px),1fr))",gap:16}}>
                 {[
                   {n:"1",t:"Our in-house design team",d:"Full design-build under one contract — space planning, selections and 3D renderings before demolition, then construction. One company accountable end to end.",tag:"Design-build"},
                   {n:"2",t:"Your own designer or architect",d:"Already engaged someone? We build faithfully to their drawings and finish schedule. Three completed projects with Dovetail Group on exactly this basis.",tag:"You bring the designer"},
@@ -4203,7 +4203,7 @@ function ServicePage({data,slug}){
       {/* CTA + Lead Form */}
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
         <div className="sec-in">
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:48}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started</div>
               <h2 className="ttl ttl-w">Ready to Remodel Your Bathroom?</h2>
@@ -4560,7 +4560,7 @@ const CITY_SVC_CONTENT = {
       eyebrow:"Westfield Basements · Design Through Final Walkthrough",
       sub:"A Dovetail-designed lower level under a tongue-and-groove ceiling, and a 1,754-square-foot basement built around a wet bar. Here is what they look like.",
       cta:"See Our Westfield Basements",
-      stats:[{n:"5.0★",l:"Google Rating"},{n:"~$150K",l:"Dovetail-Designed Lower Level"},{n:"10–12 Wks",l:"1,754 Sq Ft Finish"}],
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"~$150K",l:"Dovetail-Designed Lower Level"},{n:"10–12",l:"Weeks, 1,754 Sq Ft"}],
       slides:[
         {src:"/images/westfield-basement-masterpiece-1.jpg",pos:"center 50%",slug:"westfield-basement-masterpiece",label:"A Dovetail-Designed Lower Level",alt:"Finished basement bar under a tongue-and-groove wood ceiling with red oak beam wraps Westfield Indiana"},
         {src:"/images/westfield-basement-wet-bar-1.jpg",pos:"center 55%",slug:"westfield-basement-wet-bar",label:"1,754 Sq Ft Built Around a Wet Bar",alt:"Basement wet bar with quartz island, stacked gloss tile and floating shelves Westfield IN"},
@@ -4776,7 +4776,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">Our Work in {city}</div>
             <h2 className="ttl">{local.jobsTitle||`${svcData.service} Projects in ${city}`}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(300px,1fr))",gap:24}}>
+          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:24}}>
             {localJobs.map(j=>{
               const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[j.ba||0];
               const img=j.img||(ba?{src:ba.after,alt:ba.alt}:j.project.images[0]);
@@ -4816,7 +4816,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">In Their Words</div>
             <h2 className="ttl">What {city} Homeowners Say</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))",gap:24,alignItems:"start"}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,320px),1fr))",gap:24,alignItems:"start"}}>
             {local.testimonial&&(
               <div>
                 <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"VideoObject",name:local.testimonial.title,description:local.testimonial.desc,thumbnailUrl:`https://img.youtube.com/vi/${local.testimonial.id}/hqdefault.jpg`,uploadDate:local.testimonial.date,contentUrl:`https://www.youtube.com/watch?v=${local.testimonial.id}`,embedUrl:`https://www.youtube.com/embed/${local.testimonial.id}`,publisher:{"@type":"Organization",name:"HomeStar Services & Contracting",url:"https://www.thehomestarservice.com"}})}}/>
@@ -4906,7 +4906,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">{svcData.service} in {city}</div>
             <h2 className="ttl">The HomeStar Difference</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:20}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:20}}>
             {svcData.highlights.map(h=>
               <div key={h.title} style={{padding:"28px 24px",borderRadius:14,background:"#fff",border:`1px solid ${C.sand}`,transition:"all .3s"}}
                 onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)"}}
@@ -4926,7 +4926,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">Our {city} Expertise</div>
             <h2 className="ttl">{svcData.service} Services in {city}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:14}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:14}}>
             {svcData.whatWeDo.map(item=>
               <div key={item} style={{display:"flex",alignItems:"flex-start",gap:10,padding:"14px 18px",borderRadius:10,background:C.cream}}>
                 {I.check}<span style={{color:C.navy,fontSize:14,fontWeight:600,lineHeight:1.5}}>{item}</span>
@@ -4944,7 +4944,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <h2 className="ttl ttl-w">How Much Does {svcData.service} Cost in {city}?</h2>
             <p style={{color:"rgba(255,255,255,.45)",fontSize:15,lineHeight:1.8,maxWidth:600,margin:"12px auto 0"}}>{tpl.costIntro(city)}</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:20}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:20}}>
             {svcData.costs.map(c=>
               <div key={c.level} style={{padding:"32px 28px",borderRadius:14,background:"rgba(255,255,255,.04)",border:"1px solid rgba(255,255,255,.08)"}}>
                 <div style={{color:C.green,fontWeight:700,fontSize:13,marginBottom:8,letterSpacing:".04em"}}>{c.level.toUpperCase()}</div>
@@ -5036,7 +5036,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
       {/* CTA + Lead Form */}
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
         <div className="sec-in">
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:48}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started in {city}</div>
               <h2 className="ttl ttl-w">Ready for {svcData.service} in {city}?</h2>
@@ -5237,7 +5237,7 @@ function ProjectPage({project}){
       {/* Project Details Card */}
       <section className="sec" style={{background:"#fff"}}>
         <div className="sec-in" style={{maxWidth:800}}>
-          <div style={{background:C.cream,borderRadius:14,padding:"32px 36px",display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(180px,1fr))",gap:20}}>
+          <div style={{background:C.cream,borderRadius:14,padding:"32px 36px",display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,180px),1fr))",gap:20}}>
             <div><div style={{color:C.gray,fontSize:11,fontWeight:700,letterSpacing:".06em",textTransform:"uppercase",marginBottom:6}}>Service</div><div style={{color:C.navy,fontWeight:700,fontSize:15}}>{project.service}</div></div>
             <div><div style={{color:C.gray,fontSize:11,fontWeight:700,letterSpacing:".06em",textTransform:"uppercase",marginBottom:6}}>Location</div><div style={{color:C.navy,fontWeight:700,fontSize:15}}>{project.city}, Indiana</div></div>
             <div><div style={{color:C.gray,fontSize:11,fontWeight:700,letterSpacing:".06em",textTransform:"uppercase",marginBottom:6}}>Waterproofing</div><div style={{color:C.navy,fontWeight:700,fontSize:15}}>Schluter Pro Certified</div></div>
@@ -5285,7 +5285,7 @@ function ProjectPage({project}){
                   <div style={{color:C.navy,fontWeight:700,fontSize:16,marginBottom:4}}>{featured?`See all our ${project.city} ${project.cat==="Bathroom"||project.cat==="Children's Bathroom"?"bathrooms":"projects"}`:`Looking for ${project.service} in ${project.city}?`}</div>
                   <p style={{color:C.grayDark,fontSize:14,lineHeight:1.6,margin:0}}>{featured?`This project is one of the ${project.city} jobs on our ${project.service.toLowerCase()} in ${project.city} page, with photos, write-ups and client reviews for each.`:`See our full ${project.service.toLowerCase()} services in ${project.city}, Indiana — costs, process, FAQs, and more.`}</p>
                 </div>
-                <a href={url} className="btn-g" style={{whiteSpace:"nowrap"}}>{project.service} in {project.city} {I.arrow}</a>
+                <a href={url} className="btn-g" style={{maxWidth:"100%",textAlign:"center"}}>{project.service} in {project.city} {I.arrow}</a>
               </div>
             );
           })()}
@@ -5300,7 +5300,7 @@ function ProjectPage({project}){
               <div className="lab">More Projects</div>
               <h2 className="ttl">Related Work</h2>
             </div>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:18}}>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:18}}>
               {related.map(r=>
                 <a key={r.slug} href={`/projects/${r.slug}`} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",textDecoration:"none",transition:"all .3s"}}
                   onMouseEnter={e=>{e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.06)"}}
@@ -5634,7 +5634,7 @@ function TeamPage(){
           <div style={{textAlign:"center",marginBottom:"clamp(36px,5vw,52px)"}}><div className="lab">Who Runs Your Project</div><h2 className="ttl" style={{marginBottom:14}}>Operations, Coordination &amp; Craft</h2>
             <p style={{color:C.grayDark,fontSize:16,lineHeight:1.8,maxWidth:660,margin:"0 auto"}}>Estimating gets a project priced. These are the people who get it built — the ones you talk to once work starts, and the ones with the tools in their hands.</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(320px,1fr))",gap:28}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,320px),1fr))",gap:28}}>
             {staff.map(m=><TeamMemberCard key={m.slug} m={m}/>)}
           </div>
           <p style={{color:C.gray,fontSize:14.5,textAlign:"center",marginTop:34}}>More of the team — field leads and trade partners — is being added here as photos and profiles are finalized.</p>
@@ -5644,7 +5644,7 @@ function TeamPage(){
       <section className="sec" style={{background:"#fff"}}>
         <div className="sec-in" style={{maxWidth:1000}}>
           <div style={{textAlign:"center",marginBottom:"clamp(32px,5vw,46px)"}}><div className="lab">Credentials</div><h2 className="ttl" style={{marginBottom:0}}>What the Team Is Certified In</h2></div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(230px,1fr))",gap:20}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,230px),1fr))",gap:20}}>
             {[
               {t:"Schluter Pro Certified",d:"Certified on the Schluter waterproofing system — Ditra for floors, Kerdi for walls — with a 25-year manufacturer warranty behind the assembly."},
               {t:"Licensed & Insured",d:"Licensed and insured contractor. Plumbing and electrical work is performed by licensed plumbers and licensed electricians."},
@@ -5747,7 +5747,7 @@ function AuthorPage({author}){
           <p style={{color:C.grayDark,fontSize:16,lineHeight:1.85,marginBottom:24}}>{author.bio}</p>
           <div style={{background:C.cream,borderRadius:14,padding:"28px 32px",marginBottom:24}}>
             <h3 className="display" style={{color:C.navy,fontSize:17,marginBottom:16}}>Credentials & Certifications</h3>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:10}}>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,220px),1fr))",gap:10}}>
               {author.credentials.map(c=>
                 <div key={c} style={{display:"flex",alignItems:"center",gap:10,color:C.grayDark,fontSize:14}}>{I.check} {c}</div>
               )}
@@ -6483,7 +6483,7 @@ function ClientPortalPage(){
 
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
         <div className="sec-in">
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:48}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started</div>
               <h2 className="ttl ttl-w">See It On Your Own Project</h2>
@@ -6577,7 +6577,7 @@ function DesignBuildPage(){
             <h2 className="ttl">Design your way, built by one team</h2>
             <p className="sub" style={{margin:"0 auto"}}>Whichever route you take, the construction side does not change — the same crews, the same schedule, the same warranty, and the same project portal for you and your designer to watch it in.</p>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(280px,1fr))",gap:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:18}}>
             {paths.map((p,i)=>(
               <div key={p.t} style={{background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,padding:"26px 24px"}}>
                 <div style={{width:34,height:34,borderRadius:9,background:C.greenMuted,color:C.green,display:"grid",placeItems:"center",fontWeight:800,fontSize:15,marginBottom:14}}>{i+1}</div>
@@ -6597,7 +6597,7 @@ function DesignBuildPage(){
             <div className="lab">Proof, not adjectives</div>
             <h2 className="ttl">Projects that ran this way</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:18}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:18}}>
             <div style={{background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,padding:"26px 24px"}}>
               <h3 className="display" style={{color:C.navy,fontSize:18,fontWeight:700,margin:"0 0 10px"}}>A whole home in two phases — Zionsville</h3>
               <p style={{color:C.grayDark,fontSize:15,lineHeight:1.75,margin:0}}>We finished the lower level first: a wet bar under soaring ceilings, a wine room built in beneath the stairs, a media lounge and a guest bath. When it was done the same family brought us back for the entire main floor — kitchen, butler's bar, dining room, study and great room. Same homeowners, same designer, same crews, and the full-height stone slab detail carried upstairs in light marble. <a href="/projects/zionsville-kitchen-main-level" style={{color:C.green,fontWeight:700}}>See phase two →</a></p>
@@ -6735,7 +6735,7 @@ function DesignerCollaborationPage(){
           <div style={{textAlign:"center",marginBottom:32}}><div className="lab">For Designers & Architects</div><h2 className="ttl">Looking for a Build Partner in Hamilton County?</h2></div>
           <div style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`,borderRadius:16,padding:"34px 38px"}}>
             <p style={{color:"rgba(255,255,255,.82)",fontSize:16,lineHeight:1.85,marginTop:0}}>If you are a designer or architect looking for a contractor who will build your drawings rather than quietly redesign them, the Dovetail Group relationship is the model. They develop the vision; we execute it; their client's finished space reflects their work.</p>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(240px,1fr))",gap:18,margin:"24px 0 6px"}}>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,240px),1fr))",gap:18,margin:"24px 0 6px"}}>
               {[
                 {t:"We don't compete for design fees",d:"We are a general contractor. We are not trying to sell your client design services on the side."},
                 {t:"You get public credit",d:"Completed projects are published crediting and linking your firm — as all three Dovetail projects are."},
@@ -6781,7 +6781,7 @@ function DesignerCollaborationPage(){
 
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
         <div className="sec-in">
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(340px,1fr))",gap:48}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,340px),1fr))",gap:48}}>
             <div>
               <div className="lab">Get Started</div>
               <h2 className="ttl ttl-w">Bring Us Your Designer's Drawings</h2>
@@ -7198,7 +7198,7 @@ function CostCalculator(){
           {/* Service Selection */}
           <div style={{marginBottom:32}}>
             <label style={{display:"block",color:C.navy,fontWeight:700,fontSize:14,marginBottom:10}}>What are you remodeling?</label>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(140px,1fr))",gap:10}}>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,140px),1fr))",gap:10}}>
               {Object.entries(svcNames).map(([k,v])=>
                 <button key={k} onClick={()=>setService(k)} style={{padding:"14px 16px",borderRadius:10,border:`2px solid ${service===k?C.green:C.sand}`,background:service===k?C.greenMuted:"#fff",color:service===k?C.green:C.navy,fontWeight:700,fontSize:14,cursor:"pointer",transition:"all .2s",fontFamily:"'Plus Jakarta Sans',sans-serif"}}>{v}</button>
               )}
@@ -7338,7 +7338,7 @@ function HoodServicePage({hood,svc}){
             <div className="lab">What's Included</div>
             <h2 className="ttl">{svc.name} Features for {hood.name}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:14}}>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,260px),1fr))",gap:14}}>
             {svc.features.map(f=>
               <div key={f} style={{padding:"18px 22px",borderRadius:12,background:"#fff",border:`1px solid ${C.sand}`,display:"flex",alignItems:"flex-start",gap:12}}>
                 <div style={{color:C.green,flexShrink:0,marginTop:2}}>{I.check}</div>
