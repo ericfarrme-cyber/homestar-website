@@ -1475,7 +1475,7 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:${C.text};overflow-x:hidde
 
 @media(min-width:901px) and (max-width:1160px){.desk{gap:15px!important}.desk a{font-size:12.5px!important}}
 @media(max-width:900px){.desk{display:none!important}.mob-btn{display:flex!important}.hero-grid{grid-template-columns:1fr!important;gap:32px!important}.testimonial-pair{grid-template-columns:1fr!important;gap:20px!important}}
-@media(max-width:760px){#hero{display:block!important;min-height:auto!important;padding-bottom:0!important}.hero-bg-img{height:78vh!important}.hero-overlay{height:78vh!important}.hero-content{padding:120px 22px 44px!important;min-height:78vh!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;justify-content:center!important}.hero-trustbar{position:static!important;backdrop-filter:none!important;background:#0d1830!important;padding:24px 22px!important;border-top:2px solid #5CB832!important}.hero-trustbar-inner{display:grid!important;grid-template-columns:1fr 1fr!important;gap:20px 18px!important;justify-content:start!important}.hero-trust-item{flex-direction:column!important;align-items:flex-start!important;gap:1px!important}.hero-dots{display:none!important}}
+@media(max-width:760px){#hero{display:block!important;min-height:auto!important;padding-bottom:0!important}.hero-bg-img{height:100%!important}.hero-overlay{height:100%!important}.hero-content{padding:120px 22px 44px!important;min-height:78vh!important;box-sizing:border-box!important;display:flex!important;flex-direction:column!important;justify-content:center!important}.hero-trustbar{position:relative!important;backdrop-filter:none!important;background:#0d1830!important;padding:18px 20px!important;border-top:2px solid #5CB832!important}.hero-trustbar-inner{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:14px 12px!important;justify-content:start!important}.hero-trust-item{flex-direction:column!important;align-items:flex-start!important;gap:1px!important}.hero-trust-item .display{font-size:18px!important}.hero-trust-item span:last-child{font-size:11px!important;line-height:1.3!important}.hero-badges{display:flex!important;grid-column:1/-1;gap:12px;align-items:center;flex-wrap:wrap;margin-top:2px}.hero-badges img{height:28px!important}.hero-dots{display:none!important}}
 @media(min-width:901px){.mob-btn{display:none!important}.mob-menu{display:none!important}}
 
 /* Team page */
@@ -1606,6 +1606,7 @@ function Hero(){
               <span style={{color:"rgba(255,255,255,.92)",fontSize:12.5,fontWeight:600,letterSpacing:".02em"}}>{b.l}</span>
             </div>
           )}
+          <div className="hero-badges" style={{display:"contents"}}>
           <a href="https://www.bbb.org/us/in/fishers/profile/general-contractor/homestar-services-and-contracting-inc-0382-90065629/#sealclick" target="_blank" rel="nofollow" style={{display:"flex",alignItems:"center"}}>
             <img src="https://seal-indy.bbb.org/seals/blue-seal-200-42-whitetxt-bbb-90065629.png" style={{border:0,height:34}} alt="Homestar Services and Contracting, Inc. BBB Business Review"/>
           </a>
@@ -1615,6 +1616,7 @@ function Hero(){
           <a href="https://directory.bagi.com/directory/Details/homestar-services-and-contracting-4883083" target="_blank" rel="nofollow" style={{display:"flex",alignItems:"center"}}>
             <img src="/images/bagi-badge.png" style={{border:0,height:34}} alt="HomeStar member of Builders Association of Greater Indianapolis BAGI"/>
           </a>
+          </div>
         </div>
       </div>
 
