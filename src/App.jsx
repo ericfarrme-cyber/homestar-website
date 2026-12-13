@@ -1737,7 +1737,7 @@ function ReviewWall(){
 const SVC_PHOTOS = {
   "/whole-home-renovation":{src:"/images/lounge-living-room-theatre-carmel-9.jpg",alt:"Basement theater room with a lit media wall and sectional seating in a Carmel whole-home remodel",pos:"center 55%"},
   "/bathroom-remodeling":{src:"/images/bathroom-green-tile-3.jpg",alt:"Green tile bathroom with glass shower and freestanding tub in Carmel Indiana",pos:"center 55%"},
-  "/basement-finishing":{src:"/images/zionsville-basement-6.jpg",alt:"Walk-in wine room under the basement stairs in Zionsville Indiana",pos:"center 50%"},
+  "/basement-finishing":{src:"/images/westfield-basement-wet-bar-1.jpg",alt:"Finished basement wet bar with a quartz island, stacked gloss tile and floating shelves in Westfield Indiana",pos:"center 55%"},
   "/kitchen-remodeling":{src:"/images/zionsville-kitchen-main-level-1.jpeg",alt:"Kitchen with a white stone island and lantern pendants in Zionsville Indiana",pos:"center 50%"},
 };
 
