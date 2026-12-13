@@ -4426,8 +4426,46 @@ const CITY_SVC_CONTENT = {
     body:["Westfield is booming, with premier developments like Chatham Hills, Bridgewater, and Viking Meadows driving demand for high-quality home renovations. Many Westfield homes are newer builds, which means bathroom remodels here are often about elevating builder-grade spaces into custom, spa-level retreats — larger tile showers, freestanding tubs, upgraded vanities, and modern finishes.","Westfield families value spaces built for comfort and longevity, and they want a contractor whose work matches the quality of their growing neighborhoods. That's exactly what our Schluter Pro Certification delivers: bathrooms that are 100% waterproof and backed by a 25-year manufacturer's warranty — protection most contractors in the area simply can't offer.","Every Westfield bathroom is built by our in-house team of licensed plumbers, licensed electricians, and Schluter Pro Certified tile installers, with a 1-year workmanship warranty on top of the Schluter waterproofing warranty. You work directly with owners Eric and Robb from design through final walkthrough."],
   },
   "bathroom-remodeling-Noblesville":{
-    quick:"Bathroom remodeling in Noblesville, Indiana typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Noblesville, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty.",
-    body:["Noblesville blends historic charm with rapid new growth — from the character homes near the downtown square and Old Town to newer developments like Harbour Trees and Deer Path. This means Noblesville bathroom remodels range from careful updates that respect an older home's character to full modern transformations in newer builds.","Noblesville is where we have built the most, and the three bathrooms there show the range. The floor-to-ceiling tile remodel shows the precision our Schluter Pro Certified installers bring to a full wall of tile. One primary bath was rebuilt around a curbless shower — 152 square feet of heated floor tile over Schluter DITRA-HEAT, 165 square feet of wall tile, a penny-round mosaic pan that finishes flush with the bathroom floor, and no curb to step over. A third was finished in a single travertine-look porcelain used three ways — 12x24 on the floor and shower walls, a 3-inch hex in the pan, 230 square feet in one room — around a half wall that lets the tub and the shower share one window. Noblesville families most often come to us for master bathroom transformations and hall bath updates, and because Noblesville offers strong value relative to Carmel and Fishers, homeowners here are typically making smart long-term investments.","Every Noblesville bathroom uses the complete Schluter waterproofing system backed by a 25-year warranty, with licensed plumbers and electricians on every job and our 1-year workmanship warranty. You get one accountable team and direct owner involvement from start to finish."],
+    quick:"Bathroom remodeling in Noblesville, Indiana typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Noblesville, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Noblesville we have rebuilt one primary bath around a curbless shower and a heated floor, finished another in a single travertine-look tile used three ways, and taken a third bathroom through a full gut tiled from floor to ceiling.",
+    meta:"Bathroom remodeling in Noblesville, IN by a Schluter Pro Certified remodeler. See a curbless shower, a heated floor and floor-to-ceiling tile.",
+    body:["Two of the Noblesville bathrooms on this page began in almost exactly the same place. Each was the primary bath the house was built with: a drop-in jetted tub in a tiled deck under the window, a one-piece shower surround behind framed glass, and a vanity under one full-width mirror. They finished as two very different rooms, because the two families wanted different things from the same starting point. The third, a full gut tiled from the floor to the ceiling, is in the video further down.","The first family wanted a shower you walk into instead of climb into. Their old one sat on a curb, so the new pan was framed and sloped to the drain until its penny-round mosaic finished flush with the bathroom floor, and the whole wet area was wrapped in Schluter-Kerdi before a single tile went on. That part has to be right the first time, because nothing about a curbless entry can be corrected later. Beyond the shower, all 152 square feet of floor tile sits on Schluter DITRA-HEAT and is warm underfoot. The jetted tub gave way to a freestanding soaker on a floor-mounted filler, in the window the deck used to block.","The second family wanted the tub and the shower to stop competing for that window. We framed a tiled half wall that carries the frameless shower glass above it and supports a drop-in soaking tub beside it, so the two now share the light. The shower walls are Schluter Kerdi-Board, Ditra runs under the floor beyond them, and a bonding flange drain ties the pan into the same waterproof plane. Then one travertine-look porcelain went in three ways: 12x24 on the floor and up the shower walls, and a 3-inch hex in the pan. The job took five weeks on site and the footprint never moved. Whether your master bath needs a new layout or just a better one is easiest to judge standing in it."],
+    hero:{
+      eyebrow:"Noblesville Bathrooms · Schluter Pro Certified",
+      sub:"A curbless shower over a heated floor, one travertine-look tile used three ways, and a full gut tiled floor to ceiling. These are the Noblesville bathrooms we have built.",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+      slides:[
+        {src:"/images/adams-primary-bath-1.jpg",pos:"center 50%",slug:"curbless-primary-bath-noblesville",label:"A Curbless Shower and a Heated Floor",alt:"Primary bathroom with stained oak double vanity, arched mirrors and a freestanding tub under a chandelier Noblesville Indiana"},
+        {src:"/images/noblesville-floor-to-ceiling-tile-2.jpg",pos:"center 45%",slug:"floor-to-ceiling-tile-noblesville",label:"A Full Gut, Tiled Floor to Ceiling",alt:"Freestanding tub with a floor-mounted filler against floor-to-ceiling tile Noblesville IN"},
+        {src:"/images/couch-primary-bath-2.jpg",pos:"center 55%",slug:"travertine-primary-bath-noblesville",label:"One Tile, Used Three Ways",alt:"Drop-in soaking tub beside a tiled half wall carrying frameless shower glass Noblesville Indiana"},
+      ],
+    },
+    video:{id:"7ww8YOK33B8",vertical:true,title:"Noblesville Bathroom Remodel | Custom Tile, New Vanity & Full Gut Renovation | HomeStar Services",desc:"A short walkthrough of a full gut bathroom remodel in Noblesville, Indiana, with custom tile from floor to ceiling, a new vanity and updated fixtures, by HomeStar Services & Contracting.",date:"2026-03-08",heading:"Walk Through the Floor-to-Ceiling Tile Bath",note:"Twenty-four seconds inside the Noblesville full gut, tiled from the floor to the ceiling."},
+    reviews:[
+      {name:"Beth C.",slug:"travertine-primary-bath-noblesville",job:"Travertine primary bath, Noblesville",text:"My husband and I are loving our new primary bathroom. We had never gone through a complete renovation such as this and decided that HomeStar was right for our project after meeting with owners Eric and Robb. Corresponding with them and other staff members during the process was great; Courteous, responsive, and professional. … We would definitely recommend and will utilize their services again."},
+    ],
+    jobsTitle:"Noblesville Bathrooms, Room by Room",
+    jobs:[
+      {slug:"curbless-primary-bath-noblesville",ba:2,h:"A Curbless Shower Over a Heated Floor",p:"The old shower sat on a curb behind brass-framed obscure glass. Now the pan is sloped so its penny-round mosaic lands flush with the floor, a stone-topped bench and a niche are tiled in, and 152 square feet of porcelain beyond the shower runs on Schluter DITRA-HEAT. A freestanding tub took the window, under botanical toile wallpaper, two gold arched mirrors and champagne bronze trim on every fixture."},
+      {slug:"travertine-primary-bath-noblesville",ba:0,h:"One Tile Used Three Ways, Around a Half Wall",p:"The same travertine-look porcelain runs 12x24 across the floor and up the shower walls, then again as a 3-inch hex in the pan: 230 square feet in one room. A tiled half wall carries the frameless glass and supports a drop-in soaker, so the tub and the shower share the window. Wallpaper runs to the ceiling behind a grey-stained double vanity with copper pulls."},
+      {slug:"floor-to-ceiling-tile-noblesville",h:"A Full Gut, Tiled Floor to Ceiling",p:"An outdated bathroom taken through a full gut renovation, with every surface upgraded: custom tilework running from the floor to the ceiling, a new vanity and updated fixtures. The video tour on this page walks through the finished room."},
+    ],
+    process:{
+      heading:"Before the Tile Went On",
+      intro:"The waterproofing in a shower can only be photographed for about three days, after the board goes up and before the tile covers it for good. We caught that window in both Noblesville primary baths.",
+      items:[
+        {src:"/images/kerdi-board-shower-assembly.jpg",slug:"travertine-primary-bath-noblesville",alt:"Schluter Kerdi-Board shower walls with a framed niche and a sloped pan before tiling Noblesville Indiana",cap:"The travertine bath with no tile on it yet. Kerdi-Board on every wall, a niche framed straight into it, and a sloped pan with a bonding flange drain at the centre."},
+        {src:"/images/kerdi-board-niche-and-pan.jpg",slug:"travertine-primary-bath-noblesville",alt:"Kerdi-Board shower with the hex mosaic pan laid and levelling clips in place Noblesville IN",cap:"A few days later. The hex mosaic pan is down and the walls are still bare board, the last moment the waterproofing can be seen."},
+        {src:"/images/niche-framed-tile-going-up.jpg",slug:"curbless-primary-bath-noblesville",alt:"Shower niche and bench formed in Schluter Kerdi-Board as stacked wall tile goes on Noblesville Indiana",cap:"The curbless bath. The niche and the bench are formed in the same waterproof board as the wall, so both are sealed before the stacked tile goes on around them."},
+      ],
+      links:[{href:"/blog/kerdi-board-vs-kerdi-membrane",t:"Kerdi-Board vs Kerdi membrane"},{href:"/blog/why-shower-niches-leak",t:"Why shower niches leak"},{href:"/blog/curbless-shower-what-it-takes",t:"What a curbless shower takes"}],
+    },
+    faq:[
+      {q:"Can you build a curbless shower in a Noblesville home?",a:"Yes. In our Noblesville curbless bath the old shower sat on a curb, and the new pan was framed and sloped to the drain so the penny-round mosaic finishes level with the bathroom floor. The entire wet area, walls, transitions and drain flange, was wrapped in Schluter-Kerdi first. A curbless entry is settled at the framing stage, because it cannot be adjusted once the tile is down."},
+      {q:"Can a heated floor be added as part of a bathroom remodel?",a:"Yes. In the same Noblesville bath the floor outside the shower runs on Schluter DITRA-HEAT, an uncoupling membrane with electric heating cable set between its studs and a thermostat to control it, so all 152 square feet of porcelain is warm underfoot. It goes in under the tile, so it is decided before the floor is laid."},
+      {q:"Should I keep a bathtub in my primary bathroom?",a:"Neither of our Noblesville primary bath clients gave up the tub. Both gave up the tiled deck around an old jetted one. One family chose a freestanding soaker on a floor-mounted filler; the other a drop-in soaker on a tiled half wall that also carries the shower glass, so the tub and the shower share the window."},
+      {q:"What is behind the tile in your showers?",a:"In the Noblesville travertine bath, Schluter Kerdi-Board on every shower wall, where the panel itself is the waterproofing, Schluter-Ditra under the floor tile beyond it, and a bonding flange drain that ties the drain into the membrane. The assembly carries Schluter's 25-year manufacturer warranty, and the build photos on this page show it before the tile went on."},
+      {q:"How long does a primary bathroom remodel take?",a:"Our Noblesville travertine bath took five weeks on site, with the footprint unchanged. The curbless bath, with its heated floor and a pan that had to be sloped to finish flush, was about a six-week job. Moving plumbing, special-order tile and custom glass, which is measured after the tile is set, are what usually add time."},
+    ],
   },
   "bathroom-remodeling-Zionsville":{
     quick:"Bathroom remodeling in Zionsville, Indiana typically costs $18,000 to $60,000+, with most homeowners investing $25,000 to $45,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Zionsville, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty.",
@@ -4721,6 +4759,35 @@ function ServiceCityPage({svcData,cityData,svcKey}){
           <div style={{maxWidth:local.video.vertical?340:760,margin:"0 auto",borderRadius:16,overflow:"hidden",border:"1px solid rgba(255,255,255,.1)"}}>
             <YouTubeFacade id={local.video.id} title={local.video.title} vertical={!!local.video.vertical}/>
           </div>
+        </div>
+      </section>
+      )}
+
+      {/* Build photos: the waterproofing before the tile covered it */}
+      {local&&local.process&&(
+      <section className="sec" style={{background:C.cream}}>
+        <div className="sec-in">
+          <div style={{textAlign:"center",marginBottom:36}}>
+            <div className="lab">Behind the Tile</div>
+            <h2 className="ttl">{local.process.heading}</h2>
+            <p style={{color:C.gray,fontSize:16,lineHeight:1.8,maxWidth:640,margin:"12px auto 0"}}>{local.process.intro}</p>
+          </div>
+          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,280px),1fr))",gap:24}}>
+            {local.process.items.map(x=>
+              <figure key={x.src} style={{margin:0,background:"#fff",border:`1px solid ${C.sand}`,borderRadius:14,overflow:"hidden",display:"flex",flexDirection:"column"}}>
+                <a href={`/projects/${x.slug}`} style={{display:"block",background:C.navyDark}}>
+                  <img src={x.src} alt={x.alt} loading="lazy" style={{width:"100%",aspectRatio:"3/4",objectFit:"cover",display:"block"}}/>
+                </a>
+                <figcaption style={{padding:"18px 20px 20px",color:C.gray,fontSize:14.5,lineHeight:1.7}}>{x.cap}</figcaption>
+              </figure>
+            )}
+          </div>
+          {local.process.links&&(
+            <p style={{textAlign:"center",color:C.gray,fontSize:15,lineHeight:1.8,marginTop:28}}>
+              More on how these were built:{" "}
+              {local.process.links.map((l,i)=><span key={l.href}><a href={l.href} style={{color:C.green,fontWeight:700,textDecoration:"none"}}>{l.t}</a>{i<local.process.links.length-1?" · ":""}</span>)}
+            </p>
+          )}
         </div>
       </section>
       )}
