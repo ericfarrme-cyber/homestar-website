@@ -495,13 +495,15 @@ const PROJECTS = [
     color: "#6A7B8B",
     desc: "A 20-year-old Carmel basement bathroom transformed with marble-look porcelain tile flooring, glass shower with brushed gold accents, dark vanity with quartz top, and warm transitional design throughout.",
     story: {challenge:"After 20 years, this Carmel basement bathroom was long overdue for an upgrade. With their kids coming home from college for the summer, the homeowners wanted to surprise them with a completely refreshed space — turning a dated basement bath into something that felt fresh, modern, and welcoming.",approach:"We gave this basement bathroom a full glow-up with a clean, modern design and warm transitional touches. Marble-look polished porcelain tile flooring brightens the space, while a glass shower with brushed gold accents adds an elevated feel. A rich, dark vanity paired with a crisp quartz top creates the perfect contrast, and a round mirror with soft lighting brings warmth and balance. The complete Schluter waterproofing system was installed throughout — especially critical in a below-grade basement bathroom where moisture management is essential. All plumbing by licensed plumber, all electrical by licensed electrician.",result:"A cohesive, luxury basement bath that feels both fresh and timeless — the perfect surprise for kids coming home from college. What was a dated 20-year-old bathroom is now one of the nicest rooms in the house, built on proper Schluter waterproofing with a 25-year warranty."},
+    beforeAfter: [
+      { before: "/images/carmel-basement-bath-4.jpg", after: "/images/carmel-basement-bath-5.jpg", alt: "Basement bathroom shower in Carmel IN", label: "From the door. The original tub and shower curtain, replaced with a glass shower with brushed gold accents and a marble-look porcelain floor." },
+      { before: "/images/carmel-basement-bath-2.jpg", after: "/images/carmel-basement-bath-6.jpg", alt: "Basement bathroom vanity wall in Carmel IN", label: "The vanity wall. The 20-year-old vanity and tile floor, replaced with a dark vanity under a quartz top and a round mirror." },
+    ],
     images: [
-      { src: "/images/carmel-basement-bath-1.jpg", alt: "Basement bathroom remodel in Carmel Indiana" },
-      { src: "/images/carmel-basement-bath-2.jpg", alt: "Marble-look porcelain tile basement bathroom Carmel IN" },
+      { src: "/images/carmel-basement-bath-1.jpg", alt: "Basement bathroom remodel with glass shower and dark vanity in Carmel Indiana" },
       { src: "/images/carmel-basement-bath-3.jpg", alt: "Glass shower brushed gold accents basement bath Carmel Indiana" },
-      { src: "/images/carmel-basement-bath-4.jpg", alt: "Dark vanity quartz top basement bathroom Carmel IN" },
-      { src: "/images/carmel-basement-bath-5.jpg", alt: "Transitional design basement bathroom remodel Carmel Indiana" },
-      { src: "/images/carmel-basement-bath-6.jpg", alt: "Completed basement bathroom renovation Carmel IN" },
+      { src: "/images/carmel-basement-bath-5.jpg", alt: "Glass shower and marble-look porcelain tile floor basement bathroom Carmel IN" },
+      { src: "/images/carmel-basement-bath-6.jpg", alt: "Dark vanity with quartz top and round mirror basement bathroom Carmel IN" },
     ],
   },
   {
@@ -4388,8 +4390,36 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "bathroom-remodeling-Carmel":{
-    quick:"Bathroom remodeling in Carmel, Indiana typically costs $18,000 to $60,000+, with most homeowners investing $25,000 to $45,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Carmel, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty.",
-    body:["Carmel is consistently ranked among the best places to live in America, and its homes — from the estates of Bridgewater Club and the Village of WestClay to the neighborhoods near City Center and the Arts & Design District — reflect that standard. Carmel bathroom remodels tend toward the higher end: large custom tile showers, freestanding soaker tubs, dual vanities with quartz or natural stone, heated floors, and designer fixtures.","Because Carmel homeowners hold their homes to a premium standard, they care most about the details a lower-bid contractor cuts: meticulous tile layout, proper waterproofing, and finishes that look flawless for decades. Our signature green tile bathroom remodel in Carmel showcases exactly the kind of precision our Schluter Pro Certified installers bring to every job.","Every Carmel bathroom we build uses the complete Schluter waterproofing system — Ditra for floors, Kerdi for walls — backed by a 25-year manufacturer's warranty. With licensed plumbers and electricians on every job, 3D design renderings before we start, and direct owner involvement throughout, you get the caliber of bathroom Carmel homes deserve.","Shower installation is the centerpiece of most Carmel bathroom remodels we do. Homeowners here are trading dated fiberglass units and garden tubs for large custom walk-in tile showers — frameless glass, bench seating, tiled niches, rain and handheld systems, and increasingly curbless, zero-entry designs. Every shower we install in Carmel is built on the complete Schluter Kerdi shower system: a fully bonded, waterproof assembly with the correct slope and drain set by our licensed plumber, so the tile you see is backed by a 25-year waterproof envelope you don't. That's the difference between a Carmel shower that still looks flawless a decade from now and one that fails at the grout lines in a few years."],
+    quick:"Bathroom remodeling in Carmel, Indiana typically costs $18,000 to $60,000+, with most homeowners investing $25,000 to $45,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Carmel, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Carmel we have rebuilt a primary suite designed by Dovetail Group, a bathroom in bold green tile, a twenty-year-old basement bath, and a bathroom where a Jacuzzi tub became a double shower.",
+    meta:"Bathroom remodeling in Carmel, IN by a Schluter Pro Certified remodeler. See our Carmel bathrooms, from a designer primary suite to a basement bath.",
+    body:["HomeStar is based in Fishers, a short drive from every Carmel job on this page, and each of them started from a different place: a primary suite reworked to a designer's brief, a homeowner who wanted a bathroom unlike anything else on the street, a basement bath that had simply worn out, and a bathroom built around a Jacuzzi tub that its owners traded for a double shower.","The primary suite, master bath and bedroom together, was one part of a five-room project for a single Carmel family. Everything in the bath came out except the vanity and its granite top, which were masked off, kept and spray-finished in place. We framed a new shower threshold, two niches and the supports for a floating bench, wrapped the shower in a full Schluter membrane and pan, and then set about 95 square feet of flagstone-pattern porcelain up the walls and split-face travertine ledgestone across the vanity wall. LED tape under the bench, on its own dimmer, lights it from beneath.","The basement bath had been in place for twenty years when its owners decided to surprise their kids, home from college for the summer, with a new one. The old tub and its shower curtain came out and a glass shower with brushed gold accents went in, with a marble-look polished porcelain floor, a dark vanity under a quartz top, and Schluter waterproofing throughout, which matters more below grade, not less. Which of these starting points your bathroom is closest to is easier to judge in the room than from a photo, which is why Eric or Robb walks every estimate."],
+    hero:{
+      eyebrow:"Carmel Bathrooms · Schluter Pro Certified",
+      sub:"From a primary suite designed by Dovetail Group to a Jacuzzi tub turned into a double shower. These are the Carmel bathrooms we have built.",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+      slides:[
+        {src:"/images/bathroom-green-tile-3.jpg",pos:"center 58%",slug:"green-tile-bathroom-carmel",label:"A Full Gut in Bold Green Tile",alt:"Green tile bathroom with glass shower, freestanding tub and wood vanity Carmel Indiana"},
+        {src:"/images/primary-suite-remodel-carmel-3.jpg",pos:"center 45%",slug:"primary-suite-remodel-carmel",label:"A Designer Primary Suite, the Bench Lit From Beneath",alt:"Floating shower bench lit from beneath above a pebble mosaic floor Carmel IN"},
+        {src:"/images/carmel-basement-bath-1.jpg",pos:"center 55%",slug:"basement-bathroom-carmel",label:"A 20-Year-Old Basement Bath, Rebuilt",alt:"Basement bathroom with glass shower, brushed gold accents and dark vanity Carmel Indiana"},
+        {src:"/images/carmel-double-shower-2.jpg",pos:"center 45%",slug:"double-shower-carmel",label:"A Jacuzzi Tub Out, a Double Shower In",alt:"Double vanity with LED backlit mirror and matte black faucets Carmel IN"},
+      ],
+    },
+    video:{id:"OauuZVYCbYY",vertical:true,title:"Luxurious Bathroom Remodel in Carmel, IN | Jupiter Green Tile, Freestanding Tub | HomeStar Services",desc:"A short walkthrough of a Carmel, Indiana bathroom remodel in bold green tile with a freestanding tub, by HomeStar Services & Contracting.",date:"2026-03-08",heading:"See the Green Tile Bath in Motion",note:"A half-minute walkthrough of the green tile bathroom from this page."},
+    jobsTitle:"Carmel Bathrooms, Room by Room",
+    jobsCols:2,
+    jobs:[
+      {slug:"primary-suite-remodel-carmel",ba:1,h:"A Designer Primary Suite, Taken Back to the Framing",p:"Built to Dovetail Group's design. In the master bath, under the tile, the shower was framed with a new threshold, two niches and the supports for a floating bench, then wrapped in a full Schluter membrane and pan. On top of that: flagstone-pattern porcelain walls, the bench lit from beneath, a fixed head and a handheld on a slide bar, split-face travertine across the vanity wall, and the original vanity kept and refinished in place. Next door, the bedroom gained a fireplace."},
+      {slug:"green-tile-bathroom-carmel",h:"A Full Gut in Bold Green Tile",p:"The homeowner wanted a bathroom unlike anything else on the street. The old room, standard white tile and a worn vanity, came out entirely, and the complete Schluter system went in, Ditra on the floor and Kerdi on the walls, before the green tile that became the signature of the space. A custom vanity with a stone countertop was designed around the green palette."},
+      {slug:"basement-bathroom-carmel",h:"A 20-Year-Old Basement Bath, Rebuilt",p:"Twenty years old and overdue. The old tub and its shower curtain came out, and a glass shower with brushed gold accents went in beside a dark vanity under a quartz top and a round mirror with soft lighting, all on a marble-look polished porcelain floor. Schluter waterproofing went in throughout."},
+      {slug:"double-shower-carmel",img:{src:"/images/carmel-double-shower-3.jpg",alt:"Walk-in tile shower with rain head and window double shower bathroom Carmel IN"},h:"A Jacuzzi Tub Out, a Double Shower In",p:"The Jacuzzi tub came out and a double walk-in shower went in, in custom tile over a hexagonal tile floor, with a modern vanity beneath an LED mirror and premium fixtures throughout."},
+    ],
+    faq:[
+      {q:"Can I keep my existing vanity?",a:"Often, yes. In our Carmel primary suite the vanity and its granite top were masked off through demolition and spray-finished in place in Sherwin-Williams Anonymous, while the shower, the floor and the vanity wall around them were rebuilt. Whether yours can stay depends on the cabinet box and the top, and it is one of the first things we look at."},
+      {q:"Do you work with interior designers in Carmel?",a:"Yes. Our Carmel primary suite was built to Dovetail Group's design. Dovetail's trades supplied and installed the pebble mosaic, the quartz bench top, the frameless glass and the mirror, on top of our framing and Schluter waterproofing."},
+      {q:"Do you remodel basement bathrooms in Carmel?",a:"Yes. The Carmel basement bath on this page was twenty years old. Below grade, moisture is the thing to design around, so the Schluter waterproofing system went in throughout, before the new floor, the glass shower and the vanity."},
+      {q:"Do you do tub-to-shower conversions in Carmel?",a:"Yes. In one Carmel bathroom a Jacuzzi tub came out and a double walk-in shower went in, and in a Carmel basement bath an old tub and shower curtain gave way to a glass shower. A tub's drain and valve sit in different places from a shower's, so a conversion starts with the plumbing rough-in, well before the tile is chosen."},
+      {q:"Will you come out and see my Carmel bathroom before you quote it?",a:"Yes, and the estimate is free. Carmel is a short drive from our base in Fishers, and Eric or Robb walks every estimate in person, because the layout, the condition of what is behind the tile and whether anything can be kept only show up on site."},
+    ],
   },
   "bathroom-remodeling-Westfield":{
     quick:"Bathroom remodeling in Westfield, Indiana typically costs $16,000 to $55,000+, with most homeowners investing $22,000 to $40,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Westfield, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty.",
@@ -4495,7 +4525,7 @@ function CityPhotoHero({hero,title,city}){
           </div>
         </div>
         <div style={{display:"flex",alignItems:"flex-end",justifyContent:"space-between",gap:24,marginTop:48,flexWrap:"wrap"}}>
-          <div style={{display:"flex",gap:8,width:"min(100%,360px)"}} role="tablist" aria-label="Fishers bathroom photos">
+          <div style={{display:"flex",gap:8,width:"min(100%,360px)"}} role="tablist" aria-label={`${city} bathroom photos`}>
             {hero.slides.map((x,i)=>
               <button key={x.src} role="tab" aria-selected={i===cur} aria-label={x.label} onClick={()=>setCur(i)} className={"cph-bar"+(i===cur?" on":i<cur?" done":"")}><i key={i===cur?cur:"x"}/></button>
             )}
@@ -4610,9 +4640,9 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">Our Work in {city}</div>
             <h2 className="ttl">{local.jobsTitle||`${svcData.service} Projects in ${city}`}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(300px,1fr))",gap:24}}>
+          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(300px,1fr))",gap:24}}>
             {localJobs.map(j=>{
-              const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[0];
+              const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[j.ba||0];
               const img=j.img||(ba?{src:ba.after,alt:ba.alt}:j.project.images[0]);
               return(
               <article key={j.slug} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",display:"flex",flexDirection:"column"}}>
@@ -4688,8 +4718,8 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <h2 className="ttl ttl-w">{local.video.heading}</h2>
             <p style={{color:"rgba(255,255,255,.6)",fontSize:15,margin:"10px auto 0",maxWidth:560}}>{local.video.note}</p>
           </div>
-          <div style={{maxWidth:760,margin:"0 auto",borderRadius:16,overflow:"hidden",border:"1px solid rgba(255,255,255,.1)"}}>
-            <YouTubeFacade id={local.video.id} title={local.video.title} vertical={false}/>
+          <div style={{maxWidth:local.video.vertical?340:760,margin:"0 auto",borderRadius:16,overflow:"hidden",border:"1px solid rgba(255,255,255,.1)"}}>
+            <YouTubeFacade id={local.video.id} title={local.video.title} vertical={!!local.video.vertical}/>
           </div>
         </div>
       </section>
