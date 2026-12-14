@@ -3569,7 +3569,7 @@ const SERVICE_PAGES = {
     whatWeDo: [
       "Custom tile showers — walk-in, curbless, double shower, floor-to-ceiling",
       "Freestanding and built-in soaking tubs",
-      "Vanity installation — single, double, floating, and custom",
+      "Custom Amish-made vanities, plus installation of any single, double or floating vanity",
       "Heated flooring systems",
       "Frameless glass shower enclosures",
       "Exhaust fan upgrades and lighting design",
@@ -3616,7 +3616,7 @@ const SERVICE_PAGES = {
         { slug:"basement-bathroom-carmel", where:"Carmel", job:"Basement bathroom", before:"/images/carmel-basement-bath-2.jpg", after:"/images/carmel-basement-bath-6.jpg", alt:"Basement bathroom vanity wall in Carmel IN", label:"The vanity wall. The 20-year-old vanity and tile floor, replaced with a dark vanity under a quartz top and a round mirror." },
       ],
       jobs: [
-        {slug:"curbless-primary-bath-noblesville",where:"Noblesville",h:"Curbless Shower, Heated Floor",p:"A shower you walk into instead of step up into, with a penny-round pan finished flush with a floor that runs on Schluter DITRA-HEAT."},
+        {slug:"curbless-primary-bath-noblesville",where:"Noblesville",h:"Curbless Shower, Heated Floor",p:"A shower you walk into instead of step up into, with a penny-round pan finished flush with a floor that runs on Schluter DITRA-HEAT. The stained oak double vanity is custom Amish-made."},
         {slug:"three-bathroom-remodel-geist",where:"Geist",h:"Three Bathrooms, One Project",p:"The master and both children's baths at once. The entry door moved and the linen closet was reworked to fit a large shower in navy picket tile."},
         {slug:"primary-suite-remodel-carmel",where:"Carmel",h:"A Dovetail-Designed Primary Suite",p:"Taken back to the framing and rebuilt around a flagstone-pattern shower, a floating bench lit from beneath and a refinished original vanity."},
         {slug:"wet-room-bathroom-fishers",where:"Fishers",img:{src:"/images/fishers-wetroom-1.jpg",alt:"Wet room shower with stacked tile and frameless glass in Fishers Indiana"},h:"A Tub Out, a Wet Room In",p:"The vanity stayed and the budget went into the shower: stacked tile floor to ceiling, frameless glass and a dual showerhead system."},
