@@ -839,7 +839,7 @@ function LeadForm(){
     }
     return()=>{window.removeEventListener("message",handler);if(io)io.disconnect();};
   },[]);
-  return <iframe id="homestar-lead-form" src={FORM_SRC} width="100%" height="800" frameBorder="0" style={{maxWidth:700,margin:"0 auto",display:"block",border:"none"}} scrolling="no"/>;
+  return <iframe id="homestar-lead-form" className="lead-iframe" src={FORM_SRC} width="100%" height="800" frameBorder="0" style={{maxWidth:700,margin:"0 auto",display:"block",border:"none"}} scrolling="no"/>;
 }
 
 function FaqSchema({faqs}){
@@ -1470,6 +1470,9 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:${C.text};overflow-x:hidde
 .btn-o:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 
 .sec{padding:96px 24px}.sec-in{max-width:1160px;margin:0 auto}
+/* Phones (2026-12-16): the estimate form brings its own white page and 14px margins below 520px, so the box
+   around it drops its padding; four stacked paddings had left ~200px for the fields. */
+@media(max-width:600px){.estimate-box{padding:0!important;overflow:hidden}.lead-iframe{border-radius:14px}}
 .lab{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:${C.green};margin-bottom:12px}
 .ttl{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.15;color:${C.navy};margin-bottom:18px}
 .ttl-w{color:#fff}
@@ -2639,7 +2642,7 @@ function Contact(){
               </p>
             </div>
             {/* Lead Form */}
-            <div id="estimate" style={{background:"#fff",borderRadius:16,padding:"28px 24px"}}>
+            <div id="estimate" className="estimate-box" style={{background:"#fff",borderRadius:16,padding:"28px 24px"}}>
               <LeadForm/>
             </div>
           </div>
@@ -3535,7 +3538,7 @@ function CityPage({data}){
                 <a href="/" style={{color:C.green,fontWeight:700,fontSize:14,textDecoration:"none",display:"flex",alignItems:"center",gap:6}}>← Back to main site</a>
               </div>
             </div>
-            <div id="city-estimate" style={{background:"#fff",borderRadius:16,padding:"28px 24px"}}>
+            <div id="city-estimate" className="estimate-box" style={{background:"#fff",borderRadius:16,padding:"28px 24px"}}>
               <LeadForm/>
             </div>
           </div>
