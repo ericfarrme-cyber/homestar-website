@@ -181,10 +181,10 @@ const PROJECTS = [
       { before: "/images/freestanding-tub-primary-bath-carmel-before-3.jpg", after: "/images/freestanding-tub-primary-bath-carmel-after-3.jpg", alt: "Primary bathroom vanity wall in Carmel IN", label: "The vanity side during demolition, old cabinets still in place, now a custom white oak vanity with a quartz top, an arched mirror and a four-light vanity light." },
     ],
     images: [
+      { src: "/images/freestanding-tub-primary-bath-carmel-4.jpg", alt: "Wall-mount tub filler over a freestanding tub beside the tiled shower knee wall Carmel IN" },
       { src: "/images/freestanding-tub-primary-bath-carmel-1.jpg", alt: "Green tile primary bathroom with freestanding tub under a crystal chandelier and window Carmel Indiana" },
       { src: "/images/freestanding-tub-primary-bath-carmel-2.jpg", alt: "Walk-in shower with frameless glass, quartz-capped knee wall and green 2x12 tile to the ceiling Carmel IN" },
       { src: "/images/freestanding-tub-primary-bath-carmel-3.jpg", alt: "White oak vanity with quartz top, arched mirror and four-light vanity light Carmel Indiana" },
-      { src: "/images/freestanding-tub-primary-bath-carmel-4.jpg", alt: "Wall-mount tub filler over a freestanding tub beside the tiled shower knee wall Carmel IN" },
       { src: "/images/freestanding-tub-primary-bath-carmel-5.jpg", alt: "Crystal chandelier over the shower knee wall and recessed niche with deco tile Carmel Indiana" },
       { src: "/images/freestanding-tub-primary-bath-carmel-6.jpg", alt: "Delta Cassidy rain head, handshower on a slide bar and shower trim in Champagne Bronze Carmel IN" },
       { src: "/images/freestanding-tub-primary-bath-carmel-7.jpg", alt: "Polished green and red mosaic shower floor below glossy green 2x12 wall tile Carmel Indiana" },
@@ -1799,7 +1799,7 @@ function ReviewWall(){
 
 const SVC_PHOTOS = {
   "/whole-home-renovation":{src:"/images/lounge-living-room-theatre-carmel-9.jpg",alt:"Basement theater room with a lit media wall and sectional seating in a Carmel whole-home remodel",pos:"center 55%"},
-  "/bathroom-remodeling":{src:"/images/bathroom-green-tile-3.jpg",alt:"Green tile bathroom with glass shower and freestanding tub in Carmel Indiana",pos:"center 55%"},
+  "/bathroom-remodeling":{src:"/images/freestanding-tub-primary-bath-carmel-card.jpg",alt:"Freestanding tub beside a green tile knee wall and glass walk-in shower in a Carmel Indiana primary bath",pos:"center 50%"},
   "/basement-finishing":{src:"/images/westfield-basement-wet-bar-1.jpg",alt:"Finished basement wet bar with a quartz island, stacked gloss tile and floating shelves in Westfield Indiana",pos:"center 55%"},
   "/kitchen-remodeling":{src:"/images/zionsville-kitchen-main-level-1.jpeg",alt:"Kitchen with a white stone island and lantern pendants in Zionsville Indiana",pos:"center 50%"},
 };
@@ -3675,6 +3675,7 @@ const SERVICE_PAGES = {
       ],
       jobs: [
         {slug:"curbless-primary-bath-noblesville",where:"Noblesville",h:"Curbless Shower, Heated Floor",p:"A shower you walk into instead of step up into, with a penny-round pan finished flush with a floor that runs on Schluter DITRA-HEAT. The stained oak double vanity is custom Amish-made."},
+        {slug:"freestanding-tub-primary-bath-carmel",where:"Carmel",img:{src:"/images/freestanding-tub-primary-bath-carmel-card.jpg",alt:"Freestanding tub beside a green tile knee wall and glass walk-in shower in Carmel Indiana"},h:"Green Tile, a Tub Under a Chandelier",p:"Taken to the studs and rebuilt around a freestanding tub, a walk-in shower in glossy green 2x12 tile behind glass, two white oak vanities with quartz tops and Delta Cassidy fixtures in Champagne Bronze."},
         {slug:"three-bathroom-remodel-geist",where:"Geist",h:"Three Bathrooms, One Project",p:"The master and both children's baths at once. The entry door moved and the linen closet was reworked to fit a large shower in navy picket tile."},
         {slug:"primary-suite-remodel-carmel",where:"Carmel",h:"A Dovetail-Designed Primary Suite",p:"Taken back to the framing and rebuilt around a flagstone-pattern shower, a floating bench lit from beneath and a refinished original vanity."},
         {slug:"wet-room-bathroom-fishers",where:"Fishers",img:{src:"/images/fishers-wetroom-1.jpg",alt:"Wet room shower with stacked tile and frameless glass in Fishers Indiana"},h:"A Tub Out, a Wet Room In",p:"The vanity stayed and the budget went into the shower: stacked tile floor to ceiling, frameless glass and a dual showerhead system."},
