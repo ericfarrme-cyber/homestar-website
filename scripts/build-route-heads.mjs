@@ -341,24 +341,10 @@ function metaFor(clean) {
         // matching what ServiceCityPage sets at runtime.
         const local = (CITY_SVC_CONTENT || {})[`${svcKey}-${cityData.city}`];
         if (local && local.meta) return { title: pageTitle + SUFFIX, description: local.meta };
-        // Take the first highlight sentence that actually fits rather than always
-        // the first one - several services open with a long clause-list sentence
-        // that ate the whole budget and left the description cut mid-list.
-        const lead = `${tpl.adj} ${svcData.service.toLowerCase()} in ${cityData.city}, Indiana.`;
-        const tail = 'Free estimates: (317) 279-4798';
-        const room = DESC_MAX - lead.length - tail.length - 2;
-        // The most substantive sentence that fits, not merely the first - several
-        // services open with a short lead-in that reads as a stranded fragment.
-        // Sentences opening on a demonstrative ("This means...") are held back:
-        // they read fine in the page body, where the antecedent is the sentence
-        // above, and badly in a search result, where there is no sentence above.
-        const fits = svcData.highlights
-          .flatMap((h) => sentences(h.desc))
-          .filter((x) => x.length <= room)
-          .sort((a, b) => b.length - a.length);
-        const standalone = fits.filter((x) => !/^(?:This|That|These|Those|It|They)\b/.test(x.trim()));
-        const hi = standalone[0] || fits[0];
-        return { title: pageTitle + SUFFIX, description: pack([lead, hi, tail]) };
+        // Otherwise the same template description ServiceCityPage sets at runtime:
+        // one shared function (App.jsx svcCityAutoDesc), so the two cannot drift.
+        if (SEO.svcCityAutoDesc) return { title: pageTitle + SUFFIX, description: SEO.svcCityAutoDesc(svcData, cityData.city, tpl) };
+        return null;
       }
     }
   }
@@ -383,7 +369,14 @@ let withMeta = 0;
 let prerendered = 0;
 const noMeta = [];
 
-for (const loc of locs) {
+/* Town pages kept out of search (App.jsx NOINDEX_TOWN_PAGES) are not in the sitemap,
+   but they still need their own file: without one Vercel serves dist/index.html, whose
+   prerendered body is the homepage, and visitors see the homepage until JS swaps it.
+   They are written like any other route, with the robots meta set to noindex. */
+const noindexRoutes = new Set(SEO && SEO.NOINDEX_TOWN_PAGES ? [...SEO.NOINDEX_TOWN_PAGES] : []);
+const routes = [...locs, ...[...noindexRoutes].map((r) => `${ORIGIN}/${r}`)];
+
+for (const loc of routes) {
   let path;
   try {
     path = new URL(loc).pathname;
@@ -454,6 +447,14 @@ for (const loc of locs) {
     noMeta.push(clean);
   }
 
+  if (noindexRoutes.has(clean)) {
+    if (/<meta\s+name=["']robots["']/i.test(html)) {
+      html = html.replace(/(<meta\s+name=["']robots["']\s+content=)["'][^"']*["']/i, attrSub('noindex, follow'));
+    } else {
+      html = html.replace(/<title>/i, () => '<meta name="robots" content="noindex, follow" />\n    <title>');
+    }
+  }
+
   const body = prerenderBody('/' + clean);
   if (body) {
     // Only the root div is replaced; the head work above is untouched.
@@ -501,7 +502,7 @@ try {
   console.warn(`[route-heads] homepage prerender skipped (${err.message}).`);
 }
 
-console.log(`[route-heads] wrote ${written} per-route HTML files (${skipped} skipped) from ${locs.length} sitemap URLs.`);
+console.log(`[route-heads] wrote ${written} per-route HTML files (${skipped} skipped) from ${locs.length} sitemap URLs and ${noindexRoutes.size} noindex town pages.`);
 console.log(`[route-heads] per-route title+description: ${withMeta}/${written} routes.`);
 console.log(`[route-heads] prerendered body HTML: ${prerendered}/${written} routes.`);
 if (prerenderErrors.length) console.warn(`[route-heads] prerender failed on ${prerenderErrors.length}: ${prerenderErrors.slice(0,5).join(" | ")}`);

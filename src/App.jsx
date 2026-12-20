@@ -4855,13 +4855,13 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "bathroom-remodeling-Carmel":{
-    quick:"Bathroom remodeling in Carmel, Indiana typically costs $18,000 to $60,000+, with most homeowners investing $25,000 to $45,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Carmel, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Carmel we have rebuilt a primary suite designed by Dovetail Group, a bathroom in bold green tile, a twenty-year-old basement bath, and a bathroom where a Jacuzzi tub became a double shower.",
+    quick:"Bathroom remodeling in Carmel, Indiana typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Carmel, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Carmel we have rebuilt a primary bath around glossy green tile and a freestanding tub, a primary suite designed by Dovetail Group, a bathroom in bold green tile, a twenty-year-old basement bath, and a bathroom where a Jacuzzi tub became a double shower.",
     meta:"Bathroom remodeling in Carmel, IN by a Schluter Pro Certified remodeler. See our Carmel bathrooms, from a designer primary suite to a basement bath.",
-    body:["HomeStar is based in Fishers, a short drive from every Carmel job on this page, and each of them started from a different place: a primary suite reworked to a designer's brief, a homeowner who wanted a bathroom unlike anything else on the street, a basement bath that had simply worn out, and a bathroom built around a Jacuzzi tub that its owners traded for a double shower.","The primary suite, master bath and bedroom together, was one part of a five-room project for a single Carmel family. Everything in the bath came out except the vanity and its granite top, which were masked off, kept and spray-finished in place. We framed a new shower threshold, two niches and the supports for a floating bench, wrapped the shower in a full Schluter membrane and pan, and then set about 95 square feet of flagstone-pattern porcelain up the walls and split-face travertine ledgestone across the vanity wall. LED tape under the bench, on its own dimmer, lights it from beneath.","The basement bath had been in place for twenty years when its owners decided to surprise their kids, home from college for the summer, with a new one. The old tub and its shower curtain came out and a glass shower with brushed gold accents went in, with a marble-look polished porcelain floor, a dark vanity under a quartz top, and Schluter waterproofing throughout, which matters more below grade, not less. Which of these starting points your bathroom is closest to is easier to judge in the room than from a photo, which is why Eric or Robb walks every estimate."],
+    body:["HomeStar is based in Fishers, a short drive from every Carmel job on this page, and each of them started from a different place: a primary bath taken to the studs for green tile and a tub under a chandelier, a primary suite reworked to a designer's brief, a homeowner who wanted a bathroom unlike anything else on the street, a basement bath that had simply worn out, and a bathroom built around a Jacuzzi tub that its owners traded for a double shower.","The primary suite, master bath and bedroom together, was one part of a five-room project for a single Carmel family. Everything in the bath came out except the vanity and its granite top, which were masked off, kept and spray-finished in place. We framed a new shower threshold, two niches and the supports for a floating bench, wrapped the shower in a full Schluter membrane and pan, and then set about 95 square feet of flagstone-pattern porcelain up the walls and split-face travertine ledgestone across the vanity wall. LED tape under the bench, on its own dimmer, lights it from beneath.","The basement bath had been in place for twenty years when its owners decided to surprise their kids, home from college for the summer, with a new one. The old tub and its shower curtain came out and a glass shower with brushed gold accents went in, with a marble-look polished porcelain floor, a dark vanity under a quartz top, and Schluter waterproofing throughout, which matters more below grade, not less. Which of these starting points your bathroom is closest to is easier to judge in the room than from a photo, which is why Eric or Robb walks every estimate."],
     hero:{
-      eyebrow:"Carmel Bathrooms · Schluter Pro Certified",
+      eyebrow:"Carmel Bathrooms · From Designer Suites to Basement Baths",
       sub:"From a primary suite designed by Dovetail Group to a Jacuzzi tub turned into a double shower. These are the Carmel bathrooms we have built.",
-      stats:[{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"5",l:"Carmel Bathroom Projects"},{n:"~95 Sq Ft",l:"Flagstone-Pattern Porcelain, One Suite"}],
       slides:[
         {src:"/images/freestanding-tub-primary-bath-carmel-hero.jpg",pos:"center 50%",slug:"freestanding-tub-primary-bath-carmel",label:"Green Tile and a Tub Under a Chandelier",alt:"Freestanding tub beside a green tile knee wall and glass walk-in shower Carmel Indiana"},
         {src:"/images/bathroom-green-tile-3.jpg",pos:"center 58%",slug:"green-tile-bathroom-carmel",label:"A Full Gut in Bold Green Tile",alt:"Green tile bathroom with glass shower, freestanding tub and wood vanity Carmel Indiana"},
@@ -4871,7 +4871,7 @@ const CITY_SVC_CONTENT = {
       ],
     },
     video:{id:"OauuZVYCbYY",vertical:true,title:"Luxurious Bathroom Remodel in Carmel, IN | Jupiter Green Tile, Freestanding Tub | HomeStar Services",desc:"A short walkthrough of a Carmel, Indiana bathroom remodel in bold green tile with a freestanding tub, by HomeStar Services & Contracting.",date:"2026-03-08",heading:"See the Green Tile Bath in Motion",note:"A half-minute walkthrough of the green tile bathroom from this page."},
-    jobsTitle:"Carmel Bathrooms, Room by Room",
+    jobsTitle:"Five Carmel Bathrooms, Five Starting Points",
     jobsCols:2,
     jobs:[
       {slug:"freestanding-tub-primary-bath-carmel",ba:0,h:"Green Tile, a Tub Under a Chandelier",p:"Taken to the studs. We framed a knee wall and niche, moved the tub's drain and supply lines, and sealed the shower in Schluter Kerdi over a Ditra floor. Glossy green 2x12 tile runs to the ceiling over a polished mosaic pan, one quartz caps the vanities, curb, niche and knee wall, and every faucet is Delta Cassidy in Champagne Bronze."},
@@ -4881,15 +4881,15 @@ const CITY_SVC_CONTENT = {
       {slug:"double-shower-carmel",img:{src:"/images/carmel-double-shower-3.jpg",alt:"Walk-in tile shower with rain head and window double shower bathroom Carmel IN"},h:"A Jacuzzi Tub Out, a Double Shower In",p:"The Jacuzzi tub came out and a double walk-in shower went in, in custom tile over a hexagonal tile floor, with a modern vanity beneath an LED mirror and premium fixtures throughout."},
     ],
     faq:[
-      {q:"Can I keep my existing vanity?",a:"Often, yes. In our Carmel primary suite the vanity and its granite top were masked off through demolition and spray-finished in place in Sherwin-Williams Anonymous, while the shower, the floor and the vanity wall around them were rebuilt. Whether yours can stay depends on the cabinet box and the top, and it is one of the first things we look at."},
+      {q:"Can the vanity stay while the rest of the bathroom is rebuilt?",a:"Often, yes. In our Carmel primary suite the vanity and its granite top were masked off through demolition and spray-finished in place in Sherwin-Williams Anonymous, while the shower, the floor and the vanity wall around them were rebuilt. Whether yours can stay depends on the cabinet box and the top, and it is one of the first things we look at."},
       {q:"Do you work with interior designers in Carmel?",a:"Yes. Our Carmel primary suite was built to Dovetail Group's design. Dovetail's trades supplied and installed the pebble mosaic, the quartz bench top, the frameless glass and the mirror, on top of our framing and Schluter waterproofing."},
       {q:"Do you remodel basement bathrooms in Carmel?",a:"Yes. The Carmel basement bath on this page was twenty years old. Below grade, moisture is the thing to design around, so the Schluter waterproofing system went in throughout, before the new floor, the glass shower and the vanity."},
-      {q:"Do you do tub-to-shower conversions in Carmel?",a:"Yes. In one Carmel bathroom a Jacuzzi tub came out and a double walk-in shower went in, and in a Carmel basement bath an old tub and shower curtain gave way to a glass shower. A tub's drain and valve sit in different places from a shower's, so a conversion starts with the plumbing rough-in, well before the tile is chosen."},
-      {q:"Will you come out and see my Carmel bathroom before you quote it?",a:"Yes, and the estimate is free. Carmel is a short drive from our base in Fishers, and Eric or Robb walks every estimate in person, because the layout, the condition of what is behind the tile and whether anything can be kept only show up on site."},
+      {q:"Can a tub be converted to a walk-in shower in a Carmel bathroom?",a:"Yes. In one Carmel bathroom a Jacuzzi tub came out and a double walk-in shower went in, and in a Carmel basement bath an old tub and shower curtain gave way to a glass shower. A tub's drain and valve sit in different places from a shower's, so a conversion starts with the plumbing rough-in, well before the tile is chosen."},
+      {q:"Who looks at a Carmel bathroom before it is quoted?",a:"Eric or Robb, in person, and the estimate is free. Carmel is a short drive from our base in Fishers, and one of them walks every estimate, because the layout, the condition of what is behind the tile and whether anything can be kept only show up on site."},
     ],
   },
   "bathroom-remodeling-Westfield":{
-    quick:"Bathroom remodeling in Westfield, Indiana typically costs $16,000 to $55,000+, with most homeowners investing $22,000 to $40,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Westfield, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. The Westfield bathrooms on our site are full baths in finished lower levels, including one with a fluted white oak double vanity in a 1,754-square-foot basement.",
+    quick:"Bathroom remodeling in Westfield, Indiana typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Westfield, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. The Westfield bathrooms on our site are full baths in finished lower levels, including one with a fluted white oak double vanity in a 1,754-square-foot basement.",
     meta:"Bathroom remodeling in Westfield, IN by a Schluter Pro Certified remodeler. See the full baths we have built into Westfield basements. Free estimates.",
     body:["Each Westfield bathroom on this page was built into a basement we were finishing, which changes the job: there is a concrete slab, a foundation wall and a sewer line that may sit higher than the new drain.","One was a 1,754-square-foot lower level for a family who wanted somewhere to entertain, somewhere for the kids, a guest room, a place to work out, and storage that stayed out of sight. It became seven spaces, one of them a full bath with a fluted white oak double vanity, brass fixtures and a tiled shower, the one room on that floor not finished in luxury vinyl plank. The bath was not the hard part; the wet bar was. For it we saw-cut about fifteen feet of slab to trench a new drain line to a sewage ejector pump.","That lower level took roughly ten to twelve weeks. Whether a bathroom can go where you want it in your basement comes down to where its drain can run, and that is easiest to answer standing on the slab."],
     hero:{
@@ -4904,7 +4904,7 @@ const CITY_SVC_CONTENT = {
       {name:"Sheila P.",job:"Basement finish with a bathroom, Westfield",text:"We are in Westfield and finding a remodeling contractor we felt comfortable trusting with a full basement finish was extremely important to us. … The basement bathroom deserves a review of its own. We honestly joke that our new basement bathroom turned out nicer than the master bathroom upstairs! The tile work and attention to detail are beautiful."},
       {name:"Paige",slug:"westfield-basement-wet-bar",job:"1,754 sq ft basement with a full bath, Westfield",text:"We couldn’t be happier with our experience with HomeStar Services! They just completed our 1,800 sq. ft. basement, and we are so happy with the entire process—from the communication and pricing to the craftsmanship and, most importantly, the people who worked inside our home for 12 weeks. … From the very beginning, Eric and Robb walked through our basement with us, listened to what we wanted, communicated clearly, and were absolutely wonderful to work with."},
     ],
-    jobsTitle:"Westfield Bathrooms, Room by Room",
+    jobsTitle:"Bathrooms Built Into Westfield Basements",
     jobsCols:2,
     jobs:[
       {slug:"westfield-basement-wet-bar",img:{src:"/images/westfield-basement-wet-bar-13.jpg",alt:"Fluted white oak double vanity with brass faucets in a basement bathroom Westfield Indiana"},h:"A Full Bath in a 1,754 Sq Ft Lower Level",p:"One of seven spaces on a floor that was unfinished: bar and lounge, game area, guest bedroom, exercise room, storage and a full bath. The bath pairs a fluted white oak double vanity and brass fixtures with a tiled shower, and it is the only room on the level not floored in luxury vinyl plank. The whole basement took roughly ten to twelve weeks."},
@@ -4921,9 +4921,9 @@ const CITY_SVC_CONTENT = {
     meta:"Bathroom remodeling in Noblesville, IN by a Schluter Pro Certified remodeler. See a curbless shower, a heated floor and floor-to-ceiling tile.",
     body:["Two of the Noblesville bathrooms on this page began in almost exactly the same place. Each was the primary bath the house was built with: a drop-in jetted tub in a tiled deck under the window, a one-piece shower surround behind framed glass, and a vanity under one full-width mirror. They finished as two very different rooms, because the two families wanted different things from the same starting point. The third, a full gut tiled from the floor to the ceiling, is in the video further down.","The first family wanted a shower you walk into instead of climb into. Their old one sat on a curb, so the new pan was framed and sloped to the drain until its penny-round mosaic finished flush with the bathroom floor, and the whole wet area was wrapped in Schluter-Kerdi before a single tile went on. That part has to be right the first time, because nothing about a curbless entry can be corrected later. Beyond the shower, all 152 square feet of floor tile sits on Schluter DITRA-HEAT and is warm underfoot. The jetted tub gave way to a freestanding soaker on a floor-mounted filler, in the window the deck used to block.","The second family wanted the tub and the shower to stop competing for that window. We framed a tiled half wall that carries the frameless shower glass above it and supports a drop-in soaking tub beside it, so the two now share the light. The shower walls are Schluter Kerdi-Board, Ditra runs under the floor beyond them, and a bonding flange drain ties the pan into the same waterproof plane. Then one travertine-look porcelain went in three ways: 12x24 on the floor and up the shower walls, and a 3-inch hex in the pan. The job took five weeks on site and the footprint never moved. Whether your master bath needs a new layout or just a better one is easiest to judge standing in it."],
     hero:{
-      eyebrow:"Noblesville Bathrooms · Schluter Pro Certified",
+      eyebrow:"Noblesville Bathrooms · A Curbless Shower Over a Heated Floor",
       sub:"A curbless shower over a heated floor, one travertine-look tile used three ways, and a full gut tiled floor to ceiling. These are the Noblesville bathrooms we have built.",
-      stats:[{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"152 Sq Ft",l:"Heated Floor, One Bath"},{n:"5 Weeks",l:"On Site, Travertine Bath"}],
       slides:[
         {src:"/images/adams-primary-bath-1.jpg",pos:"center 50%",slug:"curbless-primary-bath-noblesville",label:"A Curbless Shower and a Heated Floor",alt:"Primary bathroom with stained oak double vanity, arched mirrors and a freestanding tub under a chandelier Noblesville Indiana"},
         {src:"/images/noblesville-floor-to-ceiling-tile-2.jpg",pos:"center 32%",slug:"floor-to-ceiling-tile-noblesville",label:"A Full Gut, Tiled Floor to Ceiling",alt:"Freestanding tub with a floor-mounted filler against floor-to-ceiling tile Noblesville IN"},
@@ -4934,7 +4934,7 @@ const CITY_SVC_CONTENT = {
     reviews:[
       {name:"Beth C.",slug:"travertine-primary-bath-noblesville",job:"Travertine primary bath, Noblesville",text:"My husband and I are loving our new primary bathroom. We had never gone through a complete renovation such as this and decided that HomeStar was right for our project after meeting with owners Eric and Robb. Corresponding with them and other staff members during the process was great; Courteous, responsive, and professional. … We would definitely recommend and will utilize their services again."},
     ],
-    jobsTitle:"Noblesville Bathrooms, Room by Room",
+    jobsTitle:"Noblesville Bathrooms We Have Rebuilt",
     jobs:[
       {slug:"curbless-primary-bath-noblesville",ba:2,h:"A Curbless Shower Over a Heated Floor",p:"The old shower sat on a curb behind brass-framed obscure glass. Now the pan is sloped so its penny-round mosaic lands flush with the floor, a stone-topped bench and a niche are tiled in, and 152 square feet of porcelain beyond the shower runs on Schluter DITRA-HEAT. A freestanding tub took the window. Botanical toile wallpaper, two gold arched mirrors and champagne bronze trim on every fixture finish the room."},
       {slug:"travertine-primary-bath-noblesville",ba:0,h:"One Tile Used Three Ways, Around a Half Wall",p:"The same travertine-look porcelain runs 12x24 across the floor and up the shower walls, then again as a 3-inch hex in the pan: 230 square feet in one room. A tiled half wall carries the frameless glass and supports a drop-in soaker, so the tub and the shower share the window. Wallpaper runs to the ceiling behind a grey-stained double vanity with copper pulls."},
@@ -4959,20 +4959,20 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "bathroom-remodeling-Zionsville":{
-    quick:"Bathroom remodeling in Zionsville, Indiana typically costs $18,000 to $60,000+, with most homeowners investing $25,000 to $45,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Zionsville, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Zionsville we have reworked a Jack & Jill bathroom with a new doorway and an arched tub, and built a fully tiled guest bath into a lower level drawn by the homeowners' own designer.",
+    quick:"Bathroom remodeling in Zionsville, Indiana typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler serving Zionsville, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. In Zionsville we have reworked a Jack & Jill bathroom with a new doorway and an arched tub, and built a fully tiled guest bath into a lower level drawn by the homeowners' own designer.",
     meta:"Bathroom remodeling in Zionsville, IN by a Schluter Pro Certified remodeler. A reworked Jack & Jill bath and a fully tiled basement guest bath.",
     body:["Both Zionsville bathrooms on this page were designed with a partner: the Jack & Jill with Dovetail Group, and the guest bath by the homeowners' own designer, who works from Denver.","The Jack & Jill was not a cosmetic job. We relocated the plumbing, moved the closet and added a brand-new doorway to rework how the shared room is laid out. Then came the finishes: marble mosaic tile throughout, an arched bathtub with a built-in niche and quartz shelves, an oak vanity, custom molding, a folding cabinet and leathered stone accents.","The guest bath belongs to a family who moved to Zionsville from Denver and kept working with their designer, Holly Johnson. We built to her drawings and finish schedule, and every selection, substitution and site photo went to her for approval before anything was installed. The bathroom is fully tiled, with a glass shower enclosure waterproofed to Schluter Pro standards, a white oak vanity and matte black fixtures. That lower level was phase one of a larger renovation; the main floor of the same house, with the same crews, is phase two."],
     hero:{
-      eyebrow:"Zionsville Bathrooms · Schluter Pro Certified",
+      eyebrow:"Zionsville Bathrooms · Built With Design Partners",
       sub:"A Jack & Jill re-planned with a new doorway and an arched tub, and a fully tiled guest bath in a designer's lower level. Here are two Zionsville bathrooms we have built.",
-      stats:[{n:"5.0★",l:"Google Rating"},{n:"25-Year",l:"Schluter Warranty"},{n:"1-Year",l:"Workmanship Warranty"}],
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"New Doorway",l:"Jack & Jill, Re-planned"},{n:"2",l:"Design Partners"}],
       slides:[
         {src:"/images/zionsville-jack-and-jill-2.jpg",pos:"center 55%",slug:"jack-and-jill-zionsville",label:"A Jack & Jill, Re-planned With a New Doorway",alt:"Jack and Jill bathroom with oak vanity, marble mosaic floor and an arched tub alcove Zionsville Indiana"},
         {src:"/images/zionsville-basement-9.jpg",pos:"center 50%",slug:"zionsville-basement-bar-wine-room",label:"A Fully Tiled Guest Bath, Built to a Designer's Drawings",alt:"Basement guest bathroom with a glass shower enclosure and white oak vanity Zionsville IN"},
       ],
     },
     video:{id:"QiuKLitzftY",vertical:true,title:"Jack & Jill Bathroom Remodel in Zionsville | Marble Tile & Arched Tub , Molding| HomeStar Services",desc:"A Zionsville, Indiana Jack & Jill bathroom remodel by HomeStar Services & Contracting: relocated plumbing, a moved closet and a new doorway, with marble mosaic tile, an arched bathtub with a built-in niche and quartz shelves, and an oak vanity.",date:"2026-03-08",heading:"Inside the Zionsville Jack & Jill",note:"Forty-five seconds inside the finished Zionsville Jack & Jill."},
-    jobsTitle:"Zionsville Bathrooms, Room by Room",
+    jobsTitle:"Two Zionsville Bathrooms, Two Design Partners",
     jobsCols:2,
     jobs:[
       {slug:"jack-and-jill-zionsville",img:{src:"/images/zionsville-jack-and-jill-2.jpg",alt:"Jack and Jill bathroom with oak vanity and marble mosaic floor Zionsville Indiana"},h:"A Jack & Jill, Re-planned With a New Doorway",p:"Designed with Dovetail Group. The plumbing was relocated, the closet moved and a new doorway added to rework the shared layout, then finished with marble mosaic tile, an arched bathtub with a built-in niche and quartz shelves, an oak vanity, custom molding and leathered stone accents."},
@@ -4986,7 +4986,7 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "basement-finishing-Zionsville":{
-    quick:"Basement finishing in Zionsville, Indiana typically costs $55,000 to $200,000+, with most homeowners investing $70,000 to $110,000 for a fully finished lower level. HomeStar built a custom basement bar, wine room and lounge in Zionsville, and handles design, framing, licensed electrical and plumbing, and permits in-house. It was built to the drawings of the homeowners' designer in Denver, as phase one of a whole-home renovation.",
+    quick:"Basement finishing in Zionsville, Indiana typically costs $45,000 to $200,000+, with most homeowners investing $55,000 to $95,000 for a fully finished lower level. HomeStar built a custom basement bar, wine room and lounge in Zionsville, and handles design, framing, licensed electrical and plumbing, and permits in-house. It was built to the drawings of the homeowners' designer in Denver, as phase one of a whole-home renovation.",
     meta:"Basement finishing in Zionsville, IN: a walkout lower level with a stone-slab wet bar, a wine room under the stairs and a media lounge.",
     body:["This family moved to Zionsville from Denver to be closer to relatives and bought a house with an enormous unfinished lower level. It had advantages most basements never get: a walkout, tall windows on two elevations, and a section where the ceiling rises with the stairwell. They wanted somewhere the family would actually choose to spend time, kept working with Holly Johnson, their designer in Denver, and brought HomeStar in to build what she drew, from about 1,000 miles away. Selections, substitutions and site photos all went to her before anything was installed.","The bar is the centerpiece. Its polished black natural stone countertop runs up the wall as a full-height slab instead of a tile backsplash, which leaves nowhere to hide: the veining has to carry through the sink cutout and the seams have to disappear. Above it are two floating stained-oak shelves with LED lighting, and below, shaker cabinetry, a dishwasher, a beverage drawer and a glass-front wine refrigerator. The space under the stairs became a walk-in wine room, with black metal racking on three walls, a papered ceiling that follows the stair soffit and warm cognac walls. The media lounge sits under a dark feature wall, and a fully tiled guest bathroom finishes the floor. Wide-plank flooring runs unbroken through every zone, so the level reads as one space.","The lower level was phase one. The main floor of the same house followed as phase two, with the same designer and the same crews, and the full-height stone slab behind the basement bar was repeated upstairs behind the cooktop, in light marble."],
     hero:{
@@ -5012,15 +5012,62 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "bathroom-remodeling-Geist":{
-    quick:"Bathroom remodeling around Geist typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler based minutes from Geist Reservoir, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty.",
-    body:["Geist is the part of our service area we work in most, and it is close enough to the HomeStar office that we are on site in minutes rather than driving up from Indianapolis. The waterfront homes, The Estates at Geist, Admirals Pointe and Hamilton Proper were largely built through the 1990s and early 2000s, which puts their original bathrooms at the age where the finishes are dated and the waterproofing behind them — if there was any — is at the end of its life.","We have done more multi-bathroom projects around Geist than anywhere else we work, including a three-bathroom remodel and two children's bathrooms in the same home. Doing several at once is a different job from doing one. The house has to stay livable, so the sequence matters: which bathroom comes out first, which one the family keeps, and how the trades move between them without anyone losing a shower for a fortnight. We schedule that up front rather than discovering it in week two.","Geist homes of this era share a specific set of problems we now expect — builder-grade fiberglass surrounds, garden tubs nobody has used in fifteen years, and a primary bath laid out around a corner tub that eats the floor space a proper walk-in shower needs. Replacing that tub with a large tile shower is the single most common Geist project we take on, and it is always a plumbing job before it is a tile job, which is why our licensed plumbers are on payroll rather than booked in.","Every bathroom we build near Geist uses the complete Schluter waterproofing system with its 25-year manufacturer warranty, installed by our own Schluter Pro Certified crew. Upper-level bathrooms get particular attention, because a failure up there damages the floor below as well — which is exactly what a bonded, properly detailed waterproof envelope is for. Our 1-year workmanship warranty sits on top, and you deal with Eric and Robb throughout."],
+    quick:"Bathroom remodeling around Geist typically costs $15,000 to $50,000+, with most homeowners investing $20,000 to $35,000 for a full bathroom renovation. HomeStar is a Schluter Pro Certified bathroom remodeler based in Fishers, a short drive from Geist Reservoir, with licensed plumbers and electricians on every job and a 25-year waterproofing warranty. Around Geist we have rebuilt one primary bath as a wet room with a freestanding tub, opened another around a glass-capped half wall, and remodeled two children's bathrooms.",
+    meta:"Bathroom remodeling in Geist: a wet room with a Japanese soaking tub, a shower opened over a glass-capped half wall, and two kids' baths.",
+    body:["Both Geist primary baths on this page were about the tub and the shower, and they were solved two different ways. In one, a corner stall and an old tub deck became a single wet room, with the tub and the shower sharing one waterproofed floor. In the other, the wall between the tub and the shower came down to knee height and was capped in glass.","The wet room was already open to the studs when the homeowners sent us photos: a corner shower stall with its valve still on the wall, and the framing of an old tub deck under a double window. We framed a half wall and a bench, added support between the joists for a mortar bed and a filled tub, and swapped the double window for a frosted picture window, and our licensed plumbers relocated the drain and supply lines for the freestanding tub. Then the waterproofing, which on a wet room is the entire floor: Schluter Kerdi-Board on every wall of the wet area, the floor sloped in mortar to the drains, and the tub's drain inside the waterproofed zone with the shower's. A 47-inch Japanese soaking tub now sits behind a single frameless glass panel, over 53 square feet of honed white marble mosaic, and the bench, the ledge and the vanity top are cut from one slab of Pacific French Vanilla quartz.","In the second bath the shower shared a small closed room with the toilet at the far end, behind a door, so from the vanity all you saw was the door. The wall between the tub and the shower came down to knee height, was re-framed and tiled, and was capped in a frameless glass panel and door. That one change opened the shower to the room without moving the toilet, the tub or the window. The shower was rebuilt on Schluter Kerdi-Board with every seam banded and every fastener sealed, a licensed plumber set the new drain and valve, a drop-in soaking tub went into a tiled deck in the same window bay, and a shave-shelf niche was framed into the knee wall during the build.","Geist is a short drive from our office in Fishers, and Eric or Robb walks every estimate. Whether a wall can come out, or only part of the way, is something we settle standing in the room."],
+    hero:{
+      eyebrow:"Geist Bathrooms · Tub and Shower, Reworked",
+      sub:"A wet room with a Japanese soaking tub behind one glass panel, a shower opened over a glass-capped half wall, and two children's bathrooms. These are the Geist bathrooms we have built.",
+      cta:"See Our Geist Bathrooms",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"47-Inch",l:"Japanese Soaking Tub"},{n:"1 Slab",l:"Bench, Ledge and Vanity Top"}],
+      slides:[
+        {src:"/images/wet-room-primary-bath-geist-hero.jpg",pos:"center 50%",slug:"wet-room-primary-bath-geist",label:"Tub and Shower, One Wet Room",alt:"Wet room primary bathroom with a freestanding soaking tub and rain shower behind one glass panel Geist Indiana"},
+        {src:"/images/glass-half-wall-primary-bath-geist-1.jpg",pos:"center 55%",slug:"glass-half-wall-primary-bath-geist",label:"A Shower Opened Over a Glass-Capped Half Wall",alt:"Primary bathroom with a glass-capped half wall shower beside a soaking tub Geist IN"},
+        {src:"/images/two-geist-childrens-bathrooms-1.jpg",pos:"center 50%",slug:"childrens-bathrooms-geist",label:"Two Children's Bathrooms",alt:"Children's bathroom with a double vanity, two oval mirrors and a glass shower door Geist Indiana"},
+      ],
+    },
+    jobsTitle:"Geist Bathrooms, Wall by Wall",
+    jobs:[
+      {slug:"wet-room-primary-bath-geist",ba:0,h:"Tub and Shower, One Wet Room",p:"A corner stall and an old tub deck became one wet space under a new frosted picture window. In.Contro Ivory runs 24x48 up the walls to a quartz ledge, Curve Fluted White rises above it, and two Delta Monitor valves run a 10-inch rain head and a handheld separately. The homeowners kept their vanity cabinet; its new top is cut from the same quartz slab as the bench."},
+      {slug:"glass-half-wall-primary-bath-geist",ba:0,h:"A Glass-Capped Half Wall",p:"The shower used to hide behind a door at the far end of the room. Now the wall stops at the knee under frameless glass, glazed handmade-look tile runs vertically through the shower and up the tub surround, and a stained double vanity under a veined white stone top replaces the original. The footprint never moved."},
+      {slug:"childrens-bathrooms-geist",img:{src:"/images/two-geist-childrens-bathrooms-1.jpg",alt:"Children's bathroom with a double vanity, two oval mirrors and a sliding glass shower door Geist IN"},h:"Two Children's Bathrooms",p:"Two kids' bathrooms in one Geist home, redesigned to take daily use: a double vanity with two sinks and two oval mirrors in one, a walk-in shower behind a sliding glass door, and Schluter waterproofing under every tiled surface in both."},
+    ],
+    moreJobs:["three-bathroom-remodel-geist"],
+    faq:[
+      {q:"Can a freestanding tub go inside the shower area?",a:"Yes. In our Geist wet room a 47-inch Japanese soaking tub and the shower share one floor behind a single frameless glass panel. That makes the whole wet area the waterproofing job, not just a shower pan: Kerdi-Board on every wall, the floor sloped in mortar to the drains, and the tub's drain inside the waterproofed zone. The floor framing was reinforced first to carry the mortar bed and a full tub."},
+      {q:"Can a closed-off shower be opened up without moving the plumbing?",a:"Often, yes. In our Geist glass half wall bath the wall between the tub and the shower came down to knee height and was capped in frameless glass. The toilet, the tub and the window all stayed where they were, and the shower became part of the room instead of a stall behind a door."},
+      {q:"Can a niche be added once the build has started?",a:"If the walls are still open, yes. The shave-shelf niche in the knee wall of our Geist glass half wall bath was added during the build, framed in before the Kerdi-Board and the tile went on. Once the waterproofing is closed up, adding one means opening it again."},
+      {q:"How quickly can you see my Geist bathroom?",a:"Geist is a short drive from our office in Fishers. Eric or Robb walks every estimate in person, because whether a wall can come out, what is behind the tile and whether the floor needs support only show up in the room."},
+    ],
   },
   "basement-finishing-Carmel":{
-    quick:"Basement finishing in Carmel, Indiana typically costs $55,000 to $200,000+, with most homeowners investing $70,000 to $110,000 for a fully finished lower level. HomeStar is a licensed, full-service basement contractor serving Carmel with in-house design, framing, electrical, plumbing, and permits.",
-    body:["Carmel's larger luxury homes lend themselves to high-end basement builds, and Carmel homeowners frequently invest in our Premium and Luxury Custom tiers — full custom bars, home theaters, wine rooms, golf simulators, gyms, and designer finishes throughout. In a competitive resale market like Carmel, a beautifully finished basement is often the feature that sets a home apart.","Because Carmel homes command premium values, the quality of the finish matters enormously. We handle every trade in-house — framing, licensed electrical, licensed plumbing, HVAC, flooring, and final finishes — so your Carmel basement is built to the same standard as the rest of your home. Basement bathrooms use our Schluter waterproofing system with a 25-year warranty.","From an entertainment-focused lower level to a full luxury build-out, every Carmel basement includes 3D design renderings, complete permitting and inspections, a 1-year workmanship warranty, and direct involvement from owners Eric and Robb."],
+    quick:"Basement finishing in Carmel, Indiana typically costs $45,000 to $200,000+, with most homeowners investing $55,000 to $95,000 for a fully finished lower level. HomeStar is a licensed, full-service basement contractor serving Carmel with in-house design, framing, licensed electrical and plumbing, and permits. In Carmel basements we have built out a theatre wall in stained wood to Dovetail Group's design, and rebuilt a twenty-year-old basement bathroom over Schluter waterproofing.",
+    meta:"Basement finishing in Carmel, IN: a Dovetail-designed theatre wall in stained wood and a rebuilt basement bath. Licensed trades, free estimates.",
+    body:["The Carmel basement work on this page is two jobs in two different homes: a theatre built out as one room of a five-room Dovetail Group project, and a basement bathroom that had simply worn out after twenty years.","The theatre wall had to be built around an AV system another company was installing, so it needed depth. We built a stain-grade beam wrap 30 inches deep and 13 feet wide around the entertainment wall, stained to match the 5 Star cabinetry set into it, and two new half walls at the theatre opening with paint-grade panel detail. Our licensed electricians changed all eleven can trims to black with a night-light ring and added two eyeball lights and four sconces. The texture came off the ceiling before it was painted a deep brown, and the basement stairs got a quartz nose. Upstairs, the same project rebuilt a lounge, a two-story living room, a coffee bar and the primary suite.","The basement bath had been in place for twenty years when its owners decided to surprise their kids, home from college for the summer, with a new one. The old tub and its shower curtain came out, and a glass shower with brushed gold accents went in over a marble-look polished porcelain floor, beside a dark vanity under a quartz top. Below grade, moisture is the thing a bathroom has to be designed around, so the Schluter waterproofing system went in throughout.","Whether a Carmel basement needs a theatre, a bathroom or both, the plan starts with what is already in the slab and the walls, and that is answered on site. Eric or Robb walks every estimate."],
+    hero:{
+      eyebrow:"Carmel Basements · Theatre and Basement Bath",
+      sub:"A theatre wall wrapped in stained wood to Dovetail Group's design, and a twenty-year-old basement bathroom rebuilt. Here is the Carmel basement work we have done.",
+      cta:"See Our Carmel Basements",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"13 Ft",l:"Theatre Wall in Stained Wood"},{n:"20 Years",l:"Old Basement Bath, Rebuilt"}],
+      slides:[
+        {src:"/images/lounge-living-room-theatre-carmel-9.jpg",pos:"center 60%",slug:"lounge-living-room-theatre-carmel",label:"A Theatre Wall Built Around the AV",alt:"Basement theatre with a stained wood beam wrap around the entertainment wall Carmel Indiana"},
+        {src:"/images/carmel-basement-bath-1.jpg",pos:"center 55%",slug:"basement-bathroom-carmel",label:"A Basement Bath, Ready for Summer",alt:"Basement bathroom with a glass shower, brushed gold accents and a dark vanity Carmel IN"},
+      ],
+    },
+    jobsTitle:"Two Carmel Lower Levels",
+    jobsCols:2,
+    jobs:[
+      {slug:"lounge-living-room-theatre-carmel",ba:4,h:"A Theatre Wall Built Around the AV",p:"One room of a five-room Dovetail Group project. A beam wrap 30 inches deep and 13 feet wide in stain-grade wood around the entertainment wall, panelled half walls at the opening, eleven can trims changed to black, four sconces and two eyeball lights, a stripped and darkened ceiling, and a quartz nose on the stairs."},
+      {slug:"basement-bathroom-carmel",ba:0,h:"A Basement Bath, Ready for Summer",p:"Rebuilt as a surprise for the owners' kids, home from college for the summer. The tub and shower curtain gave way to a glass shower with brushed gold accents, a marble-look polished porcelain floor, a dark vanity under a quartz top and a round mirror, all on the Schluter waterproofing system."},
+    ],
+    faq:[
+      {q:"Can a basement theatre wall be built around an existing AV system?",a:"Yes. In our Carmel theatre another company was installing the AV system, so we built the stain-grade beam wrap 30 inches deep and 13 feet wide to give it room, and stained it to match the cabinetry set into the wall. The depth is decided before the framing goes up, because it sets everything else on that wall."},
+      {q:"What lighting goes into a basement theatre?",a:"In the Carmel theatre our licensed electricians changed all eleven can trims to black with a night-light ring and added two eyeball lights and four sconces. The ceiling texture was stripped and painted a deep brown."},
+      {q:"Does a basement bathroom need different waterproofing?",a:"It needs the same system, taken more seriously. The Carmel basement bath on this page was rebuilt on the Schluter waterproofing system throughout, because below grade a bathroom sits in the part of the house most exposed to moisture already."},
+    ],
   },
   "basement-finishing-Westfield":{
-    quick:"Basement finishing in Westfield, Indiana typically costs $55,000 to $200,000+, with most homeowners investing $70,000 to $110,000 for a fully finished lower level. HomeStar built a ~$150,000 custom basement masterpiece in Westfield and handles design, framing, licensed trades, and permits in-house. We have also finished a 1,754-square-foot Westfield basement around a wet bar, for about $132,000, in roughly ten to twelve weeks.",
+    quick:"Basement finishing in Westfield, Indiana typically costs $45,000 to $200,000+, with most homeowners investing $55,000 to $95,000 for a fully finished lower level. HomeStar built a ~$150,000 custom basement masterpiece in Westfield and handles design, framing, licensed trades, and permits in-house. We have also finished a 1,754-square-foot Westfield basement around a wet bar, for about $132,000, in roughly ten to twelve weeks.",
     meta:"Basement finishing in Westfield, IN: a ~$150K Dovetail-designed lower level and a 1,754 sq ft basement with a wet bar. See our Westfield basements.",
     body:["The three Westfield basements on this page cover a wide part of the range: a lower level designed by Dovetail Group at about $150,000, a 1,754-square-foot finish built around a wet bar at about $132,000, and a basement finished on a tighter budget.","The Dovetail basement began as an expansive, unfinished lower level whose owners wanted somewhere to gather, entertain, work out and unwind. Dovetail developed the design, and the homeowners brought HomeStar in, as one of Dovetail's preferred contractors, to build it from a full demo up. The ceiling became tongue-and-groove wood with stained red oak beam wraps, a 14-foot stained red oak mantle went up above an electric fireplace, and the bar got a porcelain brick backsplash, a kegerator, a beverage fridge and LED shelving. There are also zones for games, a home gym, a media area and lounge seating by the fire.","The 1,754-square-foot basement was a different kind of hard. The family's list was long: somewhere to entertain, somewhere for the kids, a guest room, a place to work out and storage out of sight. The difficult item was the wet bar, because the slab had been poured with no drain anywhere near it. We saw-cut about fifteen linear feet of concrete, trenched a new 2-inch line to a sewage ejector pump in the storage room and patched the floor flush. The perimeter walls were then framed an inch off the foundation, on pressure-treated plates wherever they met concrete. It finished as seven spaces, among them a full bath, with a black built-in nearly fifteen feet long around a linear fireplace and, under the stairs, a door with a cedar awning that belongs to the kids."],
     hero:{
@@ -5053,16 +5100,51 @@ const CITY_SVC_CONTENT = {
     ],
   },
   "basement-finishing-Fishers":{
-    quick:"Basement finishing in Fishers, Indiana typically costs $45,000 to $200,000+, with most homeowners investing $55,000 to $95,000 for a fully finished lower level. HomeStar is a locally based, full-service basement contractor handling design, framing, licensed electrical and plumbing, and permits in-house.",
-    body:["HomeStar is based right here in Fishers, making us your genuinely local basement finishing contractor. Many Fishers homes — from the neighborhoods off 116th Street to the developments near Geist Reservoir — have full, unfinished basements that represent the single biggest opportunity to add living space to the home. Growing Fishers families most often finish their basements for entertainment areas, kids' and teen spaces, home gyms, and guest suites.","Most Fishers basement projects land in our Premium tier ($65,000–$95,000), often with a full bathroom added. Because we're local, we know the common home layouts and moisture considerations in Fishers basements, and we address them upfront with proper vapor barriers and drainage before finishing begins.","Every Fishers basement is a complete turnkey build — framing, licensed electrical, licensed plumbing, HVAC, flooring, permits, and finishes all handled in-house. Basement bathrooms use the Schluter waterproofing system with a 25-year warranty, and everything is backed by our 1-year workmanship warranty with direct owner involvement from Eric and Robb."],
+    quick:"Basement finishing in Fishers, Indiana typically costs $45,000 to $200,000+, with most homeowners investing $55,000 to $95,000 for a fully finished lower level. HomeStar is based in Fishers and handles design, framing, licensed electrical and plumbing, and permits in-house. The Fishers basement on this page is a straightforward finish: one open room under recessed lighting, adding living space for a fraction of what an addition costs.",
+    meta:"Basement finishing in Fishers, IN by a Fishers-based remodeler: a finished Fishers basement, real cost ranges and licensed trades. Free estimates.",
+    body:["HomeStar is based in Fishers, but most of the basements we have photographed are in Westfield, Zionsville and Carmel. The Fishers basement on this page is the simplest of them, and it is here because it is the finish many Fishers families are actually weighing: no bar and no theatre, just an unfinished lower level turned into a room the family will use.","It started as raw concrete and exposed framing. We handled the moisture management, insulation, drywall, flooring and lighting, and our licensed electrician ran the electrical, with recessed lighting and dedicated circuits. It finished as one open room: the support post in the middle wrapped and trimmed rather than walled in, a soffit along one side, recessed lights across the ceiling, and plank flooring under white trim.","An open-concept finish falls in the Essential tier on our basement finishing page, $45,000 to $65,000. If you want more than one room, the basements we have finished nearby show what that looks like: a Dovetail-designed lower level in Westfield at about $150,000, a 1,754-square-foot Westfield basement built around a wet bar at about $132,000, and a walkout bar and wine room in Zionsville.","Because we are in Fishers, your basement is a short drive away. Eric or Robb walks every estimate, and what is in the slab and the walls decides the plan more than anything we could say from a photo."],
+    jobsTitle:"A Fishers Basement, Finished",
+    jobsCols:2,
+    jobs:[
+      {slug:"basement-finish-fishers",h:"One Open Room, Finished",p:"Raw concrete and exposed framing became one finished room: moisture management, insulation and drywall, recessed lighting and dedicated circuits by our licensed electrician, the support post wrapped and trimmed, and plank flooring wall to wall."},
+    ],
+    faq:[
+      {q:"What does a basic basement finish include?",a:"In the Fishers basement on this page: moisture management, insulation, drywall, flooring and lighting, with our licensed electrician running the electrical, recessed lighting and dedicated circuits. On our basement finishing page, an open-concept finish falls in the Essential tier, $45,000 to $65,000."},
+      {q:"Does the support post in a basement have to be walled in?",a:"No. In the Fishers basement the post in the middle of the room was wrapped and trimmed and left standing on its own, which keeps the space open instead of turning it into a wall you have to plan the room around."},
+      {q:"Are you close enough to work on my Fishers basement?",a:"HomeStar is based in Fishers, so yes. Eric or Robb walks every estimate in person, because what is in the slab, the walls and the ceiling decides the plan."},
+    ],
   },
   "kitchen-remodeling-Fishers":{
     quick:"Kitchen remodeling in Fishers, Indiana starts at $40,000 and typically runs $50,000 to $100,000 for a full remodel, with premium custom kitchens $100,000+. HomeStar is a licensed, full-service kitchen remodeler based right in Fishers, with licensed plumbers and licensed electricians in-house on every job, 3D design renderings, and a 1-year workmanship warranty.",
     body:["HomeStar is headquartered in Fishers, so the kitchens we remodel here are in our own backyard — the established homes off 116th Street, the lakeside properties around Geist, and the 1990s and 2000s subdivisions whose original kitchens have now aged past their useful life. What those homes share is a closed-off kitchen footprint that no longer matches how Fishers families actually live: everyone ends up in the kitchen, and the kitchen was never designed to hold everyone.","That is why most Fishers kitchen projects we take on are not really kitchen projects. They are main-floor projects. Removing the wall between the kitchen and the family room changes structure, HVAC runs, electrical circuits, and often the flooring across two or three rooms at once. A cabinet-and-countertop specialist has to stop at the edge of the kitchen or hand those trades to a subcontractor. We do not — HomeStar is a general contractor with licensed plumbers and licensed electricians in-house, which is what lets us take on the whole opening rather than just the pretty part of it.","Kitchens are the most plumbing-and-electrical-heavy room in a house. Gas lines, water supply, drain relocation for a moved sink or island, dedicated circuits for the range and microwave, under-cabinet lighting, and pendant runs all have to be permitted and inspected. Because those licensed trades are our own employees rather than the lowest available sub, the sequencing holds, the inspections pass the first time, and the schedule you were given at the start is the schedule you get.","Major Projects. Master Craftsmanship. Every Fishers kitchen begins with 3D renderings so the layout, cabinet runs, counter surfaces, and lighting are settled before demolition, and it is managed start-to-finish by owners Eric and Robb with our 1-year workmanship warranty behind it. If your kitchen remodel is one piece of a larger renovation — a connected living room, a mudroom, new flooring throughout the main level, or a bathroom in the same phase — that is exactly the kind of project we are built for."],
   },
   "kitchen-remodeling-Zionsville":{
-    quick:"Kitchen remodeling in Zionsville, Indiana starts at $40,000 and typically runs $50,000 to $100,000 for a full remodel, with premium custom kitchens $100,000+. HomeStar is a licensed, full-service kitchen remodeler serving Zionsville with in-house design, licensed plumbers and licensed electricians on every job, and a 1-year workmanship warranty.",
-    body:["Zionsville pairs a walkable, historic brick-street village with upscale newer neighborhoods like Holliday Farms, Promontory, and Bradley Ridge — and the kitchens in these homes span everything from character-filled older layouts that need a smart modern reconfiguration to builder-grade kitchens in newer estates that are ready to be elevated. HomeStar approaches each one the same way: we start with how your family actually cooks, gathers, and entertains, then design a Zionsville kitchen around that reality.","The kitchen remodels Zionsville homeowners ask us for most are open-concept reconfigurations — taking down the wall between the kitchen and the living space, adding a large island for prep and seating, and upgrading to custom cabinetry with quartz or natural-stone countertops. That work reaches well past cabinetry: it is structural, electrical, mechanical, and finish carpentry across multiple rooms. As a full general contractor rather than a kitchen specialist, we carry the entire scope instead of stopping at the kitchen doorway and handing the rest to someone else.","Kitchens are the most plumbing-and-electrical-intensive room in the house, and in older Zionsville village homes that is where the surprises live — undersized service, original supply lines, drains that were never meant to move. Our own licensed plumbers and licensed electricians handle every bit of it, so problems found behind the plaster get solved by the same team that is already on site rather than becoming a two-week scheduling hole.","You will see 3D renderings of your new Zionsville kitchen before demolition begins, so cabinet layout, counter runs, lighting, and finishes are all settled on paper first. Every project is managed directly by owners Eric and Robb and backed by our 1-year workmanship warranty — one accountable general contractor from design through the final punch list."],
+    quick:"Kitchen remodeling in Zionsville, Indiana starts at $40,000 and typically runs $50,000 to $100,000 for a full remodel, with premium custom kitchens $100,000+. HomeStar is a licensed, full-service kitchen remodeler serving Zionsville, with licensed plumbers and licensed electricians on every job. Our Zionsville kitchen carries a full-height marble slab up the wall behind the cooktop under a custom painted hood, as part of a main-floor renovation built to a Denver designer's drawings.",
+    meta:"Kitchen remodeling in Zionsville, IN: a full-height marble slab behind the cooktop, a painted hood and a butler's bar, built to a designer's drawings.",
+    body:["The Zionsville kitchen on this page was phase two of a whole-home renovation. We had already finished the family's lower level, and the main floor had good bones, a two-story great room, a tray-ceilinged dining room and tall windows across the back, but it read as a set of separate builder rooms, and the kitchen at the center was the weakest of them. Their designer, Holly Johnson, worked from Denver again, and this time the family lived in the house around the work.","Cream raised-panel cabinetry with a hand-applied glaze runs the perimeter and returns on a long island topped in soft-veined white stone. Instead of tile, that stone goes up the wall behind the cooktop as a full-height slab, the same move we made in polished black behind the basement bar, repeated here in light marble. A custom painted hood with layered crown and a deep bottom band hides task lighting that washes down the slab, and three seeded-glass lanterns banded in matte black and brass hang over the island. All the plumbing and electrical was done by our own licensed plumbers and licensed electricians.","Off the kitchen, a niche became a butler's bar: two black floating shelves over a stone counter with dark cabinetry below, echoing the floating shelves in the basement bar one floor down. The great room was kept open to the kitchen so the sightline from the seating to the island stays clear, while the dining room and the study around it were allowed to go dark and dramatic.","Most kitchens reach past the kitchen the way this one did, into the rooms beside it, which is why we run them as a general contractor with our own licensed trades. Eric or Robb walks every estimate."],
+    hero:{
+      eyebrow:"Zionsville Kitchen · Phase Two of a Whole-Home Renovation",
+      sub:"A full-height marble slab behind the cooktop, a custom painted hood and a butler's bar, at the center of a main floor built to a Denver designer's drawings.",
+      cta:"See the Zionsville Kitchen",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"Full-Height",l:"Marble Slab Behind the Cooktop"},{n:"Phase 2",l:"After the Lower Level"}],
+      slides:[
+        {src:"/images/zionsville-kitchen-main-level-1.jpeg",pos:"center 50%",slug:"zionsville-kitchen-main-level",label:"The Kitchen at the Center of the Main Floor",alt:"Renovated kitchen with a marble-topped island and a full-height stone slab backsplash Zionsville Indiana"},
+        {src:"/images/zionsville-kitchen-main-level-3.jpeg",pos:"center 45%",slug:"zionsville-kitchen-main-level",label:"A Painted Hood Over the Slab",alt:"Custom painted range hood over a full-height marble slab backsplash Zionsville IN"},
+        {src:"/images/zionsville-kitchen-main-level-4.jpeg",pos:"center 50%",slug:"zionsville-kitchen-main-level",label:"The Butler's Bar",alt:"Butler's bar niche with black floating shelves over a stone counter Zionsville Indiana"},
+      ],
+    },
+    jobsTitle:"One Zionsville House, Two Phases",
+    jobsCols:2,
+    jobs:[
+      {slug:"zionsville-kitchen-main-level",h:"The Kitchen at the Center of the Main Floor",p:"Glazed cream cabinetry around a long island in soft-veined white stone, the same stone carried up the wall behind the cooktop as a full-height slab, a custom painted hood hiding task lighting, seeded-glass lanterns in matte black and brass, a butler's bar niche, and the great room kept open to it all."},
+      {slug:"zionsville-basement-bar-wine-room",h:"Where the Slab Started: the Lower Level",p:"Phase one, a floor down. A polished black stone countertop carried up the wall as a full-height slab behind the bar, floating stained-oak shelves, a walk-in wine room under the stairs and a media lounge, built to the same designer's drawings with the same crews."},
+    ],
+    faq:[
+      {q:"Can a kitchen backsplash be a single stone slab instead of tile?",a:"Yes. In our Zionsville kitchen the soft-veined white stone on the island goes up the wall behind the cooktop as one full-height slab. A slab leaves nowhere to hide, so the layout of the veining and the seams is settled before it is cut."},
+      {q:"Can a range hood hide the lighting?",a:"The custom painted hood in the Zionsville kitchen does: layered crown and a deep bottom band conceal task lighting that washes straight down the marble slab behind the cooktop."},
+      {q:"Can we stay in the house while the kitchen is remodeled?",a:"The Zionsville family did. Their main floor, kitchen included, was renovated while they lived in the house around the work, with the same crews who had finished their lower level."},
+      {q:"Can a kitchen tie in with a basement renovated earlier?",a:"That was the brief in Zionsville. The full-height slab behind the cooktop repeats the one behind the basement bar, in light marble instead of polished black, and the floating shelves in the butler's bar echo the ones downstairs, so the two floors read as one house."},
+    ],
   },
   "kitchen-remodeling-Westfield":{
     quick:"Kitchen remodeling in Westfield, Indiana starts at $40,000 and typically runs $50,000 to $100,000 for a full remodel, with premium custom kitchens $100,000+. HomeStar is a licensed, full-service kitchen remodeler serving Westfield with in-house design, licensed plumbers and licensed electricians on every job, and a 1-year workmanship warranty.",
@@ -5146,6 +5228,48 @@ function CityPhotoHero({hero,title,city}){
   );
 }
 
+/* The search description for a town page with no written meta of its own. Shared with
+   scripts/build-route-heads.mjs (via SEO_SOURCE) so the served HTML and the description
+   the page sets once it loads are the same string; they used to differ. The most
+   substantive highlight sentence that fits, held back if it opens on a demonstrative. */
+function svcCityAutoDesc(svcData,city,tpl){
+  const lead=`${tpl.adj} ${svcData.service.toLowerCase()} in ${city}, Indiana.`;
+  const tail="Free estimates: (317) 279-4798";
+  const room=DESC_MAX-lead.length-tail.length-2;
+  const sentences=t=>String(t==null?"":t).match(/[^.!?]+[.!?]+/g)||[];
+  const fits=svcData.highlights.flatMap(h=>sentences(h.desc)).filter(x=>x.length<=room).sort((a,b)=>b.length-a.length);
+  const standalone=fits.filter(x=>!/^(?:This|That|These|Those|It|They)\b/.test(x.trim()));
+  const hi=standalone[0]||fits[0];
+  let out=lead;
+  for(const part of [hi,tail]){
+    const piece=String(part==null?"":part).trim();
+    if(!piece)continue;
+    const next=out+" "+piece;
+    if(next.length<=DESC_MAX)out=next;
+  }
+  return out;
+}
+
+/* Town pages with no job of their own in that town. They stay up for visitors
+   who land on them, but are kept out of search (noindex, also sent as an
+   X-Robots-Tag header in vercel.json, and left out of sitemap.xml) until a real
+   job there can carry the page. Eric, 2026-12-20. */
+const NOINDEX_TOWN_PAGES = new Set([
+  "bathroom-remodeling-fortville-in","bathroom-remodeling-mccordsville-in","bathroom-remodeling-pendleton-in",
+  "basement-finishing-noblesville-in","basement-finishing-fortville-in","basement-finishing-mccordsville-in","basement-finishing-geist-in","basement-finishing-pendleton-in",
+  "kitchen-remodeling-fishers-in","kitchen-remodeling-carmel-in","kitchen-remodeling-noblesville-in","kitchen-remodeling-westfield-in",
+  "kitchen-remodeling-fortville-in","kitchen-remodeling-mccordsville-in","kitchen-remodeling-geist-in","kitchen-remodeling-pendleton-in",
+]);
+
+/* A town page with its own written-up jobs skips the shared template sections
+   (the town-swapped intro, The HomeStar Difference, the services list) and keeps
+   only these two of the service page's general FAQs, so its own copy carries it. */
+const TOWN_PAGE_GENERIC_FAQS = {
+  "bathroom-remodeling":["Do I need a permit for a bathroom remodel?","How much does a walk-in shower remodel cost?"],
+  "basement-finishing":["Do I need a permit to finish my basement in Hamilton County?","How much does it cost to add a bathroom to a basement?"],
+  "kitchen-remodeling":["Why is there a $40,000 minimum on kitchen projects?","Do you handle permits for kitchen remodels?"],
+};
+
 function ServiceCityPage({svcData,cityData,svcKey}){
   const tpl=SVC_CITY_TPL[svcKey]||SVC_CITY_TPL["bathroom-remodeling"];
   const city=cityData.city;
@@ -5163,7 +5287,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
 
   const local=CITY_SVC_CONTENT[`${svcKey}-${city}`];
   const pageTitle=`${svcData.service} in ${city}, IN`;
-  const metaDesc=local&&local.meta?local.meta:`${tpl.adj} ${svcData.service.toLowerCase()} in ${city}, Indiana. ${svcData.highlights[0].desc.split(".")[0]}. Free estimates. (317) 279-4798`;
+  const metaDesc=local&&local.meta?local.meta:svcCityAutoDesc(svcData,city,tpl);
 
   useEffect(()=>{
     document.title=fitTitle(pageTitle+" | HomeStar");
@@ -5171,10 +5295,28 @@ function ServiceCityPage({svcData,cityData,svcKey}){
     if(meta)meta.setAttribute("content",fitDesc(metaDesc));
   },[city]);
 
+  const noindex=NOINDEX_TOWN_PAGES.has(pageSlug);
+  useEffect(()=>{
+    if(!noindex)return;
+    /* index.html already carries <meta name="robots" content="index, follow">: change it
+       rather than add a second, conflicting tag, and put it back on the way out. */
+    let tag=document.querySelector('meta[name="robots"]');
+    const created=!tag;
+    if(created){tag=document.createElement("meta");tag.name="robots";document.head.appendChild(tag);}
+    const prev=tag.getAttribute("content");
+    tag.setAttribute("content","noindex, follow");
+    return()=>{if(created)tag.remove();else tag.setAttribute("content",prev);};
+  },[noindex]);
+
   useJobberForm();
 
-  /* City-ify the FAQs by replacing "Hamilton County" with city name in answers */
-  const cityFaqs=[...((local&&local.faq)||[]),...svcData.faq.map(f=>({q:f.q.replace(/Hamilton County/g,city),a:f.a.replace(/Hamilton County/g,`the ${city} area`)}))];
+  /* A town page with its own written-up jobs is "rich": it drops the shared template sections. */
+  const rich=!!(local&&local.jobs);
+  const keepGeneric=rich&&TOWN_PAGE_GENERIC_FAQS[svcKey];
+  /* City-ify the FAQs by replacing "Hamilton County" with city name in answers. An answer that
+     names the municipalities themselves is left alone: swapping it produced "all the Carmel area
+     municipalities — Fishers, Carmel, Noblesville, Westfield, and Zionsville". */
+  const cityFaqs=[...((local&&local.faq)||[]),...svcData.faq.filter(f=>!keepGeneric||keepGeneric.includes(f.q)).map(f=>({q:f.q.replace(/Hamilton County/g,city),a:/municipalities/.test(f.a)?f.a:f.a.replace(/Hamilton County/g,`the ${city} area`)}))];
   /* Town pages with their own written-up jobs show those instead of the generic carousel. */
   const localJobsAll=local&&local.jobs?local.jobs.map(j=>({...j,project:PROJECTS.find(p=>p.slug===j.slug)})).filter(j=>j.project&&(j.img||(j.project.beforeAfter&&j.project.beforeAfter[0])||(j.project.images&&j.project.images[0]))):[];
   const localJobs=localJobsAll.length?localJobsAll:null;
@@ -5243,7 +5385,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">Our Work in {city}</div>
             <h2 className="ttl">{local.jobsTitle||`${svcData.service} Projects in ${city}`}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:24}}>
+          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:24,...(localJobs.length===1?{maxWidth:620,margin:"0 auto"}:{})}}>
             {localJobs.map(j=>{
               const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[j.ba||0];
               const img=j.img||(ba?{src:ba.after,alt:ba.alt}:j.project.images[0]);
@@ -5357,6 +5499,8 @@ function ServiceCityPage({svcData,cityData,svcKey}){
       </section>
       )}
 
+      {/* Shared template sections: only on town pages without their own written-up jobs */}
+      {!rich&&<>
       {/* Unique Intro */}
       <section className="sec" style={{background:"#fff"}}>
         <div className="sec-in" style={{maxWidth:800}}>
@@ -5402,6 +5546,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
           </div>
         </div>
       </section>
+      </>}
 
       {/* Cost Guide */}
       <section className="sec" style={{background:`linear-gradient(145deg,${C.navyDark},${C.navy})`}}>
@@ -5422,7 +5567,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
           </div>
           {svcKey==="basement-finishing"&&BASEMENT_CITY_CONTEXT[city]&&(
             <div style={{maxWidth:760,margin:"32px auto 0",textAlign:"center"}}>
-              <p style={{color:"rgba(255,255,255,.6)",fontSize:15.5,lineHeight:1.85}}>{BASEMENT_CITY_CONTEXT[city]}</p>
+              {!rich&&<p style={{color:"rgba(255,255,255,.6)",fontSize:15.5,lineHeight:1.85}}>{BASEMENT_CITY_CONTEXT[city]}</p>}
               <a href="/tools/basement-cost-calculator" style={{display:"inline-flex",alignItems:"center",gap:8,marginTop:20,padding:"13px 26px",borderRadius:10,background:C.green,color:"#fff",fontWeight:700,fontSize:14,textDecoration:"none"}}>Estimate Your {city} Basement Cost {I.arrow}</a>
             </div>
           )}
@@ -8085,4 +8230,5 @@ export default function HomestarSite({ssrPath}){
 export const SEO_SOURCE = {
   PROJECTS, BLOG, GUIDES, CITIES, SERVICE_PAGES, AUTHORS, NEIGHBORHOODS,
   SERVICE_SLUG_MAP, SVC_CITY_TPL, SERVICE_CITY_ALIASES, HOOD_SVCS, CITY_SVC_CONTENT,
+  svcCityAutoDesc, NOINDEX_TOWN_PAGES,
 };
