@@ -2834,20 +2834,43 @@ const CITIES = {
   "home-remodeling-fishers-in": {
     city: "Fishers", state: "IN", lat: 39.9568, lng: -86.0131,
     title: "Home Remodeling in Fishers, IN",
-    metaDesc: "Licensed home remodeling contractor in Fishers, Indiana. Bathroom remodeling, basement finishing, kitchen renovations & more. Schluter Pro Certified. Free estimates. (317) 279-4798",
-    heroHeading: "Trusted Home Remodeling in Fishers, Indiana",
-    heroSub: "From Geist to Olio Road, we've been transforming Fishers homes with expert craftsmanship, honest pricing, and a 25-year Schluter waterproofing warranty.",
+    metaDesc: "Home remodeling in Fishers, IN by a Fishers-based remodeler: ten bathroom projects, a basement, a deck and a patio, all photographed. Free estimates.",
+    heroHeading: "Home Remodeling in Fishers, Indiana",
+    heroSub: "HomeStar is based in Fishers. These are some of the bathrooms, the basement and the outdoor work we have built here.",
+    hero:{
+      eyebrow:"Based in Fishers · Fourteen Fishers Projects",
+      sub:"HomeStar is based in Fishers. These are some of the bathrooms, the basement and the outdoor work we have built here, every one photographed on the job.",
+      cta:"See Our Fishers Work",
+      estimate:"#city-estimate",
+      stats:[{n:"5.0★",l:"Google Rating"},{n:"14",l:"Fishers Projects on Our Site"},{n:"10",l:"Of Them Bathrooms"}],
+      slides:[
+        {src:"/images/geist-three-bath-2.jpg",pos:"center 55%",slug:"three-bathroom-remodel-geist",label:"Three Bathrooms in One Geist Home",alt:"Freestanding soaking tub against navy picket tile beside tall windows in a Geist Fishers primary bathroom"},
+        {src:"/images/fishers-wetroom-1.jpg",pos:"center 45%",slug:"wet-room-bathroom-fishers",label:"A Tub Out, a Wet Room In",alt:"Wet room with stacked vertical tile to the ceiling and frameless glass Fishers Indiana"},
+        {src:"/images/fishers-concrete-1.jpg",pos:"center 70%",slug:"stamped-concrete-fishers",label:"A Stamped Concrete Patio",alt:"Curved stamped concrete patio behind a Fishers Indiana home"},
+        {src:"/images/white-oak-primary-bath-fishers-3.jpg",pos:"center 50%",slug:"white-oak-primary-bath-fishers",label:"The Builder's Original Master Bath, Same Footprint",alt:"Frameless glass shower with a bench beside a freestanding tub Fishers IN"},
+        {src:"/images/fishers-full-gut-walk-in-2.jpg",pos:"center 45%",slug:"fishers-full-gut-walk-in",label:"Full Gut, Rebuilt Around a Walk-in Shower",alt:"Dark stained double vanity under octagonal mirrors and exposed-bulb sconces Fishers Indiana"},
+      ],
+    },
     neighborhoods: ["Hamilton Proper", "Geist Reservoir", "The Estates at Geist", "Admirals Pointe", "Saxon Woods", "Thorpe Creek", "Cambridge", "Canal Place", "Brooks School area", "Olio Road corridor"],
     intro: "Fishers is one of the fastest-growing communities in Indiana, and homeowners here expect quality that matches the standard of their neighborhoods. Whether you're in a newer Saxony build that needs personalization or an established Geist home ready for a full renovation, HomeStar Services & Contracting brings the same level of precision and care to every project.",
     whyUs: "As a family-owned company based right here in Hamilton County, we know Fishers homes inside and out. Our Schluter Pro Certified tile installers deliver bathroom renovations backed by a 25-year waterproofing warranty — something most contractors in the area simply can't offer. All plumbing and electrical work is performed by licensed professionals, and every project comes with a 1-year workmanship guarantee.",
     quickAnswer: "Home remodeling in Fishers, Indiana typically ranges from $15,000 for a bathroom update to $200,000+ for a luxury basement or whole-home renovation. HomeStar is a Schluter Pro Certified remodeler based right in Fishers, with licensed plumbers and electricians on every job, a 25-year waterproofing warranty, and a 1-year workmanship warranty.",
-    deepContent: ["HomeStar is based right here in Fishers, which makes us your genuinely local remodeling contractor — not an Indianapolis firm driving up to take a job. We know Fishers homes intimately: the established neighborhoods off 116th Street and Allisonville, the growing developments near Geist Reservoir, and the newer builds throughout the city. That local knowledge means we understand the layouts, the common issues, and exactly what Fishers homeowners want in a renovated space.","Fishers families most often come to us for master bathroom transformations, kitchen remodels, and basement finishing to add living space as their families grow. Because Fishers is one of the fastest-growing communities in Indiana with a mix of home ages, our projects range from modernizing builder-grade finishes in newer homes to full renovations in established properties.","As a locally based, family-owned company, you work directly with owners Eric and Robb throughout your Fishers project. Every job includes Schluter Pro Certified waterproofing, licensed plumbing and electrical, 3D design renderings, and our 1-year workmanship warranty on top of the 25-year Schluter warranty.","The Fishers projects that turn out best are usually the ones taken on together rather than one room at a time. A great deal of the housing stock here was built in the 1990s and 2000s with the kitchen walled off from the family room, so the change most Fishers homeowners actually want is not a new kitchen — it is an open main floor. That means structural work, rerouted mechanicals, and flooring and trim carried across several rooms at once. Because our licensed plumbers and electricians are HomeStar employees rather than subcontractors, we can run the whole main level on one schedule instead of waiting on someone else's trades between rooms. See how we approach whole-home and multi-room renovations, or use our free sequence planner to see what order your rooms would be built in."],
-    services: ["Whole-Home & Multi-Room Renovation","Bathroom Remodeling","Basement Finishing","Kitchen Remodeling"],
-    projects: ["fishers-double-shower","fishers-spa-retreat","fishers-bath","fishers-childrens-bath","modern-farmhouse","fishers-basement"],
+    body: ["HomeStar is based in Fishers, and more of the bathrooms on our site are here than in any other town we serve. Fourteen of our projects are in Fishers: ten bathroom projects, a finished basement, a composite deck, a stamped concrete patio and a laundry room. Every photo on this page is from one of them.","The bathrooms started from very different places. In one primary bath the builder's original layout stayed and the budget went into the finishes: white oak and quartz where a dark vanity and cultured marble had been, and a freestanding tub in the window bay a corner whirlpool used to fill. In another the shower was moving, so the room went back to the studs. One family took out a tub and opened the space into a wet room, keeping their existing vanity. Near Geist, a family had all three of their bathrooms done as one project, and we moved the master bath's entry door and reconfigured its linen closet to make room for a large shower. The Fishers bathroom page walks through each of them.","Outside the bathroom, our Fishers work has gone down and out. The basement was an unfinished lower level turned into one open room, with the support post wrapped and trimmed rather than walled in. Out back, one family got a composite deck with white railing and dual staircases, sized for a table and a seating area at once, and another a stamped concrete patio with a decorative pattern and clean borders, laid at grade for a yard where a raised structure was never the point.","When a project reaches past one room, into a kitchen and the family room beside it or a whole main level, it becomes one job across several rooms. Because our licensed plumbers and electricians are HomeStar employees rather than subcontractors, we can run the whole main level on one schedule instead of waiting on someone else's trades between rooms. Every estimate is walked in person by Eric or Robb, which in Fishers means a short drive from our own base."],
+    jobsTitle:"Fishers Projects, Room by Room and Out Back",
+    jobs:[
+      {slug:"three-bathroom-remodel-geist",img:{src:"/images/geist-three-bath-3.jpg",alt:"Double vanity with backlit mirrors and a storage tower in a Geist Fishers primary bathroom"},h:"Three Bathrooms in One Geist Home",p:"The master bath and both children's bathrooms as one project. The master's entry door moved and the linen closet was reconfigured to fit a large shower, then came navy crackle-glaze picket tile, a freestanding soaker and heated floors."},
+      {slug:"white-oak-primary-bath-fishers",h:"The Builder's Original Master Bath, Same Footprint",p:"The corner whirlpool came out and a freestanding soaker went into the same window bay. Frameless glass replaced a framed obscure-glass enclosure, and white oak and quartz replaced a dark vanity under cultured marble."},
+      {slug:"wet-room-bathroom-fishers",ba:0,h:"A Tub Out, a Wet Room In",p:"The tub came out and the space became a wet room, tiled floor to ceiling, shower ceiling included, behind frameless glass. The homeowners kept their existing vanity and put the budget into the shower."},
+      {slug:"fishers-full-gut-walk-in",h:"Full Gut, Rebuilt Around a Walk-in Shower",p:"The shower was moving, so the room went back to the studs, every wet wall rebuilt in Schluter Kerdi-Board, with a half wall keeping the glass short and a dark stained vanity under a marble top."},
+      {slug:"composite-deck-fishers",h:"A Composite Deck With Two Staircases",p:"White railing, dual staircases and a layout sized for a table and seating at the same time, in low-maintenance composite decking that does not need sanding and staining every spring."},
+      {slug:"stamped-concrete-fishers",h:"A Stamped Concrete Patio",p:"A decorative stamped pattern with clean borders, laid at grade for a yard where a raised structure was never the point."},
+    ],
     faq: [
+      {q:"What has HomeStar built in Fishers?",a:"Fourteen of the projects on our site are in Fishers: ten bathroom projects, from a single primary bath to three bathrooms in one Geist home, plus a finished basement, a composite deck, a stamped concrete patio and a laundry room."},
       {q:"Do I need a permit for a bathroom remodel in Fishers?",a:"It depends on the scope. If the project involves plumbing or electrical changes, a permit is typically required through the City of Fishers. We handle the entire permitting process for you and ensure all work passes inspection."},
-      {q:"How long does a bathroom remodel take in Fishers?",a:"Most bathroom remodels in Fishers take 2-4 weeks depending on scope. A vanity refresh might take a week, while a full gut renovation with custom tile could take 3-4 weeks. We provide a detailed timeline before work begins."},
-      {q:"What does a bathroom remodel cost in Fishers, IN?",a:"Costs vary by scope. A mid-range bathroom remodel in Fishers typically runs $15,000-$30,000. A basic refresh starts around $8,000, while luxury spa-level renovations can reach $40,000+. We provide free, detailed estimates."},
+      {q:"How long does a bathroom remodel take in Fishers?",a:"Most full bathroom remodels take 4 to 7 weeks on site. A vanity refresh can take about a week, while moving a shower or a full gut takes longer. We give you a detailed timeline before work begins."},
+      {q:"What does a bathroom remodel cost in Fishers, IN?",a:"Most full bathroom remodels in Fishers run $15,000 to $50,000, with most homeowners investing $20,000 to $35,000. The scope decides it: whether the layout stays, whether the shower moves and what goes in it."},
+      {q:"Is HomeStar actually based in Fishers?",a:"Yes. HomeStar is based in Fishers, and owners Eric and Robb walk every estimate themselves, so a Fishers job is a short drive from our own base, not an Indianapolis firm driving up."},
     ],
   },
   "home-remodeling-carmel-in": {
@@ -3365,6 +3388,10 @@ function NeighborhoodPage({hood}){
   );
 }
 
+/* Town service pages that vercel.json redirects to the main service page. A hub links to the
+   main service page instead of bouncing visitors and crawlers through a redirect. */
+const REDIRECTED_TOWN_SERVICE_PAGES = new Set(["flooring-services-fishers-in","flooring-services-carmel-in","flooring-services-noblesville-in","flooring-services-westfield-in","flooring-services-zionsville-in","flooring-services-fortville-in","flooring-services-mccordsville-in","flooring-services-geist-in","flooring-services-pendleton-in","painting-services-fishers-in","painting-services-carmel-in","painting-services-noblesville-in","painting-services-westfield-in","painting-services-zionsville-in","painting-services-fortville-in","painting-services-mccordsville-in","painting-services-geist-in","painting-services-pendleton-in","deck-builder-carmel-in","deck-builder-westfield-in","deck-builder-zionsville-in","deck-builder-mccordsville-in","deck-builder-geist-in","deck-builder-pendleton-in"]);
+
 function CityPage({data}){
   const[faqOpen,setFaqOpen]=useState(null);
   const citySlug="home-remodeling-"+data.city.toLowerCase().replace(/ /g,"-")+"-in";
@@ -3388,7 +3415,8 @@ function CityPage({data}){
 
       <Nav isCity/>
 
-      {/* Hero */}
+      {/* Hero: the photo hero when the town has its own photographed work, else the plain one */}
+      {data.hero?<CityPhotoHero hero={data.hero} title={data.heroHeading} city={data.city}/>:(
       <section style={{position:"relative",padding:"160px 24px 80px",background:`linear-gradient(145deg,${C.navyDark} 0%,${C.navy} 45%,${C.navyLight} 100%)`,overflow:"hidden"}}>
         <div style={{position:"absolute",inset:0,opacity:.025,backgroundImage:"linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px)",backgroundSize:"64px 64px"}}/>
         <div style={{maxWidth:800,margin:"0 auto",position:"relative",zIndex:2,textAlign:"center"}}>
@@ -3409,6 +3437,7 @@ function CityPage({data}){
           </div>
         </div>
       </section>
+      )}
 
       {/* Quick Answer (GEO — front-loaded extractable answer) */}
       {data.quickAnswer&&(
@@ -3428,13 +3457,18 @@ function CityPage({data}){
         <div className="sec-in" style={{maxWidth:800}}>
           <div style={{textAlign:"center",marginBottom:32}}>
             <div className="lab">About HomeStar in {data.city}</div>
-            <h2 className="ttl">Why {data.city} Homeowners Choose HomeStar</h2>
+            <h2 className="ttl">{data.body?`What We Have Built in ${data.city}`:`Why ${data.city} Homeowners Choose HomeStar`}</h2>
           </div>
+          {data.body?<>
+            {data.body.map((p,i)=><p key={i} style={{color:C.grayDark,fontSize:16,lineHeight:1.9,marginBottom:20}}>{p}</p>)}
+            <p style={{color:C.gray,fontSize:16,lineHeight:1.85}}>{data.whyUs}</p>
+          </>:<>
           <p style={{color:C.gray,fontSize:16,lineHeight:1.85,marginBottom:20}}>{data.intro}</p>
           <p style={{color:C.gray,fontSize:16,lineHeight:1.85}}>{data.whyUs}</p>
           {data.deepContent&&data.deepContent.map((p,i)=>
             <p key={i} style={{color:C.grayDark,fontSize:16,lineHeight:1.9,marginTop:20}}>{p}</p>
           )}
+          </>}
         </div>
       </section>
 
@@ -3481,21 +3515,42 @@ function CityPage({data}){
               {name:"Painting Services",slug:"painting-services",desc:"Interior and exterior painting with meticulous prep work and premium materials."},
               {name:"Decks & Outdoor Living",slug:"deck-builder",desc:"Composite and wood decks, patios, and outdoor living spaces built to last."},
               {name:"Insurance Restoration",slug:"insurance-restoration",desc:"Water damage, fire, storm damage — we work directly with your adjuster and rebuild better than before."},
-            ].map(s=>
-              <a key={s.name} href={`/${s.slug}-${data.city.toLowerCase().replace(/ /g,"-")}-in`} style={{padding:"28px 24px",borderRadius:14,background:C.cream,border:`1px solid ${C.sand}`,textDecoration:"none",transition:"all .3s",display:"block"}}
+            ].map(s=>{
+              const townSlug=`${s.slug}-${data.city.toLowerCase().replace(/ /g,"-")}-in`;
+              const toMain=REDIRECTED_TOWN_SERVICE_PAGES.has(townSlug)||NOINDEX_TOWN_PAGES.has(townSlug);
+              return(
+              <a key={s.name} href={toMain?`/${SERVICE_SLUG_MAP[s.slug]}`:`/${townSlug}`} style={{padding:"28px 24px",borderRadius:14,background:C.cream,border:`1px solid ${C.sand}`,textDecoration:"none",transition:"all .3s",display:"block"}}
                 onMouseEnter={e=>{e.currentTarget.style.borderColor=C.green;e.currentTarget.style.transform="translateY(-3px)";e.currentTarget.style.boxShadow="0 10px 36px rgba(0,0,0,.06)"}}
                 onMouseLeave={e=>{e.currentTarget.style.borderColor=C.sand;e.currentTarget.style.transform="translateY(0)";e.currentTarget.style.boxShadow="none"}}>
                 <h4 className="display" style={{color:C.navy,fontSize:16,marginBottom:8}}>{s.name}</h4>
                 <p style={{color:C.gray,fontSize:13,lineHeight:1.7,marginBottom:14}}>{s.desc}</p>
-                <span style={{color:C.green,fontWeight:700,fontSize:13,display:"flex",alignItems:"center",gap:5}}>{s.name} in {data.city} {I.arrow}</span>
-              </a>
-            )}
+                <span style={{color:C.green,fontWeight:700,fontSize:13,display:"flex",alignItems:"center",gap:5}}>{toMain?s.name:`${s.name} in ${data.city}`} {I.arrow}</span>
+              </a>);
+            })}
           </div>
         </div>
       </section>
 
-      {/* Featured Projects in this City */}
-      {(()=>{
+      {/* Featured Projects in this City: written-up job cards when the town has them */}
+      {data.jobs&&(()=>{
+        const jobs=data.jobs.map(j=>({...j,project:PROJECTS.find(p=>p.slug===j.slug)})).filter(j=>j.project&&(j.img||(j.project.beforeAfter&&j.project.beforeAfter[0])||(j.project.images&&j.project.images[0])));
+        const bathSlug=`bathroom-remodeling-${data.city.toLowerCase().replace(/ /g,"-")}-in`;
+        return(
+          <section id="local-projects" className="sec" style={{background:C.cream,scrollMarginTop:80}}>
+            <div className="sec-in">
+              <div style={{textAlign:"center",marginBottom:44}}>
+                <div className="lab">Our Work in {data.city}</div>
+                <h2 className="ttl">{data.jobsTitle||`Recent Projects in ${data.city}`}</h2>
+              </div>
+              <LocalJobCards jobs={jobs} cols={data.jobsCols}/>
+              {!NOINDEX_TOWN_PAGES.has(bathSlug)&&<div style={{textAlign:"center",marginTop:28}}>
+                <a href={`/${bathSlug}`} style={{color:C.green,fontWeight:700,fontSize:14,textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6}}>All of our {data.city} bathrooms {I.arrow}</a>
+              </div>}
+            </div>
+          </section>
+        );
+      })()}
+      {!data.jobs&&(()=>{
         const cityProjects=PROJECTS.filter(p=>p.title.toLowerCase().includes(data.city.toLowerCase())||(data.city==="Geist"&&p.title.toLowerCase().includes("geist")));
         if(cityProjects.length===0)return null;
         return(
@@ -3528,7 +3583,9 @@ function CityPage({data}){
 
       {/* Neighborhoods */}
       {(()=>{
-        const cityHoods=Object.entries(NEIGHBORHOODS).filter(([k,v])=>v.showOn?v.showOn.includes(data.city):v.city===data.city);
+        /* Neighborhoods are plain names: every old /remodeling-<hood>-<town>-in page now redirects
+           (vercel.json) back to this hub, so linking them only sent visitors in a circle. */
+        const cityHoods=[];
         return(
           <section className="sec" style={{background:"#fff"}}>
             <div className="sec-in">
@@ -5270,6 +5327,36 @@ const TOWN_PAGE_GENERIC_FAQS = {
   "kitchen-remodeling":["Why is there a $40,000 minimum on kitchen projects?","Do you handle permits for kitchen remodels?"],
 };
 
+/* Written-up job cards: before/after pair when the project has one, else a photo, then the
+   job's own short write-up. Used by town service pages and town hub pages. */
+function LocalJobCards({jobs,cols}){
+  const localJobs=jobs;
+  return(
+          <div style={{display:"grid",gridTemplateColumns:cols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:24,...(localJobs.length===1?{maxWidth:620,margin:"0 auto"}:{})}}>
+            {localJobs.map(j=>{
+              const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[j.ba||0];
+              const img=j.img||(ba?{src:ba.after,alt:ba.alt}:j.project.images[0]);
+              return(
+              <article key={j.slug} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",display:"flex",flexDirection:"column"}}>
+                <a href={`/projects/${j.slug}`} style={{display:"grid",gridTemplateColumns:ba?"1fr 1fr":"1fr",gap:2,background:C.navyDark}}>
+                  {ba?[{src:ba.before,t:"BEFORE"},{src:ba.after,t:"AFTER"}].map(x=>
+                    <span key={x.t} style={{position:"relative",display:"block"}}>
+                      <img src={x.src} alt={`${ba.alt}, ${x.t.toLowerCase()}`} loading="lazy" style={{width:"100%",height:240,objectFit:"cover",display:"block"}}/>
+                      <span style={{position:"absolute",top:10,left:10,background:x.t==="AFTER"?C.green:"rgba(17,29,53,.82)",color:"#fff",fontSize:10.5,fontWeight:700,letterSpacing:".08em",padding:"4px 9px",borderRadius:50}}>{x.t}</span>
+                    </span>
+                  ):<img src={img.src} alt={img.alt} loading="lazy" style={{width:"100%",height:240,objectFit:"cover",display:"block"}}/>}
+                </a>
+                <div style={{padding:"22px 22px 24px",display:"flex",flexDirection:"column",gap:10,flex:1}}>
+                  <h3 className="display" style={{color:C.navy,fontSize:18,lineHeight:1.3,margin:0}}>{j.h}</h3>
+                  <p style={{color:C.gray,fontSize:14.5,lineHeight:1.75,margin:0,flex:1}}>{j.p}</p>
+                  <a href={`/projects/${j.slug}`} style={{color:C.green,fontWeight:700,fontSize:14,textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6}}>See the full project {I.arrow}</a>
+                </div>
+              </article>);
+            })}
+          </div>
+  );
+}
+
 function ServiceCityPage({svcData,cityData,svcKey}){
   const tpl=SVC_CITY_TPL[svcKey]||SVC_CITY_TPL["bathroom-remodeling"];
   const city=cityData.city;
@@ -5385,28 +5472,7 @@ function ServiceCityPage({svcData,cityData,svcKey}){
             <div className="lab">Our Work in {city}</div>
             <h2 className="ttl">{local.jobsTitle||`${svcData.service} Projects in ${city}`}</h2>
           </div>
-          <div style={{display:"grid",gridTemplateColumns:local.jobsCols===2?"repeat(auto-fit,minmax(min(100%,420px),1fr))":"repeat(auto-fit,minmax(min(100%,300px),1fr))",gap:24,...(localJobs.length===1?{maxWidth:620,margin:"0 auto"}:{})}}>
-            {localJobs.map(j=>{
-              const ba=!j.img&&j.project.beforeAfter&&j.project.beforeAfter[j.ba||0];
-              const img=j.img||(ba?{src:ba.after,alt:ba.alt}:j.project.images[0]);
-              return(
-              <article key={j.slug} style={{borderRadius:14,overflow:"hidden",border:`1px solid ${C.sand}`,background:"#fff",display:"flex",flexDirection:"column"}}>
-                <a href={`/projects/${j.slug}`} style={{display:"grid",gridTemplateColumns:ba?"1fr 1fr":"1fr",gap:2,background:C.navyDark}}>
-                  {ba?[{src:ba.before,t:"BEFORE"},{src:ba.after,t:"AFTER"}].map(x=>
-                    <span key={x.t} style={{position:"relative",display:"block"}}>
-                      <img src={x.src} alt={`${ba.alt}, ${x.t.toLowerCase()}`} loading="lazy" style={{width:"100%",height:240,objectFit:"cover",display:"block"}}/>
-                      <span style={{position:"absolute",top:10,left:10,background:x.t==="AFTER"?C.green:"rgba(17,29,53,.82)",color:"#fff",fontSize:10.5,fontWeight:700,letterSpacing:".08em",padding:"4px 9px",borderRadius:50}}>{x.t}</span>
-                    </span>
-                  ):<img src={img.src} alt={img.alt} loading="lazy" style={{width:"100%",height:240,objectFit:"cover",display:"block"}}/>}
-                </a>
-                <div style={{padding:"22px 22px 24px",display:"flex",flexDirection:"column",gap:10,flex:1}}>
-                  <h3 className="display" style={{color:C.navy,fontSize:18,lineHeight:1.3,margin:0}}>{j.h}</h3>
-                  <p style={{color:C.gray,fontSize:14.5,lineHeight:1.75,margin:0,flex:1}}>{j.p}</p>
-                  <a href={`/projects/${j.slug}`} style={{color:C.green,fontWeight:700,fontSize:14,textDecoration:"none",display:"inline-flex",alignItems:"center",gap:6}}>See the full project {I.arrow}</a>
-                </div>
-              </article>);
-            })}
-          </div>
+          <LocalJobCards jobs={localJobs} cols={local.jobsCols}/>
           {moreJobs.length>0&&(
             <p style={{textAlign:"center",color:C.gray,fontSize:15,lineHeight:1.8,marginTop:32}}>
               Also in {city}:{" "}
