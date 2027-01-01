@@ -209,8 +209,8 @@ const PROJECTS = [
       { before: "/images/arched-alcove-primary-bath-indianapolis-before-3.jpg", after: "/images/arched-alcove-primary-bath-indianapolis-after-3.jpg", alt: "Primary bathroom vanity wall in Indianapolis IN", label: "The L-shaped vanity under a bulkhead, replaced with one white oak vanity run, quartz tops, two undermount sinks and two oval mirrors." },
     ],
     images: [
-      { src: "/images/arched-alcove-primary-bath-indianapolis-1.jpg", alt: "Arched alcove painted sage green over white oak cabinets with a quartz top and floating shelf Indianapolis Indiana" },
       { src: "/images/arched-alcove-primary-bath-indianapolis-2.jpg", alt: "Walk-in shower behind frameless glass with a glossy 2x6 tile half wall and towel warmer Indianapolis IN" },
+      { src: "/images/arched-alcove-primary-bath-indianapolis-1.jpg", alt: "Arched alcove painted sage green over white oak cabinets with a quartz top and floating shelf Indianapolis Indiana" },
       { src: "/images/arched-alcove-primary-bath-indianapolis-3.jpg", alt: "White oak vanity run with quartz tops, two undermount sinks and two oval mirrors Indianapolis Indiana" },
       { src: "/images/arched-alcove-primary-bath-indianapolis-4.jpg", alt: "Arched alcove with a floating white oak shelf over a quartz top Indianapolis IN" },
       { src: "/images/arched-alcove-primary-bath-indianapolis-5.jpg", alt: "Walk-in shower in marble-look 12x24 porcelain tile seen through frameless glass Indianapolis Indiana" },
